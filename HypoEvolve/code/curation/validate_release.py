@@ -28,7 +28,7 @@ def validate(root):
     for name, expected in manifest["files"].items():
         require(hashlib.sha256((root / name).read_bytes()).hexdigest() == expected, f"Changed file: {name}")
     for name, expected in manifest["curation_rule_sha256_lf"].items():
-        rule = (root.parent.parent / "curation" / name).read_bytes().replace(b"\r\n", b"\n")
+        rule = Path(__file__).with_name(name).read_bytes().replace(b"\r\n", b"\n")
         require(hashlib.sha256(rule).hexdigest() == expected, f"Changed curation rule: {name}")
     vocabulary = read_tsv(root / "vocabulary.tsv")
     names = [r["ingredient"] for r in vocabulary]

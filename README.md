@@ -1,50 +1,34 @@
 # 生物医药科学假设生成评测
 
-本科毕业设计。研究问题是：给定同一批问题、证据和计算预算，直接生成、多候选排序、树搜索和智能体迭代，分别能在哪些任务上提高最终选中假设的质量？结果用于决定后续生物医药 AI 科学家值得保留哪些机制。
+这个本科毕设要回答一个问题：面对相同题目、证据和预算，哪种生成或筛选机制能让系统最终选出更好的假设？BioVerge 和 HypoEvolve 是两项主测，MOOSE-Chem 用来观察机制迁移到化学任务后的表现。结果用于设计后续生物医药 AI 科学家。
 
-第一轮从 BioVerge 的生物医学关系预测开始。癌症药物重定位采用已冻结的 30 癌种、60 成分改编任务集。化学论文再发现作为扩展。
-
-## 从哪里开始
-
-- [首轮实验方案](experiments/bioverge/pilot.md)列出从数据就绪到首次对照的步骤和验收条件。
-- [BioVerge 接入说明](frameworks/bioverge_agent/README.md)提供原仓库的固定版本、新机器检出命令和运行入口。
-- [HypoEvolve 复现记录](frameworks/hypoevolve/README.md)区分论文任务、可确认的材料和仍缺的代码。
-- [药物重定位任务集](tasks/hypoevolve/datasets/repurposing-2026-12-25/)提供生成输入、文献筛查记录和逐癌种评分覆盖率。
-- [公共文献检索](shared/retrieval/)提供 PubMed 和 Europe PMC 的共用入口与限速规则。
-
-## 仓库怎么扩展
-
-| 位置 | 放什么 | 何时扩展 |
+| 工作目录 | 题目与数据 | 框架与实验 |
 | --- | --- | --- |
-| `frameworks/<方法>/` | 每种方法各有一个目录。实现、专用提示词和参数归该方法 | 同一方法接第二项任务时，有差异的输入输出转换放入该方法的 `adapters/<任务>.py` |
-| `tasks/<任务>/` | 样本单位、允许输入、隐藏答案、任务指标和数据获取说明 | 接入数据时在此添加读取器、划分清单及该任务独有的评分器，供所有方法使用 |
-| `experiments/<任务>/` | 每轮实验的样本划分、比较方法、证据条件、预算、重复次数和汇总约定 | 第一次运行时加入对应配置，保留生成结果所用的配置版本 |
-| `shared/` | 跨方法使用的公共组件。目前有 `retrieval/` 文献检索 | 随实验扩展候选记录、计费与配对统计 |
-| `BioVerge/`（本地独立仓库） | 固定版本的上游代码及其默认的 `data/` | 新机器按接入说明获取。当前机器继续使用原下载位置 |
-| `runs/`（本地） | 按实验及运行 ID 保存候选、最终选择、成本和失败日志 | 发表结果时，把可分享的汇总表和配置放回对应实验目录 |
+| [BioVerge](BioVerge/) · 主测 | 有向实体对 → 关系和解释。本机原始数据在 `BioVerge/data/`，题表为 `topk_test_set.csv` | [官方代码位置与启动入口](BioVerge/code/) · [首轮对照方案](BioVerge/pilot.md) |
+| [HypoEvolve](HypoEvolve/) · 主测 | 给定一个癌种，从 [60 种药物](HypoEvolve/data/vocabulary.tsv) 中选一种。[30 个癌种与划分](HypoEvolve/data/cancers.tsv) · [逐题输入](HypoEvolve/data/tasks.jsonl) | [改编数据与评分说明](HypoEvolve/data/) · [筛查和评分代码](HypoEvolve/code/curation/) · [演化框架复现进度](HypoEvolve/code/) |
+| [MOOSE-Chem](MOOSE-Chem/) · 辅测 | 给定研究背景和文献池，重建化学假设。[十题清单](MOOSE-Chem/data/pilot-10.tsv) · [选题规则与数据位置](MOOSE-Chem/data/) | [官方源码位置、三个运行入口与题面导出](MOOSE-Chem/code/) |
 
-任务负责出题和阅卷，框架只接收可见输入并交回候选与最终选择。例如，把直接生成换成树搜索时，继续使用同一份 BioVerge 题目、证据快照和评分器。给树搜索增加癌症任务时，只需增加输入和输出的转换，树的扩展、选择和停止规则仍归树搜索目录。
+## 新工作放哪里
 
-## 候选框架
+一篇工作占一个顶层目录。该工作的 `data/` 放题目、划分和数据说明，`code/` 放复现与适配代码。上游有公开仓库时独立检出到 `code/upstream/`。要把方法跑在另一套题上时，在**方法自己的目录**添加相应的输入输出适配，所有方法共用出题方的数据和评分规则。等到有实际实验时，再将可复跑的配置放进对应工作的目录。
 
-| 方法 | 本项目关注的比较 | 拟接入阶段 |
-| --- | --- | --- |
-| [直接生成](frameworks/direct/) | 一次生成，测量最小成本和质量起点 | 首轮 |
-| [生成后排名](frameworks/generate_rank/) | 同批候选，比较首次、随机和排序后的选择 | 首轮 |
-| [BioVerge Agent](frameworks/bioverge_agent/) | 上游生成、自评与修订；可进一步比较单、双 Agent | 首轮 |
-| [Tree of Thoughts](frameworks/tree_of_thoughts/) | 同等预算下分支搜索能否超过独立采样 | 第二轮 |
-| [HypoEvolve](frameworks/hypoevolve/) | 父代选择、交叉和变异能否超过单纯重排 | 第二轮，先核实可复现范围 |
-| [OpenScientist](frameworks/openscientist/) | 接入数据分析和文献工具后的系统表现 | 扩展 |
-| [Co-Scientist](frameworks/co_scientist/) | 复现论文中的候选竞争与修订机制 | 扩展 |
-| [Robin](frameworks/robin/) | 从公开工作流中接入假设生成与筛选阶段 | 扩展 |
-| [MOOSE-Chem](frameworks/moose_chem/) | 从启发文献检索到候选组合和排序 | 化学扩展 |
+[直接生成](baselines/direct/)、[生成后排名](baselines/generate_rank/)和[思维树](baselines/tree_of_thoughts/)作为通用对照归入 `baselines/`。[OpenScientist](OpenScientist/)、[Co-Scientist](Co-Scientist/) 和 [Robin](Robin/) 已留有各自的接入说明。多个框架共用的 PubMed 和 Europe PMC 接口集中在 [shared/retrieval](shared/retrieval/)。
 
-## 任务与结论
+## 换机器时
 
-| 任务 | 每题最终提交 | 优先报告 |
-| --- | --- | --- |
-| [BioVerge 关系预测](tasks/bioverge/) | 指定实体对的一种关系及其假设说明 | 关系命中率、历史库新颖性、各关系的命中数 |
-| [HypoEvolve 药物重定位](tasks/hypoevolve/) | 给定癌种的一种候选药物、靶点与机制解释 | DepMap 癌种选择性、Open Targets 靶点关联、可评分覆盖率 |
-| [MOOSE-Chem 论文再发现](tasks/moose_chem/) | 从研究背景与文献池得出的化学假设 | 与原论文假设的匹配、关键启发是否找回 |
+主仓库保存自建任务表、代码、固定的上游提交和获取说明。BioVerge 大数据、上游独立检出、文献缓存与每次运行的原始输出保留在本机。新机器按各工作的代码说明恢复上游。下载前将下列路径按行加入主仓库的 `.git/info/exclude`，避免误提交本地材料。
 
-每项任务分别报告“最终选中的质量、候选池的质量、实际开销”。主表比较相同证据权限和预算约束下的机制；保留自带搜索、模型或工具的完整系统另列表，并注明差异。论文讨论以各任务的配对差异为依据。
+```gitignore
+/BioVerge/code/upstream/
+/BioVerge/data/
+/BioVerge/.bioverge-download/
+/BioVerge/*.pdf
+/HypoEvolve/local/
+/MOOSE-Chem/code/upstream/
+/MOOSE-Chem/data/official/
+/MOOSE-Chem/local/
+/.local/
+/runs/
+```
+
+项目目标、每项任务的评分口径和跨框架比较约定见 [项目记忆 AGENTS.md](AGENTS.md)。
