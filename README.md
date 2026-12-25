@@ -16,6 +16,8 @@
 
 [CycleResearcher](CycleResearcher/) 提供通用大模型的假设生成与单条评审入口。生成器可读取空库、本地文献库或冻结证据包，输出主张、机制、原理、论据和预测。两个角色可使用同一基座，供跨框架对照。[运行与配置](CycleResearcher/code/) · [原论文数据](CycleResearcher/data/)
 
+[EvoDiverse](EvoDiverse/) 是假设卡片的双池搜索调度器，可在现有主测题上比较冷池修订、热池探索和有门槛交换。它与 CycleResearcher 共用题面和卡片，记录搜索期间的内部评审分，最终由任务独立阅卷。[运行与消融](EvoDiverse/code/)
+
 ## 换机器时
 
 主仓库保存自建任务表、代码、固定的上游提交和获取说明。BioVerge 大数据、上游独立检出、文献缓存与每次运行的原始输出保留在本机。新机器按各工作的代码说明恢复上游。下载前将下列路径按行加入主仓库的 `.git/info/exclude`，避免误提交本地材料。
@@ -30,6 +32,7 @@
 /MOOSE-Chem/data/official/
 /MOOSE-Chem/local/
 /CycleResearcher/code/upstream/
+/EvoDiverse/code/upstream/
 /.local/
 /runs/
 ```
