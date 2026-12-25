@@ -14,6 +14,8 @@
 
 [直接生成](baselines/direct/)、[生成后排名](baselines/generate_rank/)和[思维树](baselines/tree_of_thoughts/)作为通用对照归入 `baselines/`。[OpenScientist](OpenScientist/)、[Co-Scientist](Co-Scientist/) 和 [Robin](Robin/) 已留有各自的接入说明。多个框架共用的 PubMed 和 Europe PMC 接口集中在 [shared/retrieval](shared/retrieval/)。
 
+[CycleResearcher](CycleResearcher/) 已取得官方源码，拟用现有主测题评估“从文献提出想法，再用评审挑选候选”的表现。原工作的机器学习论文写作与评审数据保留为扩展选项。[官方代码入口](CycleResearcher/code/) · [原数据如何构建、是否适合出题](CycleResearcher/data/)
+
 ## 换机器时
 
 主仓库保存自建任务表、代码、固定的上游提交和获取说明。BioVerge 大数据、上游独立检出、文献缓存与每次运行的原始输出保留在本机。新机器按各工作的代码说明恢复上游。下载前将下列路径按行加入主仓库的 `.git/info/exclude`，避免误提交本地材料。
@@ -27,6 +29,7 @@
 /MOOSE-Chem/code/upstream/
 /MOOSE-Chem/data/official/
 /MOOSE-Chem/local/
+/CycleResearcher/code/upstream/
 /.local/
 /runs/
 ```
