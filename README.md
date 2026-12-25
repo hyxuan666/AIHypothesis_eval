@@ -14,7 +14,7 @@
 
 [直接生成](baselines/direct/)、[生成后排名](baselines/generate_rank/)和[思维树](baselines/tree_of_thoughts/)作为通用对照归入 `baselines/`。[OpenScientist](OpenScientist/)、[Co-Scientist](Co-Scientist/) 和 [Robin](Robin/) 已留有各自的接入说明。多个框架共用的 PubMed 和 Europe PMC 接口集中在 [shared/retrieval](shared/retrieval/)。
 
-[CycleResearcher](CycleResearcher/) 已取得官方源码，拟用现有主测题评估“从文献提出想法，再用评审挑选候选”的表现。原工作的机器学习论文写作与评审数据保留为扩展选项。[官方代码入口](CycleResearcher/code/) · [原数据如何构建、是否适合出题](CycleResearcher/data/)
+[CycleResearcher](CycleResearcher/) 提供通用大模型的假设生成与单条评审入口。生成器可读取空库、本地文献库或冻结证据包，输出主张、机制、原理、论据和预测。两个角色可使用同一基座，供跨框架对照。[运行与配置](CycleResearcher/code/) · [原论文数据](CycleResearcher/data/)
 
 ## 换机器时
 
