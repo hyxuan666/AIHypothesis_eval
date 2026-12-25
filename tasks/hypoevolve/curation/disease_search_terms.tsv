@@ -1,0 +1,31 @@
+tcga	terms
+ACC	adrenocortical carcinoma|adrenal cortical carcinoma|adrenal cortex carcinoma|adrenocortical cancer|adrenal cancer|adrenal cortex neoplasms|adrenal cortical neoplasm
+BLCA	bladder cancer|bladder carcinoma|urothelial cancer|urothelial carcinoma|transitional cell carcinoma|urinary bladder neoplasms|bladder neoplasms
+BRCA	breast cancer|breast carcinoma|mammary cancer|mammary carcinoma|breast neoplasm|triple negative breast|TNBC|breast neoplasms|mammary neoplasms|MCF-7|MDA-MB-231
+CESC	cervical cancer|cervical carcinoma|cervix cancer|cervix carcinoma|cervical adenocarcinoma|cervical squamous|uterine cervical neoplasms|cervix neoplasms|HeLa
+CHOL	cholangiocarcinoma|bile duct cancer|biliary tract cancer|bile duct carcinoma|bile duct neoplasms
+COAD	colon cancer|colon adenocarcinoma|colonic carcinoma|colorectal cancer|colorectal carcinoma|colorectal adenocarcinoma|colonic neoplasms|colorectal neoplasms|HCT116|HT-29
+DLBC	diffuse large B cell lymphoma|DLBCL|large B cell lymphoma|lymphoma, large B-cell, diffuse
+ESCA	esophageal cancer|oesophageal cancer|esophageal carcinoma|oesophageal carcinoma|esophageal adenocarcinoma|ESCC|esophageal neoplasms|oesophageal neoplasms
+GBM	glioblastoma|GBM|high grade glioma|malignant glioma|glioblastoma multiforme|U87MG|U-87 MG
+HNSC	head and neck cancer|head and neck squamous|HNSCC|oral squamous cell carcinoma|oropharyngeal carcinoma|laryngeal squamous cell carcinoma|head and neck neoplasms|mouth neoplasms|oral cancer
+KIRC	clear cell renal|kidney cancer|renal cell carcinoma|ccRCC|kidney neoplasms|renal carcinoma|786-O
+KIRP	papillary renal|kidney cancer|renal cell carcinoma|kidney neoplasms|renal carcinoma
+LAML	acute myeloid leukemia|acute myelogenous leukemia|acute myeloid leukaemia|acute promyelocytic leukemia|AML|leukemia, myeloid, acute|acute nonlymphocytic leukemia|HL-60
+LGG	glioma|astrocytoma|oligodendroglioma|oligoastrocytoma|diffuse glioma|low grade glioma|lower grade glioma
+LIHC	hepatocellular carcinoma|liver cancer|hepatoma|HCC|liver neoplasms|HepG2|Huh7|Huh-7
+LUAD	lung adenocarcinoma|lung cancer|lung carcinoma|non small cell lung|NSCLC|lung neoplasms|pulmonary adenocarcinoma|A549
+LUSC	squamous cell lung|lung squamous|lung cancer|lung carcinoma|non small cell lung|NSCLC|lung neoplasms|pulmonary squamous cell carcinoma
+MESO	mesothelioma|pleural mesothelioma|malignant mesothelioma
+OV	ovarian cancer|ovarian carcinoma|ovarian adenocarcinoma|serous cystadenocarcinoma|high grade serous ovarian|HGSOC|ovarian neoplasms|ovarian epithelial carcinoma
+PAAD	pancreatic cancer|pancreatic carcinoma|pancreatic adenocarcinoma|pancreatic ductal adenocarcinoma|PDAC|pancreatic neoplasms|PANC-1|MIA PaCa-2
+PRAD	prostate cancer|prostatic carcinoma|prostate carcinoma|prostate adenocarcinoma|prostatic neoplasms|prostate neoplasms|LNCaP|DU145
+READ	rectal cancer|rectal adenocarcinoma|rectum adenocarcinoma|colorectal cancer|colorectal carcinoma|colorectal adenocarcinoma|rectal neoplasms|colorectal neoplasms
+SARC	sarcoma|liposarcoma|leiomyosarcoma|myxofibrosarcoma|synovial sarcoma|soft tissue neoplasms|soft tissue sarcoma
+SKCM	melanoma|cutaneous melanoma|skin melanoma|malignant melanoma|B16F10
+STAD	gastric cancer|stomach cancer|gastric carcinoma|gastric adenocarcinoma|stomach neoplasms|gastric neoplasms
+TGCT	testicular cancer|testicular germ cell|testicular carcinoma|seminoma|nonseminoma|testicular neoplasms|germ cell testicular tumor
+THCA	thyroid cancer|thyroid carcinoma|thyroid adenocarcinoma|thyroid neoplasms|thyroid gland neoplasms
+UCEC	endometrial cancer|endometrial carcinoma|endometrial adenocarcinoma|uterine cancer|endometrial neoplasms|uterine neoplasms
+UCS	uterine carcinosarcoma|malignant mixed mullerian tumor|malignant mixed mullerian tumour|uterine cancer|uterine neoplasms|carcinosarcoma
+UVM	uveal melanoma|ocular melanoma|choroidal melanoma|melanoma|uveal neoplasms|choroidal neoplasms|iris melanoma

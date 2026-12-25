@@ -1,0 +1,31 @@
+tcga	primary_disease	subtype_codes	lineage
+ACC		ACC	Adrenal Gland
+BLCA		BLCA	Bladder/Urinary Tract
+BRCA		BRCA|BRCANOS|BRCNOS|IDC|ILC	Breast
+CESC		CEAD|CESC|ECAD	Cervix
+CHOL		CHOL|EHCH|IHCH	Biliary Tract
+COAD	Colorectal Adenocarcinoma		Bowel
+DLBC		ABC|DLBCLNOS|GCB	Lymphoid
+ESCA		ESCA|ESCC	Esophagus/Stomach
+GBM	Adult-Type Diffuse Glioma		CNS/Brain
+HNSC		HNSC|HPHSC|LXSC|OCSC|OPHSC|SNSC	Head and Neck
+KIRC	Renal Cell Carcinoma		Kidney
+KIRP	Renal Cell Carcinoma		Kidney
+LAML	Acute Myeloid Leukemia		Myeloid
+LGG	Adult-Type Diffuse Glioma		CNS/Brain
+LIHC		HCC	Liver
+LUAD		LUAD	Lung
+LUSC		LUSC	Lung
+MESO		PLBMESO|PLEMESO|PLMESO|PLSMESO	Pleura
+OV		HGSOC|SOC	Ovary/Fallopian Tube
+PAAD		PAAD	Pancreas
+PRAD		PRAD	Prostate
+READ	Colorectal Adenocarcinoma		Bowel
+SARC		DDLS|LMS|MFH|MFS|SYNS	Soft Tissue
+SKCM		ACRM|SKCM	Skin
+STAD		DSTAD|MSTAD|SSRCC|STAD|TSTAD	Esophagus/Stomach
+TGCT		EMBCA|TYST	Testis
+THCA		THFO|THPA	Thyroid
+UCEC		UCCC|UCEC	Uterus
+UCS		UCS	Uterus
+UVM		UM	Eye

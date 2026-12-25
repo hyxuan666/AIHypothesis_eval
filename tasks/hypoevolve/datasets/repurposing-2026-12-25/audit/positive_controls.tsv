@@ -1,0 +1,9 @@
+ingredient	tcga	pmid	source	retrieved_utc	recovered
+tadalafil	HNSC	34911681	pubmed	2026-12-25T03:49:39.847803+00:00	True
+tadalafil	HNSC	34911681	europe_pmc	2026-12-25T03:50:09.866232+00:00	True
+fenofibrate	GBM	42069577	pubmed	2026-12-25T03:50:14.323260+00:00	True
+fenofibrate	GBM	42069577	europe_pmc	2026-12-25T03:50:27.806183+00:00	True
+omeprazole	BRCA	34400413	pubmed	2026-12-25T03:50:29.083077+00:00	True
+omeprazole	BRCA	34400413	europe_pmc	2026-12-25T03:50:32.911045+00:00	True
+clocortolone	HNSC	29927717	pubmed	2026-12-25T03:50:36.998259+00:00	True
+clocortolone	HNSC	29927717	europe_pmc	2026-12-25T03:50:44.396113+00:00	True

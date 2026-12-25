@@ -1,0 +1,167 @@
+{
+  "drug.target.interaction.tsv.gz": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/2027/drug.target.interaction.tsv.gz",
+    "sha256": "1908684983a79a067a44da952e1f6fd26b0f34cc36560cd9be0f0843bbfee1e1",
+    "bytes": 956583
+  },
+  "FDA_Approved.csv": {
+    "url": "https://unmtid-dbs.net/download/DrugCentral/static/FDA_Approved.csv",
+    "sha256": "e645cf89a6f2f01317b9a42354ba761c13b21908c0212444f6aead0791a88186",
+    "bytes": 42482
+  },
+  "openfda-20261224.zip": {
+    "url": "https://download.open.fda.gov/drug/drugsfda/drug-drugsfda-0001-of-0001.json.zip",
+    "sha256": "6e3886d6ef56ab1c8dec842f6f82353958173c77d747995e9b05dc88f5edfc33",
+    "bytes": 9471048
+  },
+  "hgnc_complete_set.txt": {
+    "url": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+    "sha256": "fc4222387a3a348f28f535ceb61155ac4924812ce980af51b7a36c9db09a2165",
+    "bytes": 17077322
+  },
+  "depmap-release.csv": {
+    "url": "https://depmap.org/portal/api/no-captcha/download/files",
+    "sha256": "cb2534bcb5390743e75e845eca91c821fd9b3bcd3f3f6550aed555f4cb127d75",
+    "bytes": 235,
+    "note": "Local extract of the two official release-manifest rows; digest refers to the extract"
+  },
+  "Model_hf.csv": {
+    "url": "https://huggingface.co/datasets/ChanghaoKan/crispr-depmap/resolve/main/Model.csv",
+    "sha256": "ea4e0b2a3bc806f81df62689a5ae75f1a100135727a3d7b8a4c7ccc8815183f8",
+    "bytes": 697455,
+    "note": "MD5 a15d75dffcc5219111ca39598948df9a; model labels match DepMap 26Q1"
+  },
+  "depmap_chronos.provenance.json": {
+    "url": "https://raw.githubusercontent.com/ChanghaoKan/crispr-score-analyzer/main/data/depmap_chronos.provenance.json",
+    "sha256": "8443a7c2717644dcd6f83017b49b2d81fd1fa207fca714b0a661b0617d2fa2a5",
+    "bytes": 938
+  },
+  "depmap_chronos.npz": {
+    "url": "https://github.com/ChanghaoKan/crispr-score-analyzer/blob/main/data/depmap_chronos.npz",
+    "sha256": "ddf274da2aa5f89cf630bc8150dcd3a2c722466bd18ff6fb6d18fe161f8a0c67",
+    "bytes": 92284483,
+    "release": "DepMap Public 26Q3",
+    "score_type": "Chronos Gene Effect",
+    "source": "https://depmap.org/portal/",
+    "retrieved": "2026-11-21",
+    "files": {
+      "CRISPRGeneEffect.csv": {
+        "bytes": 497139964,
+        "md5": "a0a87b48137996f620437604b8c2eb79",
+        "sha256": "1e0c492944a7297c0eda179081a1e81a1cfe41a97628facd7eddbdda1a7504ee"
+      },
+      "Model.csv": {
+        "bytes": 789805,
+        "md5": "a7423dbf345fcf5a822ab5fc7e854e5c",
+        "sha256": "65eb1895800e71a963a3ab56e5d08c8d006cb0d9e7aa68f7e34a3810a2a3cbc7"
+      }
+    },
+    "matrix_sha256": "ddf274da2aa5f89cf630bc8150dcd3a2c722466bd18ff6fb6d18fe161f8a0c67",
+    "n_models": 1361,
+    "n_genes": 18434,
+    "score_dtype": "float32",
+    "float32_max_abs_error_first_100_genes": 1.1905129371214684e-07,
+    "lineage_column": "OncotreeLineage",
+    "name_column": "CellLineName",
+    "terms": "DepMap portal terms cover this matrix. The MIT license covers only the application code."
+  },
+  "drug_molecule_00000000.parquet": {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/drug_molecule/",
+    "sha256": "be65749aa1dbcc68d0930f8ac18126cec5c2bc2c0f232f11e8530dad4ba0585c",
+    "bytes": 6867467
+  },
+  "drug_mechanism_of_action_00000000.parquet": {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/drug_mechanism_of_action/",
+    "sha256": "8484accd3383837e0eaac2164eed89991daf58dc93f0a599072fb7e5ef4f6c28",
+    "bytes": 322830
+  },
+  "clinical_indication_00000000.parquet": {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/clinical_indication/",
+    "sha256": "e10ced7ce09495cd3fa6e7cb94e81e083aed78ee399424730d567243b49a38d8",
+    "bytes": 4989955
+  },
+  "disease_00000000.parquet": {
+    "url": "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/disease/",
+    "sha256": "a89b8b8b89bad168016e6ff8302d2bcc8d9b7f9cbb35c459ef847c36a4f17aed",
+    "bytes": 6346458
+  },
+  "open_targets_associations": {
+    "release": "26.09",
+    "columns": [
+      "diseaseId",
+      "targetId",
+      "associationScore"
+    ],
+    "part_urls": {
+      "association_overall_direct": [
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00000-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00001-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00002-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00003-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00004-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00005-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00006-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00007-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00008-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00009-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00010-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00011-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00012-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_direct/part-00013-a3ed3cdf-4640-405e-af76-16c0f0fba85a-c000.zstd.parquet"
+      ],
+      "association_overall_indirect": [
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00000-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00001-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00002-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00003-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00004-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00005-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00006-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00007-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00008-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00009-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00010-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00011-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00012-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00013-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00014-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00015-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00016-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00017-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00018-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00019-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00020-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00021-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00022-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00023-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00024-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00025-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00026-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00027-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00028-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00029-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00030-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00031-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00032-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00033-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00034-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00035-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00036-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00037-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet",
+        "https://ftp.ebi.ac.uk/pub/databases/opentargets/platform/26.09/output/association_overall_indirect/part-00038-3674162f-e2e6-4aaa-bc45-86ea584c3d56-c000.zstd.parquet"
+      ]
+    },
+    "filtered_rows": {
+      "direct": 141931,
+      "indirect": 171057
+    },
+    "filtered_triples_sha256": {
+      "direct": "08f73021a1b749161e8217d73b64f0ec72e09c87a89738480320d79849a3fad3",
+      "indirect": "7cf0caaeb7a70a19a6cba035d034b657ef1beac884709b5ef6ad7c5a39a06684"
+    }
+  },
+  "workbook": {
+    "file": "hypoevolve_inspired_30_cancers_60_drugs_candidate_set.xlsx",
+    "sha256": "1c16e0da084cfb75a9c520b4939043364d2ddeaf7c11951c4a1139abf39db850"
+  }
+}
