@@ -1,6 +1,6 @@
 {
   "profile": "hypoevolve-method-defaults-v1-not-cost-matched",
-  "budget": {"max_calls": 10000, "max_completion_tokens": 2048},
+  "budget": {"max_calls": 10000},
   "methods": {
     "direct": {},
     "generate_rank": {"candidates": 6},

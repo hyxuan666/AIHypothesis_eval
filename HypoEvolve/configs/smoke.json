@@ -1,6 +1,6 @@
 {
   "profile": "hypoevolve-development-protocol-smoke-v1",
-  "budget": {"max_calls": 128, "max_completion_tokens": 2048},
+  "budget": {"max_calls": 128},
   "methods": {
     "direct": {},
     "generate_rank": {"candidates": 3},

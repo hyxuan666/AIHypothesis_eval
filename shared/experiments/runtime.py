@@ -66,11 +66,16 @@ class Context:
         payload = {**copy.deepcopy(data or {}), "task": copy.deepcopy(self.adapter.task),
                    "records": copy.deepcopy(self.adapter.records)}
         entry = {"call_id": len(self.calls) + 1, "role": role, "usage": None, "status": "requested"}
+        if hasattr(self.chat, "describe_role"):
+            entry.update(self.chat.describe_role(role, payload))
         self.calls.append(entry)
         self.emit("request", {**entry, "prompt": prompt, "payload": payload})
         start = time.monotonic()
         try:
-            raw, meta = self.chat(prompt, payload)
+            if hasattr(self.chat, "call_role"):
+                raw, meta = self.chat.call_role(role, prompt, payload)
+            else:
+                raw, meta = self.chat(prompt, payload)
             entry.update(meta)
             entry.update(status="responded", elapsed_seconds=time.monotonic() - start)
             self.emit("response", {**entry, "raw": raw})

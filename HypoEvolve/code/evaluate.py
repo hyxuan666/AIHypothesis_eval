@@ -39,6 +39,9 @@ def evaluate(run_dir, score_file, allow_fixture=False):
         raise ValueError("Frozen answer hash does not match")
     if frozen["selected"] != result["selected"] or frozen["answer"] != result["submission"] or frozen["input_hash"] != result["input_hash"]:
         raise ValueError("Frozen answer and run result differ")
+    if (frozen.get("comparison_mode", "shared_backbone") != result.get("comparison_mode", "shared_backbone") or
+            frozen.get("model_request_hash") != result.get("model_request_hash")):
+        raise ValueError("Frozen model request condition and run result differ")
     candidates = [json.loads(line) for line in (run_dir / "candidates.jsonl").read_text(encoding="utf-8-sig").splitlines()]
     if digest(candidates) != frozen["pool_hash"]:
         raise ValueError("Candidate pool differs from the frozen pool")
@@ -67,6 +70,8 @@ def evaluate(run_dir, score_file, allow_fixture=False):
             "random_expectation": sum(present) / len(present) if present and len(present) == len(candidates) else None}
     first = (result.get("method_details") or {}).get("direct_selected")
     return {"task_id": frozen["answer"]["task_id"], "method": frozen["method"],
+            "comparison_mode": frozen.get("comparison_mode", "shared_backbone"),
+            "model_request_hash": frozen.get("model_request_hash"),
             "execution_mode": frozen["execution_mode"], "selected": frozen["selected"],
             "answer_hash": frozen["answer_hash"], "score_file_hash": digest(score_file.read_text(encoding="utf-8-sig")),
             "metrics": summary, "candidate_scores": evaluated,

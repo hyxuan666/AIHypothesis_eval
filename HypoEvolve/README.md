@@ -1,5 +1,7 @@
 # HypoEvolve · 癌症药物重定位
 
+**配置模型：[model_requests.json](model_requests.json)**；密钥填根目录本地 `.env` 的 `HYPOEVOLVE_API_KEY`。[填写说明与单癌种启动命令](../MODEL_CONFIGURATION.md)。九种方法在本任务上默认共享同一模型和请求参数。
+
 **找数据**　[60 种药物及其标准 ID](data/vocabulary.tsv) · [30 个癌种及其开发/测试划分](data/cancers.tsv) · [30 道正式题面](data/tasks.jsonl) · [1,800 个配对的筛查记录](data/audit/pair_screen.tsv)
 
 **找代码**　[数据整理、核验与评分](code/curation/) · [演化框架复现记录](code/)

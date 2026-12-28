@@ -1,5 +1,7 @@
 # BioVerge 生物医学关系预测
 
+**模型配置预留：[model_requests.json](model_requests.json)**。请登记截止于 2023 年的实际模型与来源；密钥填根目录本地 `.env` 的 `BIOVERGE_API_KEY`。本任务的九框架适配尚未接入统一入口，[配置说明](../MODEL_CONFIGURATION.md)区分了当前可跑的 HypoEvolve 与后续接入范围。
+
 一题给定两个有顺序的实体，提交关系类型和一句能解释该关系的假设。历史库收录 2024-01-01 前的三元组和 PubMed 文献，测试集取自 2024 年报道的糖尿病相关关系。本机题表有 177 题，来自 135 个不同 PMID。一篇论文可贡献多题。[上游项目](https://github.com/Fuyi-Yang/BioVerge) · [论文与指标定义](https://arxiv.org/html/2511.08866v1)
 
 本机原始题表为 `BioVerge/data/topk_test_set.csv`，同目录存放知识图谱和文章表。官方实现位于 `BioVerge/code/upstream/`，包含单、双智能体两种生成—自评—修订循环，两者分别共享和隔离生成与自评的记忆。[代码与安装入口](code/) · [首轮实验方案](pilot.md)

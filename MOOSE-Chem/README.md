@@ -1,5 +1,7 @@
 # MOOSE-Chem
 
+**模型配置预留：[model_requests.json](model_requests.json)**。2024 年论文再发现主对照登记截止于 2023 年的实际模型；密钥填根目录本地 `.env` 的 `MOOSE_CHEM_API_KEY`。本任务的九框架适配尚未接入统一入口，原版化学程序仍按 [code/](code/) 运行。[配置与截止要求](../MODEL_CONFIGURATION.md)
+
 第一版 MOOSE-Chem 把化学假设生成拆成三步：从文献中找可能有用的启发，将一篇或多篇启发与研究背景组合成假设，再修订和排序。基准来自 51 篇于 2024 年首次上线的化学论文。它适合补充检验两种能力：找不找得到关键文献，以及找到了能不能把其中的思想用对。[论文与评估量表](https://arxiv.org/html/2410.07076) · [官方仓库固定版本](https://github.com/ZonglinY/MOOSE-Chem/tree/f8cda98a3bed30b0f0d85fba625e343d688461ab)
 
 | 环节 | 本项目十题辅助测评 |

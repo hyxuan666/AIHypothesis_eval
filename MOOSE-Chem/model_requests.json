@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "task": "moose_chem",
+  "_comment": "先填 defaults.model、known_training_cutoff(YYYY-MM-DD)、training_cutoff_source 和接口，密钥填本地 .env 的 MOOSE_CHEM_API_KEY。2024 论文再发现主对照要求截止于 2023 年；所有能影响搜索的内部角色都受限制。原论文实验统一 GPT-4o。本任务的九框架适配尚待接入，当前文件先供配置。",
+  "comparison_mode": "shared_backbone",
+  "cutoff_policy": {"require_known": true, "latest_allowed": "2023-12-31"},
+  "defaults": {
+    "api": "chat_completions",
+    "base_url": "https://api.openai.com/v1",
+    "api_key_env": "MOOSE_CHEM_API_KEY",
+    "model": "",
+    "known_training_cutoff": null,
+    "training_cutoff_source": null,
+    "temperature": null,
+    "max_completion_tokens": 8192,
+    "token_parameter": "max_completion_tokens",
+    "json_mode": true,
+    "timeout_seconds": 180,
+    "extra_body": {}
+  },
+  "methods": {
+    "direct": {"defaults": {}, "roles": {"generation": {}}},
+    "generate_rank": {"defaults": {}, "roles": {"generation": {}, "ranking": {}}},
+    "tree_of_thoughts": {"defaults": {}, "roles": {"planning": {}, "evaluation": {}, "generation": {}, "review": {}}},
+    "bioverge": {"defaults": {}, "roles": {"generation": {}, "evaluation": {}}},
+    "moose_chem": {"defaults": {}, "roles": {"screening": {}, "generation": {}, "feedback": {}, "evaluation": {}}},
+    "hypoevolve": {"defaults": {}, "roles": {"generation": {}, "comparison": {}, "evolution": {}}},
+    "co_scientist": {"defaults": {}, "roles": {"generation": {}, "reflection": {}, "proximity": {}, "ranking": {}, "evolution": {}, "meta_review": {}}},
+    "cycleresearcher": {"defaults": {}, "roles": {"generation": {}, "review": {}}},
+    "evodiverse": {"defaults": {}, "roles": {"generation": {}, "review": {}}}
+  }
+}

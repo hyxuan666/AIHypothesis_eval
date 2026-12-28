@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "task": "hypoevolve",
+  "_comment": "在 defaults 填模型和接口，密钥填仓库根目录本地 .env 的 HYPOEVOLVE_API_KEY。gpt-6luna 按作者候选名预填，须与服务商实际 model ID 一致；未验证该名称在官方 API 的可用性。角色空对象表示继承，主对照保持 shared_backbone。",
+  "comparison_mode": "shared_backbone",
+  "cutoff_policy": {"require_known": false, "latest_allowed": null},
+  "defaults": {
+    "api": "chat_completions",
+    "base_url": "https://api.openai.com/v1",
+    "api_key_env": "HYPOEVOLVE_API_KEY",
+    "model": "gpt-6luna",
+    "known_training_cutoff": null,
+    "training_cutoff_source": null,
+    "temperature": null,
+    "max_completion_tokens": 8192,
+    "token_parameter": "max_completion_tokens",
+    "json_mode": true,
+    "timeout_seconds": 180,
+    "extra_body": {}
+  },
+  "methods": {
+    "direct": {"defaults": {}, "roles": {"generation": {}}},
+    "generate_rank": {"defaults": {}, "roles": {"generation": {}, "ranking": {}}},
+    "tree_of_thoughts": {"defaults": {}, "roles": {"planning": {}, "evaluation": {}, "generation": {}, "review": {}}},
+    "bioverge": {"defaults": {}, "roles": {"generation": {}, "evaluation": {}}},
+    "moose_chem": {"defaults": {}, "roles": {"screening": {}, "generation": {}, "feedback": {}, "evaluation": {}}},
+    "hypoevolve": {"defaults": {}, "roles": {"generation": {}, "comparison": {}, "evolution": {}}},
+    "co_scientist": {"defaults": {}, "roles": {"generation": {}, "reflection": {}, "proximity": {}, "ranking": {}, "evolution": {}, "meta_review": {}}},
+    "cycleresearcher": {"defaults": {}, "roles": {"generation": {}, "review": {}}},
+    "evodiverse": {"defaults": {}, "roles": {"generation": {}, "review": {}}}
+  }
+}

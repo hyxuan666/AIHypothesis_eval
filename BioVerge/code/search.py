@@ -62,6 +62,7 @@ def run(ctx, config=None):
                                    f"Your current phase is {role}. " + instruction)
                 raw = ctx.call("bioverge:single" if cfg["memory"] == "single" else "bioverge:" + role, instruction, {"proposal": ctx.views([proposal])[0] if proposal else None,
                     "feedback": feedback, "memory": memory, "round": outer + 1,
+                    "phase": role,
                     "threshold": cfg["threshold"], "architecture": cfg["memory"]})
                 if raw.get("action") in ("search", "read"):
                     observation = tool(ctx, raw)

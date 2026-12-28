@@ -1,5 +1,6 @@
 """Minimal OpenAI-compatible JSON chat transport, with explicit usage on failures."""
 import json
+import copy
 import os
 import time
 from urllib.error import HTTPError, URLError
@@ -12,28 +13,50 @@ class ModelError(RuntimeError):
         self.meta = meta or {}
 
 
-def chat_client(model, max_tokens=2048, temperature=None, token_parameter="max_completion_tokens", json_mode=True):
-    base = os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1").rstrip("/")
+def chat_client(model, max_tokens=2048, temperature=None, token_parameter="max_completion_tokens", json_mode=True,
+                *, api="chat_completions", base_url=None, api_key_env="OPENAI_API_KEY", timeout_seconds=120, extra_body=None):
+    base = (base_url or os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1")).rstrip("/")
     if not model:
         raise ValueError("A model / deployment name is required")
     if token_parameter not in ("max_completion_tokens", "max_tokens"):
         raise ValueError("Unsupported completion token parameter")
+    if api not in ("chat_completions", "responses"):
+        raise ValueError("Unsupported API transport")
+    # Validate even for direct users of this transport, not only file routing.
+    if extra_body:
+        from .models import validate_extra
+        validate_extra(extra_body)
 
     def chat(prompt, payload):
-        body = {"model": model, "messages": [{"role": "system", "content": prompt},
-            {"role": "user", "content": json.dumps(payload, ensure_ascii=False)}], token_parameter: max_tokens}
-        if json_mode:
-            body["response_format"] = {"type": "json_object"}
+        content = json.dumps(payload, ensure_ascii=False, allow_nan=False)
+        if api == "responses":
+            body = {"model": model, "instructions": prompt, "input": content, "max_output_tokens": max_tokens,
+                    "store": False}
+            if json_mode:
+                body["text"] = {"format": {"type": "json_object"}}
+            endpoint = "/responses"
+        else:
+            body = {"model": model, "messages": [{"role": "system", "content": prompt},
+                {"role": "user", "content": content}], token_parameter: max_tokens}
+            if json_mode:
+                body["response_format"] = {"type": "json_object"}
+            endpoint = "/chat/completions"
         if temperature is not None:
             body["temperature"] = temperature
-        req = Request(base + "/chat/completions", data=json.dumps(body).encode("utf-8"),
+        for key, value in (extra_body or {}).items():
+            if key == "text" and isinstance(value, dict) and api == "responses":
+                body["text"] = {**body.get("text", {}), **copy.deepcopy(value)}
+            else:
+                body[key] = copy.deepcopy(value)
+        req = Request(base + endpoint, data=json.dumps(body, allow_nan=False).encode("utf-8"),
                       headers={"Content-Type": "application/json"})
-        if key := os.environ.get("OPENAI_API_KEY"):
+        if api_key_env and (key := os.environ.get(api_key_env)):
             req.add_unredirected_header("Authorization", "Bearer " + key)
         start = time.monotonic()
-        meta = {"requested_model": model, "usage": None, "max_completion_tokens": max_tokens}
+        meta = {"requested_model": model, "api": api, "usage": None, "max_completion_tokens": max_tokens,
+                "completion_token_parameter": "max_output_tokens" if api == "responses" else token_parameter}
         try:
-            with urlopen(req, timeout=120) as response:
+            with urlopen(req, timeout=timeout_seconds) as response:
                 result = json.load(response)
         except HTTPError as exc:
             raise ModelError(f"Model endpoint returned HTTP {exc.code}", meta) from exc
@@ -44,6 +67,32 @@ def chat_client(model, max_tokens=2048, temperature=None, token_parameter="max_c
         meta.update(returned_model=result.get("model"), usage=result.get("usage"),
                     elapsed_seconds=time.monotonic() - start, response_id=result.get("id"))
         try:
+            if api == "responses":
+                usage = result.get("usage")
+                if isinstance(usage, dict):
+                    meta["usage"] = {**usage, **{dest: usage[src] for src, dest in (
+                        ("input_tokens", "prompt_tokens"), ("output_tokens", "completion_tokens")) if src in usage}}
+                meta["finish_reason"] = result.get("status")
+                pieces = []
+                for item in result.get("output", []):
+                    if item.get("type") != "message":
+                        continue  # Never collect a model's private reasoning items.
+                    for part in item.get("content", []):
+                        if part.get("type") == "refusal":
+                            raise ValueError("Model refused the request")
+                        if part.get("type") == "output_text":
+                            pieces.append(part["text"])
+                output_text = "".join(pieces)
+                meta["output_text"] = output_text
+                if result.get("status") != "completed":
+                    meta["incomplete_details"] = result.get("incomplete_details")
+                    raise ValueError(f"Incomplete model output ({result.get('status')})")
+                raw = json.loads(output_text)
+                if not isinstance(raw, dict):
+                    raise ValueError("Model output is not a JSON object")
+                # Successful parsed output is journaled separately by Context.
+                meta.pop("output_text", None)
+                return raw, meta
             choice = result["choices"][0]
             if not isinstance(choice, dict):
                 raise ValueError("Model choice must be a JSON object")
@@ -53,7 +102,7 @@ def chat_client(model, max_tokens=2048, temperature=None, token_parameter="max_c
             raw = json.loads(choice["message"]["content"])
             if not isinstance(raw, dict):
                 raise ValueError("Model output is not a JSON object")
-        except (KeyError, IndexError, TypeError, ValueError) as exc:
+        except (KeyError, IndexError, TypeError, ValueError, AttributeError) as exc:
             # Preserve malformed/truncated public answer text for diagnosis;
             # never record authorization headers or HTTP error response bodies.
             if isinstance(result.get("choices"), list) and result["choices"]:
