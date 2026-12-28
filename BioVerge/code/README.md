@@ -1,5 +1,7 @@
 # BioVerge 官方实现
 
+本项目另有[固定证据下的搜索适配](search.py)及 [HypoEvolve 绑定](adapters/hypoevolve.py)，支持分离记忆、共享记忆和单智能体分阶段运行。它将上游实体/图谱工具替换为共同冻结文献的搜索与读取，实验标签为 `BioVerge/frozen-evidence-adaptation-v1`。[统一运行说明](../../shared/experiments/) · [与官方实现的差异](../../HypoEvolve/code/implementation.md)
+
 本机源码在 `BioVerge/code/upstream/`，原始数据在 `BioVerge/data/`。上游 `data` 入口已连接到这份数据，两条路径读取同一份题表和图谱。[固定版本与上游环境说明](https://github.com/Fuyi-Yang/BioVerge/tree/8f28752451b89fcefb418ba3405b35d0af440069)
 
 换机器时，从主仓库根目录执行以下命令，再按上游 README 下载并解包数据到 `BioVerge/data/`。下载与独立检出的本地排除规则见[主仓库说明](../../README.md)。

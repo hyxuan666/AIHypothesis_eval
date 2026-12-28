@@ -1,5 +1,7 @@
 # MOOSE-Chem 代码
 
+面向 HypoEvolve 的[通用搜索流程](search.py)与[任务绑定](adapters/hypoevolve.py)已接通：筛选启发、分支变异/修订、分支内与跨启发重组、评分及 beam 均独立于具体提交字段。该入口是固定证据下的任务迁移版，上游化学实验仍按下文运行。[统一入口](../../shared/experiments/) · [来源和差异](../../HypoEvolve/code/implementation.md)
+
 官方代码与数据已独立检出到本机 `MOOSE-Chem/code/upstream/`。新机器从主仓库根目录执行下列命令，可恢复同一版本。[上游代码、依赖和使用说明](https://github.com/ZonglinY/MOOSE-Chem/tree/f8cda98a3bed30b0f0d85fba625e343d688461ab)
 
 ```sh

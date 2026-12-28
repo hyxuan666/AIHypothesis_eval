@@ -1,5 +1,7 @@
 # 运行双池搜索
 
+HypoEvolve 的新受控适配由 [controlled.py](controlled.py) 直接复用现有 `Search`，注入共用题面、原生六字段校验、提示词和提交转换；冷热池与交换规则保留。[统一入口](../../shared/experiments/) · [任务绑定](adapters/hypoevolve.py) · [实现差异](../../HypoEvolve/code/implementation.md)。以下旧入口继续兼容，实验标签与新提示词版本分开记录。
+
 从主仓库根目录运行。Python 3.10+ 标准库即可。通用模型接口复用 [CycleResearcher 适配层](../../CycleResearcher/code/)，使用 `OPENAI_API_KEY` 与可选的 `OPENAI_BASE_URL`，服务须支持 Chat Completions 的 JSON 对象模式和 `max_completion_tokens`。默认评审与生成同基座，也可单独传 `--judge-model`。原版三类任务的依赖只在运行作者程序时使用。
 
 ## 运行一个开发题

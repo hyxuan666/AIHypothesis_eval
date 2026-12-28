@@ -102,7 +102,8 @@ def shortlist(ranked):
 
 
 class Search:
-    def __init__(self, config, task, evidence, generator, judge, emit):
+    def __init__(self, config, task, evidence, generator, judge, emit, *,
+                 proposal_validator=None, submission_fn=None, generator_prompt=None, scorer=None):
         if task["task_id"] != evidence["task_id"]:
             raise ValueError("Task and evidence packet mismatch")
         self.config = config
@@ -111,6 +112,10 @@ class Search:
         self.generator = generator
         self.judge = judge
         self.emit = emit
+        self.proposal_validator = proposal_validator or validate_idea
+        self.submission_fn = submission_fn or submission
+        self.generator_prompt = GENERATOR if generator_prompt is None else generator_prompt
+        self.scorer = scorer or score
         self.rng = random.Random(config.seed)
         self.swap_rng = random.Random(config.seed + 1)
         self.pools = {p: [] for p in POOLS}
@@ -153,8 +158,8 @@ class Search:
         try:
             style = ("Prefer a well-grounded, specific explanation." if pool == "cold" else
                      "Explore a distinct, plausible alternative that can be disproved.")
-            raw, _ = self.call("generator", self.generator, GENERATOR + "\n" + OPERATORS[operator] + " " + style, payload)
-            idea = validate_idea(raw, self.task, self.evidence["records"])
+            raw, _ = self.call("generator", self.generator, self.generator_prompt + "\n" + OPERATORS[operator] + " " + style, payload)
+            idea = self.proposal_validator(raw, self.task, self.evidence["records"])
             citations = [(c["source_id"], c["quote"]) for c in idea["support"]]
             if len(citations) != len(set(citations)):
                 raise ValueError("Repeated source and quote in the same card")
@@ -163,7 +168,7 @@ class Search:
                 attempt.update(status="duplicate", duplicate_of=self.seen[signature])
                 return
             card = {"candidate_id": cid, "idea": idea, "parents": parents, "birth_pool": pool, "slot": attempt["slot"]}
-            card.update(score(card, self.task, self.evidence,
+            card.update(self.scorer(card, self.task, self.evidence,
                               lambda p, d: self.call("judge", self.judge, p, d)))
         except (KeyError, ValueError, TypeError, IndexError) as error:
             if isinstance(error.__cause__, HTTPError):
@@ -219,7 +224,7 @@ class Search:
         best = ranked[0] if ranked else None
         return {"method": METHOD, "config": asdict(self.config), "task": self.task, "evidence": self.evidence,
                 "status": "complete" if best else "no_valid_candidate", "selected": best["candidate_id"] if best else None,
-                "submission": submission(self.task, best["idea"]) if best else None,
+                "submission": self.submission_fn(self.task, best["idea"]) if best else None,
                 "shortlist": shortlist(ranked), "distinct_choices": len({c["idea"]["choice"] for c in ranked}
                                                                        - {None}),
                 "archive": self.archive, "final_pools": self.pools, "swaps": self.swaps, "xi_final": self.xi,

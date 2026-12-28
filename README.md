@@ -12,7 +12,7 @@
 
 ## 接下来先开发什么
 
-**第一个交付物是一份可重算的同池对照结果。** 在 BioVerge 开发题上固定同一模型、题面和历史证据，生成一批有序候选，让直接生成取第一条，排序器从打乱顺序的同一批候选中选一条。保存两者的首选后再读答案，同时计算随机选择的期望分、池内最好分和额外排序成本。用 HypoEvolve 的开发癌种复用这条流程，验证只需替换题面和阅卷器。[BioVerge 开发题方案](BioVerge/pilot.md) · [癌种划分](HypoEvolve/data/cancers.tsv)
+**当前先接好框架和 HypoEvolve 适配，再在一两个开发癌种上试跑。** 九种方法已有统一入口，搜索机制与任务输入输出分开；各角色共用癌种、60 药、冻结证据和任务判定标准。优先使用 `C003/BRCA`、`C020/PAAD`，先检查真实模型输出，再冻结正式预算。同池“第一条与排序首选”仍是首组对照。[运行说明](shared/experiments/) · [实现来源与提示词差异](HypoEvolve/code/implementation.md) · [BioVerge 开发题方案](BioVerge/pilot.md)
 
 | 计划阶段 | 开发工作与验收 |
 | --- | --- |
@@ -25,7 +25,7 @@
 
 **两层比较分别出表。** 系统级保留各系统的角色和决策流程，记录上游版本与适配差异。机制级复用题面、卡片、基座、证据和预算，比较直接生成、同池排序、树搜索、CycleResearcher 式单条评审、EvoDiverse 双池搜索。等成本对照允许简单方法在同一预算内追加独立采样。原框架主动检索与计划中的通用检索智能体对照共用冻结语料和查询额度，结果与固定证据包实验分列。PubMed 和 Europe PMC 用于预先准备快照。[共用检索入口](shared/retrieval/)
 
-**当前进度。** 两个主任务已有本地数据，HypoEvolve 已有 30 个癌种的冻结题面与离线评分准备代码，MOOSE-Chem 的十题清单已就绪。CycleResearcher 与 EvoDiverse 已有可执行适配和离线流程测试；三个基线目录目前是方法说明，统一批量运行、同池选优和正式结果汇总仍待开发。
+**当前进度。** HypoEvolve 的三条基线及 BioVerge、MOOSE-Chem、HypoEvolve、Co-Scientist、CycleResearcher-inspired、EvoDiverse-inspired 共九种方法已有可执行适配、批量入口、首选冻结和独立离线阅卷。乳腺癌与胰腺癌的离线模拟流程已通过，尚未取得真实模型成绩。BioVerge 官方数据、HypoEvolve 的 30 个癌种题面与评分准备、MOOSE-Chem 十题清单继续保留。完整官方系统、受控适配和论文重实现须按各自标签区分。
 
 主模型、每题预算、盲评人手和最终测试规模仍待确定。数字化预算可先用开发题的实测用量估算；计划中的可选扩展不占第一轮开发名额。
 
@@ -33,7 +33,7 @@
 
 一篇工作占一个顶层目录。该工作的 `data/` 放题目、划分和数据说明，`code/` 放复现与适配代码。上游有公开仓库时独立检出到 `code/upstream/`。要把方法跑在另一套题上时，在**方法自己的目录**添加相应的输入输出适配，所有方法共用出题方的数据和评分规则。等到有实际实验时，再将可复跑的配置放进对应工作的目录。
 
-[直接生成](baselines/direct/)、[生成后排名](baselines/generate_rank/)和[思维树](baselines/tree_of_thoughts/)归入 `baselines/`。[Co-Scientist](Co-Scientist/) 计划复现两两竞争与修订，并记录复现范围。[OpenScientist](OpenScientist/) 与 [Robin](Robin/) 属于可选扩展，先保留案例与接入资料。
+[直接生成](baselines/direct/)、[生成后排名](baselines/generate_rank/)和[思维树](baselines/tree_of_thoughts/)归入 `baselines/`。[Co-Scientist](Co-Scientist/) 已提供生成、反思、接近度、两两竞争、演化与元评审的有界机制实现，复现范围单独记录。[OpenScientist](OpenScientist/) 与 [Robin](Robin/) 属于可选扩展，先保留案例与接入资料。
 
 [CycleResearcher](CycleResearcher/) 提供通用大模型的假设生成与单条评审入口。生成器可读取空库、本地文献库或冻结证据包，输出主张、机制、原理、论据和预测。两个角色可使用同一基座，供跨框架对照。[运行与配置](CycleResearcher/code/) · [原论文数据](CycleResearcher/data/)
 

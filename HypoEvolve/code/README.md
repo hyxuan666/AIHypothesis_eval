@@ -1,6 +1,10 @@
 # HypoEvolve 复现记录
 
-[curation/](curation/) 已有本项目的癌种映射、文献筛查、输入准备和离线评分程序。[冻结版本说明](../data/)列出可执行命令。后续演化搜索实现归本目录，与数据整理分开维护。
+已新增[独立遗传搜索控制器](search.py)、[任务输入输出](task.py)、[官方提示词骨干](prompts.py)和[冻结后阅卷](evaluate.py)。九种方法通过 `python -m shared.experiments.run` 共用这份癌种任务适配，现有数据整理代码仍在 `curation/`。
+
+[直接运行与环境说明](../../shared/experiments/README.md) · [逐方法来源与复现差异](implementation.md) · [开发小配置](../configs/smoke.json) · [各方法默认配置](../configs/method_defaults.json)
+
+[curation/](curation/) 已有本项目的癌种映射、文献筛查、输入准备和离线评分程序。[冻结版本说明](../data/)列出可执行命令。演化搜索与数据整理分开维护。
 
 目标版本是 Liu 等的 arXiv:2609.15938v1。实验为 34 个癌种的药物重定位。论文给出比较式评分、父代选择、交叉、变异和保留下一代的规则，搜索结束后再用外部数据评分。[论文与附录](https://arxiv.org/html/2609.15938v1)
 

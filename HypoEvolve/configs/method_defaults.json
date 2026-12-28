@@ -1,0 +1,15 @@
+{
+  "profile": "hypoevolve-method-defaults-v1-not-cost-matched",
+  "budget": {"max_calls": 10000, "max_completion_tokens": 2048},
+  "methods": {
+    "direct": {},
+    "generate_rank": {"candidates": 6},
+    "tree_of_thoughts": {"branching": 3, "beam": 3, "depth": 3},
+    "bioverge": {"rounds": 10, "inner_steps": 10, "threshold": 50, "memory": "separate"},
+    "moose_chem": {"rounds": 3, "beam": 15, "screen_window": 15, "screen_keep": 3, "inspirations": 3, "mutations": 3, "refinement_steps": 2},
+    "hypoevolve": {"population": 6, "offspring": 6, "generations": 3, "crossover_rate": 0.6, "mutation_rate": 0.15, "bt_prior": 0.5, "parent_selection": "tournament"},
+    "co_scientist": {"population": 6, "offspring": 6, "rounds": 3, "matches": 30, "reflection_passes": 3, "elo_k": 32, "evolve": true},
+    "cycleresearcher": {"candidates": 6},
+    "evodiverse": {"slots": 48, "capacity": 4}
+  }
+}

@@ -13,7 +13,7 @@ If no premises were cited return an empty array."""
 SUPPORT_VALUE = {"entails": 1, "partial": 0.5, "unsupported": 0, "contradicts": 0}
 
 
-def score(card, task, evidence, judge):
+def score(card, task, evidence, judge, *, task_view=None):
     checks = []
 
     def judge_with_checks(prompt, payload):
@@ -31,7 +31,7 @@ def score(card, task, evidence, judge):
                            "reason": text(item["reason"], "evidence check reason")})
         return raw, call
 
-    report = review({**card, "task": task, "retrieval": evidence}, judge_with_checks)
+    report = review({**card, "task": task, "retrieval": evidence}, judge_with_checks, task_view=task_view)
     scores = report["scores"]
     parts = {k: scores[k] / 4 for k in ("task_fit", "mechanistic_coherence", "testability")}
     if evidence["records"]:

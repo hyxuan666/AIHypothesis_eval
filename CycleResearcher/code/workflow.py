@@ -56,6 +56,14 @@ def validate_idea(raw, task, records):
         if paper is None or not any(citation["quote"] in paper[f] for f in ("abstract", "title")):
             raise ValueError(f"Untraceable source or quote: {citation['source_id']}")
         idea["support"].append(citation)
+    # Optional task codec fields remain visible to reviewers without changing the
+    # legacy generator contract. They contain proposal content, not hidden scores.
+    if "summary" in raw:
+        idea["summary"] = text(raw["summary"], "summary")
+    if "targets" in raw:
+        if not isinstance(raw["targets"], list) or not raw["targets"]:
+            raise ValueError("targets must be a nonempty array")
+        idea["targets"] = [text(value, "target") for value in raw["targets"]]
     return idea
 
 
@@ -67,13 +75,20 @@ def generate(task, chat, knowledge=None):
             "idea": idea, "submission": submission(task, idea), "generation_call": call}
 
 
-def review(candidate, chat):
+def review(candidate, chat, *, task_view=None):
     task = candidate["task"]
     if candidate["retrieval"]["task_id"] != task["task_id"]:
         raise ValueError("Candidate and evidence task IDs differ")
-    fields = {"hypoevolve": ("tcga", "cancer"), "bioverge": ("source_entity", "target_entity"),
-              "open": ("survey",)}
-    task = {k: task[k] for k in ("kind", "task_id", "question", "choices", *fields[task["kind"]])}
+    if task_view is None:
+        fields = {"hypoevolve": ("tcga", "cancer"), "bioverge": ("source_entity", "target_entity"),
+                  "open": ("survey",)}
+        task = {k: task[k] for k in ("kind", "task_id", "question", "choices", *fields[task["kind"]])}
+    else:
+        # A trusted task adapter can supply its own allowlisted public projection.
+        # This keeps future task schemas out of the generic reviewer and scheduler.
+        if task_view["task_id"] != task["task_id"]:
+            raise ValueError("Public review task view belongs to a different task")
+        task = dict(task_view)
     records = [{k: r[k] for k in ("id", "title", "abstract")} for r in candidate["retrieval"]["records"]]
     supplied = candidate["idea"]
     if isinstance(supplied, str):

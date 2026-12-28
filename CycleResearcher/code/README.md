@@ -1,5 +1,7 @@
 # 通用大模型生成器与评审器
 
+HypoEvolve 的新一轮对照使用[独立搜索入口](search.py)与[任务适配](adapters/hypoevolve.py)，共享 HypoEvolve 官方提示词的任务骨干、完整药表和冻结证据，并复用下述单条评审实现。[统一批量运行](../../shared/experiments/) · [适配差异](../../HypoEvolve/code/implementation.md)。以下旧入口继续兼容，但其旧提示词配置不与新适配版混为同一实验。
+
 从仓库根目录启动，只用 Python 3.10+ 标准库。两个角色都走兼容 OpenAI Chat Completions 的接口，需要服务支持 JSON 对象输出和 `max_completion_tokens`。`--model` 或 `CYCLE_MODEL` 指定已开通的模型，`OPENAI_API_KEY` 使用对应服务的密钥。其他兼容服务通过 `OPENAI_BASE_URL` 指定含 API 版本的根地址。两个角色可以分别传 `--model`，不加载官方权重。
 
 ## 生成和评审一条假设

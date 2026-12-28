@@ -1,0 +1,15 @@
+{
+  "profile": "hypoevolve-development-protocol-smoke-v1",
+  "budget": {"max_calls": 128, "max_completion_tokens": 2048},
+  "methods": {
+    "direct": {},
+    "generate_rank": {"candidates": 3},
+    "tree_of_thoughts": {"branching": 2, "beam": 2, "depth": 3},
+    "bioverge": {"rounds": 2, "inner_steps": 3, "threshold": 50, "memory": "separate"},
+    "moose_chem": {"rounds": 2, "beam": 1, "screen_window": 5, "screen_keep": 2, "inspirations": 3, "mutations": 2, "refinement_steps": 2},
+    "hypoevolve": {"population": 3, "offspring": 2, "generations": 2},
+    "co_scientist": {"population": 3, "offspring": 2, "rounds": 1, "matches": 10, "reflection_passes": 1},
+    "cycleresearcher": {"candidates": 3},
+    "evodiverse": {"slots": 12, "capacity": 2, "swap_every": 1, "swap_pairs": 1, "swap_window": 2}
+  }
+}
