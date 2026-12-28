@@ -2,17 +2,38 @@
 
 这个本科毕设要回答一个问题：面对相同题目、证据和预算，哪种生成或筛选机制能让系统最终选出更好的假设？BioVerge 和 HypoEvolve 是两项主测，MOOSE-Chem 用来观察机制迁移到化学任务后的表现。结果用于设计后续生物医药 AI 科学家。
 
+[毕设研究计划原文](毕设假设生成研究计划.md)给出研究范围、比较对象和时间安排。本项目评到“提出候选并锁定一个首选”为止。三项任务各用自己的外部指标，分别报告结果。
+
 | 工作目录 | 题目与数据 | 框架与实验 |
 | --- | --- | --- |
 | [BioVerge](BioVerge/) · 主测 | 有向实体对 → 关系和解释。本机原始数据在 `BioVerge/data/`，题表为 `topk_test_set.csv` | [官方代码位置与启动入口](BioVerge/code/) · [首轮对照方案](BioVerge/pilot.md) |
 | [HypoEvolve](HypoEvolve/) · 主测 | 给定一个癌种，从 [60 种药物](HypoEvolve/data/vocabulary.tsv) 中选一种。[30 个癌种与划分](HypoEvolve/data/cancers.tsv) · [逐题输入](HypoEvolve/data/tasks.jsonl) | [改编数据与评分说明](HypoEvolve/data/) · [筛查和评分代码](HypoEvolve/code/curation/) · [演化框架复现进度](HypoEvolve/code/) |
 | [MOOSE-Chem](MOOSE-Chem/) · 辅测 | 给定研究背景和文献池，重建化学假设。[十题清单](MOOSE-Chem/data/pilot-10.tsv) · [选题规则与数据位置](MOOSE-Chem/data/) | [官方源码位置、三个运行入口与题面导出](MOOSE-Chem/code/) |
 
-## 新工作放哪里
+## 接下来先开发什么
+
+**第一个交付物是一份可重算的同池对照结果。** 在 BioVerge 开发题上固定同一模型、题面和历史证据，生成一批有序候选，让直接生成取第一条，排序器从打乱顺序的同一批候选中选一条。保存两者的首选后再读答案，同时计算随机选择的期望分、池内最好分和额外排序成本。用 HypoEvolve 的开发癌种复用这条流程，验证只需替换题面和阅卷器。[BioVerge 开发题方案](BioVerge/pilot.md) · [癌种划分](HypoEvolve/data/cancers.tsv)
+
+| 计划阶段 | 开发工作与验收 |
+| --- | --- |
+| 第 1 周 · 核对入口 | 各取一题验证 BioVerge、MOOSE-Chem 官方输入、输出和评分链路。以开发癌种验证 HypoEvolve 自建任务与离线阅卷，另行核实作者的癌种实验实现。记录能独立运行的组件、工具条件与接入范围 |
+| 第 2–3 周 · 接适配和基线 | 接通 Direct、Generate-Rank 和公共运行记录，再接树搜索、生成后单条评审和双池搜索。系统组接 BioVerge 自评修订与 MOOSE-Chem 启发组合，按计划推进 HypoEvolve、Co-Scientist 机制复现。用约 10 道开发题走查，至少 4 种方法能从题面生成候选、保存首选并离线重算外部分数。冻结题面、划分和日志格式 |
+| 第 4 周 · 校准并冻结实验 | 在开发题比较闭卷、固定证据单次生成、相同证据下的完整框架。校准内部裁判、人工盲评量表和预算。先确定主要比较、提示词、失败与缺失处理，再锁定测试配置 |
+| 第 5–6 周 · 主实验 | 按冻结配置，每题每方法计划重复 3 次。两项主测分别报告首选成绩、池内最好成绩、实际成本与失败。MOOSE-Chem 固定十题单列。BioVerge 留出规模及是否在预算不足时预抽子集，须在查看正式成绩前确定 |
+| 第 7–8 周 · 人工与统计 | 计划抽 15–20 题盲评证据支持、可检验性和新颖性，并分析选错、重复、引文不支持等案例。同题重复先汇总，BioVerge 按 PMID、HypoEvolve 按癌种做配对统计，报告 95% 区间、实际分母和多重比较处理 |
+| 第 9–10 周及以后 | 对主要机制做单因素消融。模型强弱敏感性、训练截止后小样本按资源选做。第 11 周起整理“机制—效果—成本”表、论文和可复现配置，再据结果决定自研组件 |
+
+**两层比较分别出表。** 系统级保留各系统的角色和决策流程，记录上游版本与适配差异。机制级复用题面、卡片、基座、证据和预算，比较直接生成、同池排序、树搜索、CycleResearcher 式单条评审、EvoDiverse 双池搜索。等成本对照允许简单方法在同一预算内追加独立采样。原框架主动检索与计划中的通用检索智能体对照共用冻结语料和查询额度，结果与固定证据包实验分列。PubMed 和 Europe PMC 用于预先准备快照。[共用检索入口](shared/retrieval/)
+
+**当前进度。** 两个主任务已有本地数据，HypoEvolve 已有 30 个癌种的冻结题面与离线评分准备代码，MOOSE-Chem 的十题清单已就绪。CycleResearcher 与 EvoDiverse 已有可执行适配和离线流程测试；三个基线目录目前是方法说明，统一批量运行、同池选优和正式结果汇总仍待开发。
+
+主模型、每题预算、盲评人手和最终测试规模仍待确定。数字化预算可先用开发题的实测用量估算；计划中的可选扩展不占第一轮开发名额。
+
+## 仓库组织与框架入口
 
 一篇工作占一个顶层目录。该工作的 `data/` 放题目、划分和数据说明，`code/` 放复现与适配代码。上游有公开仓库时独立检出到 `code/upstream/`。要把方法跑在另一套题上时，在**方法自己的目录**添加相应的输入输出适配，所有方法共用出题方的数据和评分规则。等到有实际实验时，再将可复跑的配置放进对应工作的目录。
 
-[直接生成](baselines/direct/)、[生成后排名](baselines/generate_rank/)和[思维树](baselines/tree_of_thoughts/)作为通用对照归入 `baselines/`。[OpenScientist](OpenScientist/)、[Co-Scientist](Co-Scientist/) 和 [Robin](Robin/) 已留有各自的接入说明。多个框架共用的 PubMed 和 Europe PMC 接口集中在 [shared/retrieval](shared/retrieval/)。
+[直接生成](baselines/direct/)、[生成后排名](baselines/generate_rank/)和[思维树](baselines/tree_of_thoughts/)归入 `baselines/`。[Co-Scientist](Co-Scientist/) 计划复现两两竞争与修订，并记录复现范围。[OpenScientist](OpenScientist/) 与 [Robin](Robin/) 属于可选扩展，先保留案例与接入资料。
 
 [CycleResearcher](CycleResearcher/) 提供通用大模型的假设生成与单条评审入口。生成器可读取空库、本地文献库或冻结证据包，输出主张、机制、原理、论据和预测。两个角色可使用同一基座，供跨框架对照。[运行与配置](CycleResearcher/code/) · [原论文数据](CycleResearcher/data/)
 

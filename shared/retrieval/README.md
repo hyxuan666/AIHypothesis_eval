@@ -2,6 +2,8 @@
 
 各框架可以共用同一份检索结果。以下命令在仓库根目录运行，使用 Python 标准库。把一次实验生成的证据文件固定下来，让各方法在相同查询数、篇数和日期范围内运行。
 
+本命令用于实验前备料。正式受控组按任务 ID 读取同一份冻结证据，闭卷组不提供文献；主动检索组可以自行选查询，但只查询指定的冻结语料，并记录每次命中。通过实时 API 重跑相同日期过滤仍可能遇到索引更新，应另存为新快照。[研究计划](../../毕设假设生成研究计划.md)
+
 ```powershell
 python -m shared.retrieval.search "glioblastoma AND temozolomide" --cutoff 2026-12-25 --limit 10 --abstracts --cache .local/literature/pilot/cache --output .local/literature/pilot/evidence.json
 ```
