@@ -121,8 +121,12 @@ class WorkflowTest(unittest.TestCase):
                 subprocess.run(cmd + ["review", str(note), *task_args, "--output", str(rating_path)],
                                cwd=ROOT, env=env, check=True, timeout=10)
                 self.assertEqual(calls[-1][2]["idea"], {"idea": "One untested idea.", "support": []})
-                with self.assertRaisesRegex(ValueError, "must be null"):
-                    review(candidate, lambda *_: ({"scores": dict.fromkeys(CRITERIA, 4)}, {}))
+                adjusted = review(candidate, lambda *_: ({"scores": dict.fromkeys(CRITERIA, 4),
+                    "reasons": dict.fromkeys(CRITERIA, "Original model reason"), "strength": "Clear",
+                    "main_weakness": "Untested", "suggested_check": "Compare"}, {}))
+                self.assertIsNone(adjusted["scores"]["evidence_support"])
+                self.assertEqual(adjusted["raw_scores"]["evidence_support"], 4)
+                self.assertEqual(adjusted["protocol_adjustments"][0]["rule"], "empty_corpus")
             finally:
                 server.shutdown()
                 worker.join()

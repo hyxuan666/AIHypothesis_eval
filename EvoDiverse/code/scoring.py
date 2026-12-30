@@ -39,5 +39,7 @@ def score(card, task, evidence, judge, *, task_view=None):
         parts["evidence_support"] = min(entailment, scores["evidence_support"] / 4)
     quality = sum(parts.values()) / len(parts)
     return {"quality": quality, "energy": 1 - quality, "components": parts, "evidence_checks": checks,
-            "scores": scores, "reasons": report["reasons"], "strength": report["strength"],
+            "scores": scores, "raw_scores": report["raw_scores"],
+            "protocol_adjustments": report["protocol_adjustments"],
+            "reasons": report["reasons"], "strength": report["strength"],
             "weakness": report["main_weakness"], "next_check": report["suggested_check"]}

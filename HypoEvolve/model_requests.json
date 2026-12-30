@@ -1,14 +1,16 @@
 {
   "schema_version": 1,
   "task": "hypoevolve",
-  "_comment": "在 defaults 填模型和接口，密钥填仓库根目录本地 .env 的 HYPOEVOLVE_API_KEY。gpt-6luna 按作者候选名预填，须与服务商实际 model ID 一致；未验证该名称在官方 API 的可用性。角色空对象表示继承，主对照保持 shared_backbone。",
+  "_comment": "该文件是可提交的公共模板，请填写提供方的精确模型 ID。真实接口地址和私有请求头映射保存在 HypoEvolve/local/model_requests.private.json，凭据只放本地 .env。通过 --requests 选择本地配置；角色空对象表示继承，主对照保持 shared_backbone。",
   "comparison_mode": "shared_backbone",
-  "cutoff_policy": {"require_known": false, "latest_allowed": null},
+  "cutoff_policy": {
+    "require_known": false,
+    "latest_allowed": null
+  },
   "defaults": {
-    "api": "chat_completions",
+    "api": "responses",
     "base_url": "https://api.openai.com/v1",
-    "api_key_env": "HYPOEVOLVE_API_KEY",
-    "model": "gpt-6luna",
+    "model": "REPLACE_WITH_MODEL_ID",
     "known_training_cutoff": null,
     "training_cutoff_source": null,
     "temperature": null,
@@ -16,17 +18,81 @@
     "token_parameter": "max_completion_tokens",
     "json_mode": true,
     "timeout_seconds": 180,
-    "extra_body": {}
+    "extra_body": {},
+    "api_key_env": "HYPOEVOLVE_API_KEY",
+    "headers_env": {}
   },
   "methods": {
-    "direct": {"defaults": {}, "roles": {"generation": {}}},
-    "generate_rank": {"defaults": {}, "roles": {"generation": {}, "ranking": {}}},
-    "tree_of_thoughts": {"defaults": {}, "roles": {"planning": {}, "evaluation": {}, "generation": {}, "review": {}}},
-    "bioverge": {"defaults": {}, "roles": {"generation": {}, "evaluation": {}}},
-    "moose_chem": {"defaults": {}, "roles": {"screening": {}, "generation": {}, "feedback": {}, "evaluation": {}}},
-    "hypoevolve": {"defaults": {}, "roles": {"generation": {}, "comparison": {}, "evolution": {}}},
-    "co_scientist": {"defaults": {}, "roles": {"generation": {}, "reflection": {}, "proximity": {}, "ranking": {}, "evolution": {}, "meta_review": {}}},
-    "cycleresearcher": {"defaults": {}, "roles": {"generation": {}, "review": {}}},
-    "evodiverse": {"defaults": {}, "roles": {"generation": {}, "review": {}}}
+    "direct": {
+      "defaults": {},
+      "roles": {
+        "generation": {}
+      }
+    },
+    "generate_rank": {
+      "defaults": {},
+      "roles": {
+        "generation": {},
+        "ranking": {}
+      }
+    },
+    "tree_of_thoughts": {
+      "defaults": {},
+      "roles": {
+        "planning": {},
+        "evaluation": {},
+        "generation": {},
+        "review": {}
+      }
+    },
+    "bioverge": {
+      "defaults": {},
+      "roles": {
+        "generation": {},
+        "evaluation": {}
+      }
+    },
+    "moose_chem": {
+      "defaults": {},
+      "roles": {
+        "screening": {},
+        "generation": {},
+        "feedback": {},
+        "evaluation": {}
+      }
+    },
+    "hypoevolve": {
+      "defaults": {},
+      "roles": {
+        "generation": {},
+        "comparison": {},
+        "evolution": {}
+      }
+    },
+    "co_scientist": {
+      "defaults": {},
+      "roles": {
+        "generation": {},
+        "reflection": {},
+        "proximity": {},
+        "ranking": {},
+        "evolution": {},
+        "meta_review": {}
+      }
+    },
+    "cycleresearcher": {
+      "defaults": {},
+      "roles": {
+        "generation": {},
+        "review": {}
+      }
+    },
+    "evodiverse": {
+      "defaults": {},
+      "roles": {
+        "generation": {},
+        "review": {}
+      }
+    }
   }
 }

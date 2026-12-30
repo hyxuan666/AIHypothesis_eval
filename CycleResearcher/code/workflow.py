@@ -96,18 +96,26 @@ def review(candidate, chat, *, task_view=None):
     else:
         idea = validate_idea(supplied, task, records)
     raw, call = chat(REVIEWER, {"task": task, "idea": idea, "records": records})
-    scores = {k: raw["scores"][k] for k in CRITERIA}
+    raw_scores = {k: raw["scores"][k] for k in CRITERIA}
+    scores, adjustments = dict(raw_scores), []
+    # Evidence availability is a deterministic protocol rule, not an LLM judgment.
+    if not records or not idea["support"]:
+        required = None if not records else 0
+        actual = scores["evidence_support"]
+        if type(actual) is not type(required) or actual != required:
+            adjustments.append({"criterion": "evidence_support", "original": actual,
+                "normalized": required, "rule": "empty_corpus" if not records else "uncited_idea"})
+        scores["evidence_support"] = required
     for criterion, value in scores.items():
         if criterion == "evidence_support" and not records:
             if value is not None:
                 raise ValueError("Evidence score must be null when no records were supplied")
         elif type(value) is not int or not 0 <= value <= 4:
             raise ValueError(f"Expected a score from 0 to 4 for {criterion}")
-    if records and not idea["support"] and scores["evidence_support"] != 0:
-        raise ValueError("Evidence score must be zero for an uncited idea")
     applicable = [value for value in scores.values() if value is not None]
     return {"method": METHOD, "candidate_id": candidate["candidate_id"], "task_id": task["task_id"],
-            "scores": scores, "mean_score": sum(applicable) / len(applicable),
+            "scores": scores, "raw_scores": raw_scores, "protocol_adjustments": adjustments,
+            "mean_score": sum(applicable) / len(applicable),
             "reasons": {k: text(raw["reasons"][k], k) for k in CRITERIA},
             **{k: text(raw[k], k) for k in ("strength", "main_weakness", "suggested_check")},
             "review_call": call}

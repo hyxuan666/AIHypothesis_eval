@@ -1,5 +1,6 @@
 """Protocol, scientific-comparison and answer-isolation regression tests."""
 import copy
+import hashlib
 import io
 import itertools
 import json
@@ -13,6 +14,7 @@ from unittest.mock import patch
 from HypoEvolve.code.evaluate import evaluate
 from HypoEvolve.code.search import bradley_terry, tournament
 from HypoEvolve.code.task import HypoEvolveTask
+from HypoEvolve.code.prompts import GUIDANCE_VERSION
 from .client import ModelError, chat_client
 from .fixture import FixtureChat
 from .registry import METHODS, load
@@ -64,6 +66,33 @@ class AdapterTests(unittest.TestCase):
         reviewed = next(v for v in requests if v["role"] == "reviewer")["payload"]["idea"]
         self.assertIn("targets", reviewed)
         self.assertIn("summary", reviewed)
+
+    def test_shared_prompt_has_task_guidance_without_another_roles_commands(self):
+        prompt = self.adapter.common_prompt()
+        for content in ("lineage-defining oncogene", "mutated or amplified driver",
+                        "generic cytotoxicity", "Target evidence", "Testability",
+                        "Open Targets", "DepMap", "No precomputed"):
+            self.assertIn(content, prompt)
+        for command in ("You are an expert tasked", "Compare two drug repurposing hypotheses",
+                        "Required Output Format:", "WINNER=", "You are synthesizing",
+                        "Return a JSON object with TITLE"):
+            self.assertNotIn(command, prompt)
+        self.assertIn("3-drug vocabulary", prompt)
+        self.assertNotIn("SIMVASTATIN", prompt)
+
+    def test_out_of_role_inputs_are_rejected_before_a_model_call(self):
+        ctx = self.context()
+        cases = (("reviewer", {"idea": {}, "parents": []}),
+                 ("evo:judge", {"idea": {}, "operator": "refine"}),
+                 ("ranker", {"candidates": [], "generation_order": []}),
+                 ("co:proximity", {"candidates": [], "ratings": {}}),
+                 ("tree:value", {"partial_proposal": "draft", "memory": []}),
+                 ("pairwise", {"A": {}, "B": {}, "A_review": "not a native pairwise input"}))
+        for role, data in cases:
+            with self.subTest(role=role), self.assertRaisesRegex(ValueError, "role boundary"):
+                ctx.call(role, "test", data)
+        self.assertEqual(ctx.calls, [])
+        self.assertEqual(ctx.chat.count, 0)
 
     def test_wrong_drug_cancer_and_fabricated_quote_are_rejected(self):
         raw = FixtureChat().card(self.adapter.task, self.adapter.records)
@@ -135,20 +164,89 @@ class AdapterTests(unittest.TestCase):
         reviews = {a: "review-a", b: "review-b"}
         mapping = {ctx.archive[a]["idea"]["title"]: "review-a", ctx.archive[b]["idea"]["title"]: "review-b"}
         for _ in range(10):
-            ctx.compare(a, b, reviews=reviews)
+            ctx.compare(a, b, role="co:ranking", reviews=reviews)
             self.assertEqual(seen[-1]["A_review"], mapping[seen[-1]["A"]["title"]])
             self.assertEqual(seen[-1]["B_review"], mapping[seen[-1]["B"]["title"]])
+
+    def test_text_list_normalization_preserves_raw_response_and_role(self):
+        events = []
+        raw = FixtureChat().card(self.adapter.task, self.adapter.records)
+        raw["MECHANISM"] = ["First unverified causal step.", "Second step with uncertainty."]
+        ctx = Context(self.adapter, lambda *_: (copy.deepcopy(raw), {}),
+                      emit=lambda k, v: events.append((k, copy.deepcopy(v))))
+        cid = ctx.generate()
+        self.assertEqual(ctx.archive[cid]["idea"]["mechanism"], "\n".join(raw["MECHANISM"]))
+        response = next(v for k, v in events if k == "response")
+        self.assertEqual(response["raw"]["MECHANISM"], raw["MECHANISM"])
+        self.assertTrue(any(k == "protocol_adjustment" for k, _ in events))
+        bad = {**raw, "MECHANISM": ["Step", {"invented": "mapping"}]}
+        with self.assertRaises(ValueError):
+            self.context(lambda *_: (bad, {})).generate()
+        unchanged, changes = self.adapter.normalize_response("reviewer", raw)
+        self.assertEqual(unchanged, raw)
+        self.assertEqual(changes, [])
+
+    def test_uncited_evidence_score_is_derived_and_original_is_preserved(self):
+        fixture = FixtureChat()
+        def chat(prompt, payload):
+            raw, meta = fixture(prompt, payload)
+            raw["scores"]["evidence_support"] = None
+            return raw, meta
+        ctx = self.context(chat)
+        cid = ctx.add(self.adapter.validate(fixture.card(self.adapter.task, [])))
+        for evidence_checks in (False, True):
+            ctx.review(cid, evidence_checks=evidence_checks)
+            report = ctx.archive[cid]["review"]
+            self.assertEqual(report["scores"]["evidence_support"], 0)
+            self.assertIsNone(report["raw_scores"]["evidence_support"])
+            self.assertEqual(report["protocol_adjustments"][0]["rule"], "uncited_idea")
+
+    def test_moose_contract_repair_is_bounded_counted_and_keeps_same_input(self):
+        module, _, _ = load("moose_chem")
+        fixture, seen = FixtureChat(), []
+        def chat(prompt, payload):
+            seen.append((prompt, copy.deepcopy(payload)))
+            if len(seen) == 1:
+                return {"selected_ids": ["not-in-window"], "reason": "Initial invalid selection"}, {}
+            return fixture(prompt, payload)
+        events = []
+        ctx = Context(self.adapter, chat, emit=lambda k, v: events.append((k, copy.deepcopy(v))))
+        cfg = {"inspirations": 3, "screen_window": 5, "screen_keep": 2}
+        chosen = module.screen(ctx, self.adapter.records, None, cfg)
+        self.assertEqual(len(chosen), 3)
+        self.assertEqual(len(ctx.calls), 2)
+        self.assertEqual(seen[0][1], seen[1][1])
+        self.assertIn("Previous response:", seen[1][0])
+        self.assertTrue(any(k == "protocol_violation" for k, _ in events))
+        broken = self.context(lambda *_: ({"selected_ids": [], "reason": "Invalid"}, {}))
+        with self.assertRaisesRegex(ValueError, "exactly"):
+            module.screen(broken, self.adapter.records, None, cfg)
+        self.assertEqual(len(broken.calls), 2)
+        limited = self.context(lambda *_: ({"selected_ids": [], "reason": "Invalid"}, {}), Budget(max_calls=1))
+        with self.assertRaises(BudgetExceeded):
+            module.screen(limited, self.adapter.records, None, cfg)
+        self.assertEqual(len(limited.calls), 1)
 
     def test_all_nine_controllers_on_synthetic_task(self):
         profile = read_profile(ROOT / "HypoEvolve/configs/smoke.json")
         for method in METHODS:
             with self.subTest(method=method):
                 module, _, _ = load(method)
-                ctx = self.context()
+                events = []
+                ctx = Context(self.adapter, FixtureChat(), emit=lambda k, v: events.append((k, copy.deepcopy(v))))
                 details = module.run(ctx, profile["methods"][method])
                 self.assertIn(ctx.selected, ctx.archive)
                 self.assertEqual(self.adapter.export(ctx.archive[ctx.selected])["tcga"], "TEST")
                 self.assertNotIn("LEAK_SENTINEL", json.dumps(ctx.result()))
+                for request in (v for k, v in events if k == "request"):
+                    self.assertTrue(request["prompt"].startswith(self.adapter.common_prompt()))
+                    self.assertIn("Task guidance for this role:\n", request["prompt"])
+                    self.assertEqual(request["payload"]["task"], self.adapter.task)
+                    self.assertEqual(request["payload"]["records"], self.adapter.records)
+                    if request["role"] in ("reviewer", "evo:judge"):
+                        self.assertEqual(set(request["payload"]), {"task", "records", "idea"})
+                        self.assertNotIn("Return a JSON object with TITLE", request["prompt"])
+                        self.assertNotIn("You are synthesizing a unified hypothesis", request["prompt"])
                 if method == "hypoevolve":
                     for generation in details["generations"][1:]:
                         self.assertEqual(len(generation["population"]), 3)
@@ -162,6 +260,41 @@ class AdapterTests(unittest.TestCase):
                 elif method == "moose_chem":
                     self.assertTrue(any(c["operator"] == "moose_recombine" for c in ctx.archive.values()))
                     self.assertTrue(any(c["operator"] == "moose_inter_recombine" for c in ctx.archive.values()))
+
+    def test_evo_operation_guidance_reaches_generators_but_not_judges(self):
+        events = []
+        ctx = Context(self.adapter, FixtureChat(), emit=lambda k, v: events.append((k, copy.deepcopy(v))))
+        module, _, _ = load("evodiverse")
+        module.run(ctx, {"slots": 16, "capacity": 2})
+        generators = [v for k, v in events if k == "request" and v["role"] == "evo:generator"]
+        self.assertEqual({v["payload"]["operator"] for v in generators}, {"seed", "refine", "recombine", "restart"})
+        for request in generators:
+            operator = request["payload"]["operator"]
+            guidance = request["prompt"].split("Task guidance for this role:\n")[1].split("Role and response contract:\n")[0]
+            if operator == "refine":
+                self.assertIn("cancer specificity, target evidence or falsifiability", guidance)
+            elif operator == "recombine":
+                self.assertIn("not a request for combination drug therapy", guidance)
+            elif operator == "restart":
+                self.assertIn("independent explanation", guidance)
+            else:
+                self.assertNotIn("Integrate compatible mechanisms", guidance)
+        for request in (v for k, v in events if k == "request" and v["role"] == "evo:judge"):
+            self.assertEqual(set(request["payload"]), {"task", "records", "idea"})
+
+    def test_drug_substitution_and_partial_planning_get_only_their_own_contract(self):
+        events = []
+        ctx = Context(self.adapter, FixtureChat(), emit=lambda k, v: events.append((k, copy.deepcopy(v))))
+        first = ctx.generate()
+        ctx.generate("drug_substitution", [first])
+        ctx.call("tree:expand", "Act as a scientific proposal planner. Return JSON {proposal: text}.",
+                 {"partial_proposal": "", "stage": 1, "stages": 3, "branch": 0})
+        requests = [v for k, v in events if k == "request"]
+        self.assertNotIn("Change the proposed compound", requests[0]["prompt"])
+        self.assertIn("Change the proposed compound to another name", requests[1]["prompt"])
+        self.assertEqual(len(requests[1]["payload"]["parents"]), 1)
+        self.assertIn("only the requested partial-proposal stage", requests[2]["prompt"])
+        self.assertNotIn("Return a JSON object with TITLE", requests[2]["prompt"])
 
     def test_hypoevolve_empty_mutation_copies_parent_and_preserves_count(self):
         fixture = FixtureChat()
@@ -184,9 +317,15 @@ class AdapterTests(unittest.TestCase):
 
     def test_co_scientist_six_evolution_operators(self):
         module, _, _ = load("co_scientist")
-        ctx = self.context()
+        events = []
+        ctx = Context(self.adapter, FixtureChat(), emit=lambda k, v: events.append((k, copy.deepcopy(v))))
         module.run(ctx, {"population": 3, "offspring": 6, "rounds": 1, "matches": 4, "reflection_passes": 1})
         self.assertTrue(set(module.OPERATORS).issubset({c["operator"] for c in ctx.archive.values()}))
+        instructions = {v["role"].split(":", 1)[1]: v["prompt"].split("Task guidance for this role:\n")[1]
+                        for k, v in events if k == "request" and v["role"].startswith("generator:")}
+        self.assertEqual(len({instructions[op] for op in module.OPERATORS}), 6)
+        self.assertIn("target observations are supported in the named cancer", instructions["grounding"])
+        self.assertIn("ONE allowed drug", instructions["combination"])
 
     def test_bioverge_memory_variants_keep_role_memory_isolated(self):
         module, _, _ = load("bioverge")
@@ -238,6 +377,11 @@ class FrozenRunTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             output = Path(tmp) / "run"
             result = execute("generate_rank", "C003", output, fixture=True)
+            inputs = json.loads((output / "inputs.json").read_text(encoding="utf-8"))
+            self.assertEqual(inputs["prompt_policy"]["version"], GUIDANCE_VERSION)
+            events = [json.loads(line) for line in (output / "events.jsonl").read_text(encoding="utf-8").splitlines()]
+            for request in (v["data"] for v in events if v["event"] == "request"):
+                self.assertEqual(request["prompt_hash"], hashlib.sha256(request["prompt"].encode("utf-8")).hexdigest())
             frozen = json.loads((output / "selection.json").read_text(encoding="utf-8"))
             self.assertEqual(result["submission"], frozen["answer"])
             scores = Path(tmp) / "scores.tsv"

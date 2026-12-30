@@ -21,18 +21,23 @@ def screen(ctx, records, parent, cfg):
             if len(window) <= keep:
                 selected.extend(window)
                 continue
-            raw = ctx.call("moose:screen", "Act as the inspiration screening agent. Select supplied source IDs "
+            by_id = {r["id"]: r for r in window}
+
+            def validate_selection(raw):
+                ids = raw.get("selected_ids")
+                if not isinstance(ids, list) or len(ids) != keep or any(not isinstance(i, str) or i not in by_id for i in ids) or len(set(ids)) != keep:
+                    raise ValueError(f"selected_ids must contain exactly {keep} distinct IDs from {list(by_id)}")
+                nonempty(raw.get("reason"), "screening reason")
+                return ids
+
+            ids = ctx.call_checked("moose:screen", "Act as the inspiration screening agent. Select supplied source IDs "
                 "that can contribute a useful, nontrivial scientific connection to the research question "
                 "and optional existing hypothesis. An inspiration entry may also include a hypothesis "
                 "already developed from it; assess their compatibility for recombination. Prefer complementary principles over mere word similarity. "
                 "Return JSON {selected_ids: exactly keep distinct source IDs from screening_window, "
                 "reason: why they can inspire a hypothesis}. All frozen records remain visible as shared context.",
-                {"screening_window": window, "keep": keep, "parent": ctx.views([parent])[0] if parent else None})
-            ids = raw.get("selected_ids")
-            by_id = {r["id"]: r for r in window}
-            if not isinstance(ids, list) or len(ids) != keep or any(not isinstance(i, str) or i not in by_id for i in ids) or len(set(ids)) != keep:
-                raise ValueError("Invalid inspiration screening selection")
-            nonempty(raw.get("reason"), "screening reason")
+                {"screening_window": window, "keep": keep, "parent": ctx.views([parent])[0] if parent else None},
+                validate_selection)
             selected.extend(by_id[i] for i in ids)
             ctx.emit("inspiration_screen", {"parent": parent, "window": list(by_id), "selected": ids})
         if len(selected) >= len(candidates):

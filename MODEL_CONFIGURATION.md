@@ -1,25 +1,30 @@
 # 模型请求配置与单题启动
 
-**先填 [HypoEvolve/model_requests.json](HypoEvolve/model_requests.json) 和仓库根目录本地 `.env`，再做预检，就可以启动一个 HypoEvolve 开发癌种。** 本机已有冻结文献包，使用现有 `bioverge` conda 环境即可。模型配置、搜索规模和 API 密钥分开维护。
+**先将 [HypoEvolve/model_requests.json](HypoEvolve/model_requests.json) 公共模板复制到 `HypoEvolve/local/model_requests.private.json`，填写本地请求配置和根目录 `.env`，再做预检。** 本机已有冻结文献包，使用现有 `bioverge` conda 环境即可。模型配置、搜索规模和 API 密钥分开维护。
 
 ## 在哪里填
 
 | 文件 | 填写内容 | 当前状态 |
 | --- | --- | --- |
-| [HypoEvolve/model_requests.json](HypoEvolve/model_requests.json) | `defaults.model`、`base_url`、API 类型和请求参数 | 九种方法均已接通；可直接运行 |
+| [HypoEvolve/model_requests.json](HypoEvolve/model_requests.json) | 公共模板：模型 ID 占位符、公开接口地址和请求参数 | 九种方法均已接通；复制并填写后运行 |
+| `HypoEvolve/local/model_requests.private.json`（仅本地） | 实际模型 ID、接口地址、API 类型和私有请求头映射 | 通过 `--requests` 指定；整个 `local/` 目录由本地排除规则保护 |
 | [BioVerge/model_requests.json](BioVerge/model_requests.json) | 可获得的历史模型、已知训练截止和来源、请求参数 | 配置模板先保留；九框架在 BioVerge 任务上的适配尚未接入统一入口 |
 | [MOOSE-Chem/model_requests.json](MOOSE-Chem/model_requests.json) | 可获得的历史模型、已知训练截止和来源、请求参数 | 配置模板先保留；九框架在化学任务上的适配尚未接入统一入口 |
-| 根目录 `.env`（仅本地） | `HYPOEVOLVE_API_KEY`、`BIOVERGE_API_KEY`、`MOOSE_CHEM_API_KEY` | 按本次任务填写对应一项即可；新机器从 [.env.example](.env.example) 复制 |
+| 根目录 `.env`（仅本地） | 各任务 API key、服务商要求的额外认证值 | 按本地请求 JSON 引用的变量名填写；新机器从 [.env.example](.env.example) 复制 |
 | [HypoEvolve/configs/smoke.json](HypoEvolve/configs/smoke.json) | 小规模开发用的候选数、轮数、分支数、总调用上限 | 初次真实试跑使用这一份 |
 | [HypoEvolve/configs/method_defaults.json](HypoEvolve/configs/method_defaults.json) | 各方法默认搜索规模，HypoEvolve 为 6/6/3 | 不是等 token 成本的正式对照配置 |
 
-密钥只放 `.env` 或同名环境变量；JSON 中的 `api_key_env` 填的是**变量名**，不要填密钥本身。本地 `.env` 已由 `.git/info/exclude` 排除，不会随代码提交。已有非空环境变量优先于 `.env`，修改文件后若看不到变化，检查终端是否已经设置了同名变量。`.env` 支持单行引号值，不执行脚本、不展开变量。
+密钥只放 `.env` 或同名环境变量；JSON 中的 `api_key_env` 填的是**变量名**，不要填密钥本身。真实服务地址和私有请求头映射放在本地请求文件，不回填公共模板。本地 `.env`、`.env.*`（保留 `.env.example`）和 `HypoEvolve/local/` 由 `.git/info/exclude` 排除；新机器先按[仓库说明](README.md#换机器时)恢复排除规则。已有非空环境变量优先于 `.env`，修改文件后若看不到变化，检查终端是否已经设置了同名变量。`.env` 支持单行引号值，不执行脚本、不展开变量。
 
-HypoEvolve 的 `model` 按你的候选名预填为 `gpt-6luna`。目前没有核实这是官方 API 的标准型号或可用部署名；请以你实际服务商给出的 `model` ID 为准，并填其 API 根地址。预填不代表已经测通该模型。
+2026-12-29 已按本机中转站的模型目录，将 `gpt-6luna` 修正为精确 ID `gpt-6-luna`，使用 `api: "responses"`；实际配置仅保留在本地请求文件。最小 JSON 请求已经成功，实际癌种题也已取得结构化返回；这只验证该中转站的服务标识和请求兼容性，不能确认其底层模型权重或训练截止。
+
+`wire_api`、`experimental_bearer_token`、`requires_openai_auth` 等其他客户端的配置字段不能直接粘到本项目 JSON。接口种类改填 `api`；普通 Bearer key 由 `api_key_env` 引用，程序自动添加 `Bearer`。额外请求头用 `headers_env` 引用本地环境变量，例如 `{"X-Provider-Token": "HYPOEVOLVE_EXTRA_HEADER"}`（请求头名按服务商要求填写）；该变量中的值原样发送。JSON 和日志只保存变量名，不保存请求头的值；认证头不转发到重定向请求。运行日志仍可能含实际服务地址和模型输入，继续只保存在本地 `runs/`。
 
 ## 同任务用同模型，还是给角色分配不同模型
 
 **建议主对照统一：同一任务集内，所有参评框架及其内部角色用相同模型、请求设置和冻结证据。不同任务集可以使用不同模型。** 这样主要比较搜索与选择机制。给某个框架或裁判换更强模型后，效果同时包含模型变化，应另列系统组或敏感性实验。
+
+在 HypoEvolve 任务上，九种方法的 26 个角色均继承所选请求文件的 defaults；方法和角色的空对象表示已使用同一配置，不需要重复填写。BioVerge、MOOSE-Chem 目录下的请求文件用于它们各自的任务集；BioVerge 框架或 MOOSE-Chem 框架运行癌种选药题时仍读 HypoEvolve 的请求文件。每次批量试跑保存配置快照与逐角色解析结果，核对实际使用的是哪份文件。
 
 本次核对的论文与实现给出以下依据：
 
@@ -69,6 +74,7 @@ BioVerge 的 2024 年未来文章预测，以及 MOOSE-Chem 的 2024 年论文�
 | `api` | 兼容 Chat Completions 填 `chat_completions`；Responses API 填 `responses` |
 | `base_url` | API 根地址，通常以 `/v1` 结束；不要包含 `/chat/completions` 或 `/responses` |
 | `api_key_env` | `.env` 或环境变量中的密钥变量名；无认证本地服务可显式填 null |
+| `headers_env` | 额外请求头名到本地环境变量名的映射；不用时为 `{}`。不能填真实 header 值，不能覆盖 Authorization、Host 等保留头 |
 | `model` | 服务提供的精确 model ID；可用时优先固定快照版本 |
 | `temperature` | null 表示不发送；需要时再按该模型支持范围填写 |
 | `max_completion_tokens` | 单次完成 token 上限。推理模型的推理 token 也可能占用它，过小会导致 JSON 尚未输出就截断 |
@@ -79,18 +85,20 @@ BioVerge 的 2024 年未来文章预测，以及 MOOSE-Chem 的 2024 年论文�
 
 搜索 JSON 主要管候选规模和 `max_calls`；单次长度在任务根目录的请求文件里改。若自定义搜索配置还显式设置了 `budget.max_completion_tokens`，它是额外的硬上限，实际取较小值，预检会显示生效上限。默认不自动重试失败请求、不换模型。Chat 与 Responses 的参数并不相同，不能直接互换附加字段。[Chat API 参数](https://developers.openai.com/api/reference/resources/chat/subresources/completions/methods/create)
 
+Responses 的 JSON 模式会在用户输入前加一条固定格式提示，兼容只检查 `input` 中是否出现 JSON 的中转站；这条前缀保存在请求返回的 `input_prefix` 元数据中，可与已保存的输入重建实际请求，不增加任务事实。
+
 ## 填好后先跑一题
 
 在仓库根目录执行。先检查乳腺癌 `C003`（胰腺癌为 `C020`）：
 
 ```powershell
-conda run -n bioverge python -m shared.experiments.run --method hypoevolve --ids C003 --knowledge HypoEvolve/local/evidence-by-task --config HypoEvolve/configs/smoke.json --requests HypoEvolve/model_requests.json --check
+conda run -n bioverge python -m shared.experiments.run --method hypoevolve --ids C003 --knowledge HypoEvolve/local/evidence-by-task --config HypoEvolve/configs/smoke.json --requests HypoEvolve/local/model_requests.private.json --check
 ```
 
 这一步只查本地任务、文献、配置和所需密钥是否存在，不联网、不收费、不创建运行目录。它不确认远端模型是否可用、余额或接口兼容性。通过后即可启动小规模 HypoEvolve：
 
 ```powershell
-conda run -n bioverge python -m shared.experiments.run --method hypoevolve --ids C003 --knowledge HypoEvolve/local/evidence-by-task --config HypoEvolve/configs/smoke.json --requests HypoEvolve/model_requests.json --output-dir runs/hypoevolve-C003-pilot-01
+conda run -n bioverge python -m shared.experiments.run --method hypoevolve --ids C003 --knowledge HypoEvolve/local/evidence-by-task --config HypoEvolve/configs/smoke.json --requests HypoEvolve/local/model_requests.private.json --output-dir runs/hypoevolve-C003-pilot-01
 ```
 
 如果想先用一次真实生成核对网络、型号和 JSON 输出，把 `--method hypoevolve` 改为 `--method direct`，并使用另一个新输出目录。`--method all` 是九种方法；同一题会分别执行九次实验。
@@ -103,4 +111,4 @@ conda run -n bioverge python -m shared.experiments.run --method hypoevolve --ids
 conda run -n bioverge python -m HypoEvolve.code.evaluate runs/hypoevolve-C003-pilot-01/C003/hypoevolve --scores HypoEvolve/local/offline-evaluation/verified_scores.tsv --output runs/hypoevolve-C003-pilot-01/C003/hypoevolve/evaluation.json
 ```
 
-本次未发出真实付费模型请求；已用模拟响应检查九种方法的配置选择、输出、冻结和离线评分隔离。接口或模型不兼容时，会保留失败类型和服务返回的用量，不把失败当作完成成绩。
+2026-12-29 已完成九种方法在 C003/BRCA、C020/PAAD 的一次真实开发试跑：13 次完整完成、5 次因输出或评审合同问题中断。配置与逐角色解析结果、实际日志、本地阅读报告位于 `runs/hypoevolve-live-pilot-20261229/`。成功冻结的首选已独立离线阅卷，但小配置、不同调用量和一次重复不能形成正式方法排名。接口或模型不兼容时，会保留失败类型和服务返回的用量，不把失败当作完成成绩。

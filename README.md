@@ -4,6 +4,8 @@
 
 **填写模型与启动一题：[模型配置说明](MODEL_CONFIGURATION.md)。** 各任务根目录的 `model_requests.json` 放模型、接口和角色覆盖，密钥填本地 `.env`。当前 HypoEvolve 的九种方法可先做不消耗 API 的 `--check`，再运行开发癌种。
 
+仓库中的请求文件是公共模板；实际服务地址与私有请求头映射放 `HypoEvolve/local/model_requests.private.json`，运行时通过 `--requests` 指定。该本地副本、`.env` 和原始日志不提交。
+
 [毕设研究计划原文](毕设假设生成研究计划.md)给出研究范围、比较对象和时间安排。本项目评到“提出候选并锁定一个首选”为止。三项任务各用自己的外部指标，分别报告结果。
 
 | 工作目录 | 题目与数据 | 框架与实验 |
@@ -27,7 +29,7 @@
 
 **两层比较分别出表。** 系统级保留各系统的角色和决策流程，记录上游版本与适配差异。机制级复用题面、卡片、基座、证据和预算，比较直接生成、同池排序、树搜索、CycleResearcher 式单条评审、EvoDiverse 双池搜索。等成本对照允许简单方法在同一预算内追加独立采样。原框架主动检索与计划中的通用检索智能体对照共用冻结语料和查询额度，结果与固定证据包实验分列。PubMed 和 Europe PMC 用于预先准备快照。[共用检索入口](shared/retrieval/)
 
-**当前进度。** HypoEvolve 的三条基线及 BioVerge、MOOSE-Chem、HypoEvolve、Co-Scientist、CycleResearcher-inspired、EvoDiverse-inspired 共九种方法已有可执行适配、批量入口、首选冻结和独立离线阅卷。乳腺癌与胰腺癌的离线模拟流程已通过，尚未取得真实模型成绩。BioVerge 官方数据、HypoEvolve 的 30 个癌种题面与评分准备、MOOSE-Chem 十题清单继续保留。完整官方系统、受控适配和论文重实现须按各自标签区分。
+**当前进度。** HypoEvolve 的三条基线及 BioVerge、MOOSE-Chem、HypoEvolve、Co-Scientist、CycleResearcher-inspired、EvoDiverse-inspired 共九种方法已有可执行适配、批量入口、首选冻结和独立离线阅卷。乳腺癌与胰腺癌已完成一轮真实小规模开发试跑，发现结构化输出和证据评分规则违约，尚不能作为正式框架排名。本机报告在 `runs/hypoevolve-live-pilot-20261229/review/`，包含逐方法输出、外部分数、盲评材料和评分表；[输出阅读与人工核对说明](shared/experiments/README.md#怎么阅读输出和人工核对)。BioVerge 官方数据、HypoEvolve 的 30 个癌种题面与评分准备、MOOSE-Chem 十题清单继续保留。完整官方系统、受控适配和论文重实现须按各自标签区分。
 
 主模型、每题预算、盲评人手和最终测试规模仍待确定。数字化预算可先用开发题的实测用量估算；计划中的可选扩展不占第一轮开发名额。
 
@@ -58,6 +60,9 @@
 /EvoDiverse/code/upstream/
 /.local/
 /runs/
+.env
+.env.*
+!.env.example
 ```
 
 项目目标、每项任务的评分口径和跨框架比较约定见 [项目记忆 AGENTS.md](AGENTS.md)。

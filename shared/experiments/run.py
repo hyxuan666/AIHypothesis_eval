@@ -118,6 +118,7 @@ def execute(method, task_id, output, *, knowledge=None, task_file=None, profile=
         "execution_mode": mode, "task": adapter.task, "evidence": adapter.evidence,
         "input_hash": adapter.input_hash, "config": config, "profile": (profile or {}).get("profile", "method-defaults"),
         "shared_prompt": adapter.common_prompt(), "shared_prompt_hash": digest(adapter.common_prompt()),
+        "prompt_policy": adapter.prompt_metadata() if hasattr(adapter, "prompt_metadata") else None,
         **model_metadata, "scheduler_seed": seed, "python": sys.version, "git": git_revision(),
         "source_files": code_fingerprints(algorithm, adapter)}
     save(metadata, output / "inputs.json")

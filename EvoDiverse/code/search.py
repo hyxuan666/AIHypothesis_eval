@@ -147,7 +147,8 @@ class Search:
         parents = [] if operator in ("seed", "restart") else sample_pool(ids, self.archive, beta, 2, self.rng)
         context = [{"idea": self.archive[i]["idea"], "critique": self.archive[i]["weakness"],
                     "next_check": self.archive[i]["next_check"]} for i in parents]
-        payload = {"task": self.task, "records": self.evidence["records"], "parents": context}
+        payload = {"task": self.task, "records": self.evidence["records"], "parents": context,
+                   "operator": operator}
         if operator in ("seed", "recombine", "restart"):
             payload["explored_directions"] = [self.archive[i]["idea"]["idea"] for i in ids]
         attempt = {"slot": len(self.attempts) + 1, "epoch": epoch, "pool": pool, "operator": operator,

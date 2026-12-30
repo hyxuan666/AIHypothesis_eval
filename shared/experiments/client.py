@@ -14,7 +14,8 @@ class ModelError(RuntimeError):
 
 
 def chat_client(model, max_tokens=2048, temperature=None, token_parameter="max_completion_tokens", json_mode=True,
-                *, api="chat_completions", base_url=None, api_key_env="OPENAI_API_KEY", timeout_seconds=120, extra_body=None):
+                *, api="chat_completions", base_url=None, api_key_env="OPENAI_API_KEY", timeout_seconds=120,
+                extra_body=None, headers_env=None):
     base = (base_url or os.environ.get("OPENAI_BASE_URL", "https://api.openai.com/v1")).rstrip("/")
     if not model:
         raise ValueError("A model / deployment name is required")
@@ -26,11 +27,17 @@ def chat_client(model, max_tokens=2048, temperature=None, token_parameter="max_c
     if extra_body:
         from .models import validate_extra
         validate_extra(extra_body)
+    if headers_env is not None:
+        from .models import validate_headers_env
+        validate_headers_env(headers_env)
 
     def chat(prompt, payload):
         content = json.dumps(payload, ensure_ascii=False, allow_nan=False)
+        # Some Responses gateways check only input, not instructions, for JSON mode.
+        # Record this fixed public prefix in metadata so the wire input is reproducible.
+        input_prefix = "Return a JSON object according to the assigned response contract.\nInput data:\n" if api == "responses" and json_mode else ""
         if api == "responses":
-            body = {"model": model, "instructions": prompt, "input": content, "max_output_tokens": max_tokens,
+            body = {"model": model, "instructions": prompt, "input": input_prefix + content, "max_output_tokens": max_tokens,
                     "store": False}
             if json_mode:
                 body["text"] = {"format": {"type": "json_object"}}
@@ -52,9 +59,19 @@ def chat_client(model, max_tokens=2048, temperature=None, token_parameter="max_c
                       headers={"Content-Type": "application/json"})
         if api_key_env and (key := os.environ.get(api_key_env)):
             req.add_unredirected_header("Authorization", "Bearer " + key)
+        for header, variable in (headers_env or {}).items():
+            value = os.environ.get(variable)
+            if not value:
+                raise ModelError(f"Missing header environment variable {variable}")
+            if "\r" in value or "\n" in value:
+                raise ModelError(f"Header environment variable {variable} contains a newline")
+            # Custom credentials must not be copied onto redirected requests.
+            req.add_unredirected_header(header, value)
         start = time.monotonic()
         meta = {"requested_model": model, "api": api, "usage": None, "max_completion_tokens": max_tokens,
                 "completion_token_parameter": "max_output_tokens" if api == "responses" else token_parameter}
+        if input_prefix:
+            meta["input_prefix"] = input_prefix
         try:
             with urlopen(req, timeout=timeout_seconds) as response:
                 result = json.load(response)

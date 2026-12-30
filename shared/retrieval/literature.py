@@ -4,6 +4,7 @@ import json
 import os
 import time
 import sqlite3
+from contextlib import closing
 from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -42,12 +43,12 @@ class LiteratureClient:
         state = Path(os.getenv("LOCALAPPDATA") or Path.home() / ".cache") / "AIHypothesisEval"
         state.mkdir(parents=True, exist_ok=True)
         self.clock_file = state / "literature-rate.sqlite3"
-        with sqlite3.connect(self.clock_file, timeout=30) as db:
+        with closing(sqlite3.connect(self.clock_file, timeout=30)) as db, db:
             db.execute("CREATE TABLE IF NOT EXISTS limits (service TEXT PRIMARY KEY, next_call REAL NOT NULL)")
 
     def _gate(self, service, backoff=0):
         while True:
-            with sqlite3.connect(self.clock_file, timeout=30) as db:
+            with closing(sqlite3.connect(self.clock_file, timeout=30)) as db, db:
                 db.execute("BEGIN IMMEDIATE")
                 row = db.execute("SELECT next_call FROM limits WHERE service = ?", (service,)).fetchone()
                 now = time.time()

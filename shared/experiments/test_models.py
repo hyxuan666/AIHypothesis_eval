@@ -83,6 +83,28 @@ class RequestTests(unittest.TestCase):
             self.assertEqual(os.environ["OTHER_NAME"], "${NO_EXPANSION}")
             self.assertEqual(os.environ["THIRD_NAME"], "value")
 
+    def test_custom_header_credentials_are_required_but_never_metadata(self):
+        data = copy.deepcopy(self.data)
+        data["defaults"]["headers_env"] = {"x-openai-actor-authorization": "TEST_ACTOR_AUTH"}
+        requests = self.requests(data)
+        with patch.dict(os.environ, {"TEST_TASK_API_KEY": "test-only"}, clear=True):
+            with self.assertRaisesRegex(ValueError, "TEST_ACTOR_AUTH"):
+                RoleClient(requests, "direct")
+        with patch.dict(os.environ, {"TEST_TASK_API_KEY": "test-only", "TEST_ACTOR_AUTH": "private-header-value"}):
+            client = RoleClient(requests, "direct")
+            metadata = json.dumps(client.public_metadata())
+            self.assertIn("TEST_ACTOR_AUTH", metadata)
+            self.assertNotIn("private-header-value", metadata)
+
+    def test_custom_header_config_rejects_values_and_reserved_names(self):
+        for headers in ({"Authorization": "TEST_AUTH"}, {"Host": "TEST_HOST"},
+                        {"X-Test\r\nInjected": "TEST_AUTH"}, {"X-Test": "Bearer secret"},
+                        {"X-Test": "TEST_AUTH", "x-test": "TEST_OTHER"}):
+            data = copy.deepcopy(self.data)
+            data["defaults"]["headers_env"] = headers
+            with self.subTest(headers=list(headers)), self.assertRaises(ValueError):
+                self.requests(data)
+
     def test_missing_key_fails_before_run_directory_or_model_call(self):
         requests = self.requests()
         output = self.root / "output"
@@ -153,6 +175,38 @@ class RequestTests(unittest.TestCase):
 
 
 class ResponsesTests(unittest.TestCase):
+    def test_json_mode_hint_is_in_wire_input_and_recorded_separately(self):
+        response = {"status": "completed", "output": [{"type": "message", "content": [
+            {"type": "output_text", "text": '{"ok": true}'}]}]}
+        def endpoint(request, timeout):
+            body = json.loads(request.data)
+            self.assertIn("json", body["input"].lower())
+            self.assertEqual(json.loads(body["input"].split("Input data:\n", 1)[1]), {"task": "test"})
+            return io.BytesIO(json.dumps(response).encode())
+        with patch("shared.experiments.client.urlopen", endpoint):
+            raw, meta = chat_client("model", api="responses")("Return JSON", {"task": "test"})
+        self.assertEqual(raw, {"ok": True})
+        self.assertIn("JSON", meta["input_prefix"])
+
+    def test_custom_header_is_sent_only_as_an_unredirected_header(self):
+        sent = []
+        response = {"status": "completed", "output": [{"type": "message", "content": [
+            {"type": "output_text", "text": '{"ok": true}'}]}]}
+        def endpoint(request, timeout):
+            sent.append(request)
+            return io.BytesIO(json.dumps(response).encode())
+        with patch.dict(os.environ, {"TEST_TASK_API_KEY": "private-api-value", "TEST_ACTOR_AUTH": "private-header-value"}), \
+                patch("shared.experiments.client.urlopen", endpoint):
+            client = chat_client("model", api="responses", api_key_env="TEST_TASK_API_KEY",
+                                 headers_env={"x-openai-actor-authorization": "TEST_ACTOR_AUTH"})
+            raw, meta = client("Return JSON", {})
+        self.assertEqual(raw, {"ok": True})
+        headers = {key.casefold(): value for key, value in sent[0].unredirected_hdrs.items()}
+        self.assertEqual(headers["x-openai-actor-authorization"], "private-header-value")
+        self.assertEqual(headers["authorization"], "Bearer private-api-value")
+        self.assertNotIn("private-header-value", json.dumps(meta))
+        self.assertNotIn("private-api-value", sent[0].data.decode())
+
     def test_responses_payload_usage_and_public_text_only(self):
         sent = []
         response = {"id": "r-test", "model": "returned-snapshot", "status": "completed",

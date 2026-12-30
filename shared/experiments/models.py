@@ -27,7 +27,7 @@ REQUEST_DEFAULTS = {"api": "chat_completions", "base_url": "https://api.openai.c
     "api_key_env": "OPENAI_API_KEY", "model": "", "known_training_cutoff": None,
     "training_cutoff_source": None, "temperature": None, "max_completion_tokens": 8192,
     "token_parameter": "max_completion_tokens", "json_mode": True, "timeout_seconds": 180,
-    "extra_body": {}}
+    "extra_body": {}, "headers_env": {}}
 PROTECTED_BODY = {"model", "messages", "input", "instructions", "stream", "tools", "tool_choice",
                   "max_tokens", "max_completion_tokens", "max_output_tokens", "response_format", "temperature",
                   "background", "api_key", "authorization", "headers"}
@@ -97,6 +97,22 @@ def validate_extra(extra):
                 inspect(item)
     inspect(extra)
     json.dumps(extra, allow_nan=False)
+
+
+def validate_headers_env(headers):
+    """Only header names and environment variable names belong in public config."""
+    if not isinstance(headers, dict):
+        raise ValueError("headers_env must map header names to environment variable names")
+    seen = set()
+    for header, variable in headers.items():
+        if (not isinstance(header, str) or not re.fullmatch(r"[A-Za-z][A-Za-z0-9-]*", header)
+                or header.casefold() in {"authorization", "host", "content-type", "content-length",
+                                         "connection", "transfer-encoding"}
+                or header.casefold() in seen):
+            raise ValueError("Invalid, duplicate or reserved header in headers_env; use api_key_env for Authorization")
+        if not isinstance(variable, str) or not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", variable):
+            raise ValueError("headers_env values must be environment variable NAMES, never header values")
+        seen.add(header.casefold())
 
 
 class ModelRequests:
@@ -189,6 +205,7 @@ class ModelRequests:
         if spec["training_cutoff_source"] is not None and not isinstance(spec["training_cutoff_source"], str):
             raise ValueError("training_cutoff_source must be a URL/note string or null")
         validate_extra(spec["extra_body"])
+        validate_headers_env(spec["headers_env"])
 
     def for_method(self, method):
         return {role: copy.deepcopy(self.resolved[method, role]) for role in METHOD_ROLES[method]}
@@ -205,7 +222,11 @@ class RoleClient:
             key_env = spec["api_key_env"]
             if require_credentials and key_env and not os.environ.get(key_env):
                 raise ValueError(f"Missing {key_env}; fill the local .env or set this environment variable")
-            options = {k: spec[k] for k in ("api", "base_url", "api_key_env", "timeout_seconds", "extra_body")}
+            if require_credentials:
+                for variable in spec["headers_env"].values():
+                    if not os.environ.get(variable):
+                        raise ValueError(f"Missing {variable}; fill the local .env or set this environment variable")
+            options = {k: spec[k] for k in ("api", "base_url", "api_key_env", "timeout_seconds", "extra_body", "headers_env")}
             self.clients[role] = client_override or chat_client(spec["model"], spec["max_completion_tokens"], spec["temperature"],
                                                                spec["token_parameter"], spec["json_mode"], **options)
 

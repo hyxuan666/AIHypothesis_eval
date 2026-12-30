@@ -1,5 +1,6 @@
 """Generic, injected-model execution. Algorithms depend on this API, not a task file."""
 import copy
+import hashlib
 import json
 import math
 import random
@@ -61,11 +62,16 @@ class Context:
     def call(self, role, instruction, data=None):
         if len(self.calls) >= self.budget.max_calls:
             raise BudgetExceeded("Model request limit reached")
-        prompt = self.adapter.common_prompt() + "\n\nRole and response contract:\n" + instruction
         # No caller can override these two authoritative input fields.
         payload = {**copy.deepcopy(data or {}), "task": copy.deepcopy(self.adapter.task),
                    "records": copy.deepcopy(self.adapter.records)}
-        entry = {"call_id": len(self.calls) + 1, "role": role, "usage": None, "status": "requested"}
+        guidance = self.adapter.role_prompt(role, payload) if hasattr(self.adapter, "role_prompt") else ""
+        prompt = self.adapter.common_prompt()
+        if guidance:
+            prompt += "\n\nTask guidance for this role:\n" + guidance
+        prompt += "\n\nRole and response contract:\n" + instruction
+        entry = {"call_id": len(self.calls) + 1, "role": role, "usage": None, "status": "requested",
+                 "prompt_hash": hashlib.sha256(prompt.encode("utf-8")).hexdigest()}
         if hasattr(self.chat, "describe_role"):
             entry.update(self.chat.describe_role(role, payload))
         self.calls.append(entry)
@@ -81,12 +87,33 @@ class Context:
             self.emit("response", {**entry, "raw": raw})
             if not isinstance(raw, dict):
                 raise ValueError("Expected a JSON object")
+            if hasattr(self.adapter, "normalize_response"):
+                raw, changes = self.adapter.normalize_response(role, raw)
+                if changes:
+                    self.emit("protocol_adjustment", {"call_id": entry["call_id"], "role": role,
+                        "policy": "lossless-output-v1", "changes": changes})
             return raw
         except Exception as exc:
             entry.update(getattr(exc, "meta", {}))
             entry.update(status="failed", error_type=type(exc).__name__, elapsed_seconds=time.monotonic() - start)
             self.emit("failure", dict(entry))
             raise
+
+    def call_checked(self, role, instruction, data, validator):
+        """One bounded contract repair; both attempts consume and log ordinary calls."""
+        raw = self.call(role, instruction, data)
+        try:
+            return validator(raw)
+        except (KeyError, TypeError, ValueError) as exc:
+            self.emit("protocol_violation", {"call_id": self.calls[-1]["call_id"], "role": role,
+                "policy": "one-contract-repair-v1", "error": str(exc), "repair_limit": 1})
+            correction = (instruction + "\n\nCorrect only the response contract for the SAME role and input. "
+                "Do not add evidence, change the research goal or use external information. "
+                "Return one corrected JSON object. This is the only repair attempt.\n"
+                "Validation error: " + str(exc) + "\nPrevious response: " +
+                json.dumps(raw, ensure_ascii=False))
+            repaired = self.call(role, correction, data)
+            return validator(repaired)
 
     def add(self, idea, parents=(), operator="seed", **provenance):
         cid = f"H{len(self.archive) + 1:04d}"

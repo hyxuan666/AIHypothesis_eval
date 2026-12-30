@@ -8,13 +8,15 @@
 
 `prompts.py` 从用户本机已存的论文作者 TeX `sections/8_appendix.tex` 转录 HypoEvolve 的生成、比较、组合交叉、out-of-box 变异模板，统一排版后保留其核心文字。[arXiv:2609.15938v1 附录](https://arxiv.org/html/2609.15938v1)
 
+2026-12-29 重新检查后，癌症实验官方代码仍未取得，已知 Git 远端返回不存在。本次按作者公开正文和附录对齐九种方法的指导，版本为 `hypoevolve-author-guidance-v2`。[任务指导清单、角色范围与后续任务步骤](prompt_guidance.md)列出原文、未公开内容和适配区别。
+
 适配时做以下有记录的调整：
 
 1. 将原任务 61 药的约束替换为本项目冻结的完整 60 药词表，保留每题癌种和目标。
 2. 官方生成模板的 `preferences`、`articles_with_reasoning` 是占位符，论文未给出完整运行时取值。本项目用论文比较提示词的癌种特异性、靶点证据、可证伪性落实偏好；直接提供冻结标题和摘要，**不额外给 HypoEvolve 一份预先分析好的综述**。
-3. 所有角色都收到同一份生成任务骨干、上述偏好、完整药表、比较标准和完整冻结文献。各方法保留角色身份、内部反馈、父代或部分提案等自身搜索状态。筛选角色的文献窗口是动作范围，完整证据仍保留在共同上下文中。
+3. 所有角色都收到同一份中性的任务说明、候选定义、完整药表、完整科学比较标准和完整冻结文献。生成身份与返回完整卡片的命令只给生成角色，其他角色按职责取得任务指引与输出契约。各方法保留内部反馈、父代或部分提案等自身搜索状态；已知角色在模型调用前检查输入字段，单条评审不额外获得池别或父代。筛选角色的文献窗口是动作范围，完整证据仍保留在共同上下文中。
 4. 六个原生字段 `TITLE/SUMMARY/HYPOTHESIS/RATIONALE/FINAL DRUG/CANCER TYPE` 改为 JSON 键；比较的 `WINNER/CONFIDENCE/REASONING` 改为对应 JSON 值。增加机制、可反驳预测、声称的靶点和可定位引文，供全体方法共用。`CANCER TYPE` 使用 TCGA 代码。
-5. 附录只给出组合交叉和 out-of-box 两个进化模板。inspiration crossover 与 drug substitution 按正文机制补写，并明确不是官方逐字提示词。其他框架的角色指令也由本项目编写，不伪称官方原文。
+5. 附录只给出组合交叉和 out-of-box 两个进化模板。inspiration crossover 与 drug substitution 按正文机制补写，并明确不是官方逐字提示词。冷热池、启发筛选、六角色演化和各评分维度的任务含义也由同一适配层依据这些来源映射，不补入特定药物、靶点或癌种机制提示，不伪称官方原文。保留现有评分尺度、汇总方式和搜索配置。
 
 “相同信息”不等于取消算法自身的信息流：进化器可以看父代，反思器可以看被评候选，单条评审只看当前一条。新文献和外部分数不会因角色而增加。不同方法的内部评分机制保留原义，F/M/T/E、BioVerge 的新颖性门槛、MOOSE 的四项排序与两两裁决都不是任务外部成绩。
 
@@ -30,7 +32,7 @@
 | [HypoEvolve](search.py) | 作者 TeX `3_method.tex`、`8_appendix.tex`；[论文](https://arxiv.org/html/2609.15938v1) | 全体无序对比较、平局、Bradley–Terry、初始标度与后续锚定、二元锦标赛、两类交叉和两类变异、强制变异、空操作复制、`μ+λ` 筛选、最终种群最优。默认 `μ=6, λ=6, G=3, pc=.6, pm=.15`。目前仍未取得癌症实验的可下载官方代码；[同名仓库线索](https://github.com/JeffersonChen888/HypoEvolve)的索引描述糖尿病任务，`git ls-remote` 返回不存在，不能当癌症实验实现复用 |
 | [Co-Scientist](../../Co-Scientist/code/search.py) | [论文 §3.3](https://arxiv.org/html/2502.18864v1)；[Nature 代码可用性说明](https://www.nature.com/articles/s41586-026-10644-y) | 生成、反思、接近度、Elo 竞赛、六类演化与元评审；监督器分配轮次及调用。接近度、新候选和高排名影响比赛抽取。原工作完整源码依赖内部设施，使用确定性的有界调度替代其分布式监督器，不包含主动网络搜索、完整多轮辩论、湿实验或 Google 内部服务 |
 | [CycleResearcher-inspired](../../CycleResearcher/code/search.py) | [固定上游 `8c1b253`](https://github.com/zhu-minjun/Researcher/tree/8c1b253092f3f41b3efc414fb189004855bb49f8)；本仓库已有 `workflow.py` | 复用已有单条评审实现和校验器，独立生成 K 条，逐条盲评并选优。按研究计划保持通用基座版本，不加载作者训练权重，也不把推理循环称作 SimPO 训练复现 |
-| [EvoDiverse-inspired](../../EvoDiverse/code/controlled.py) | [固定上游 `cab004f`](https://github.com/zoom-wang112358/EvoDiverse/tree/cab004f32a71f129f189eaa3b745187d8435ea2e)；本仓库已有 `Search` | 直接复用已有冷热池、能量抽样、精英保留、重启和带门槛交换实现，仅注入新任务校验和提示词；逐条引文核对和全档案选优保留。仍是结构化假设改编版，不宣称经典平行回火的平稳分布保证 |
+| [EvoDiverse-inspired](../../EvoDiverse/code/controlled.py) | [固定上游 `cab004f`](https://github.com/zoom-wang112358/EvoDiverse/tree/cab004f32a71f129f189eaa3b745187d8435ea2e)；本仓库已有 `Search` | 直接复用已有冷热池、能量抽样、精英保留、重启和带门槛交换实现，注入新任务校验和提示词；生成调用显式带操作名以绑定相应的任务指引，单条裁判不接收该状态。逐条引文核对和全档案选优保留。仍是结构化假设改编版，不宣称经典平行回火的平稳分布保证 |
 
 BioVerge、MOOSE-Chem 的上游入口把任务字段、文件格式、全局模型客户端和运行环境绑在一起。本次读取固定版本后迁移其控制流程，保留独立检出的上游供对照，没有直接导入这些有副作用的完整入口。已有 CycleResearcher 评审和 EvoDiverse 搜索则直接复用，新增依赖注入点保持旧入口兼容。这一区别需要在论文的方法表中保留。
 
@@ -46,4 +48,8 @@ Bradley–Terry 使用标准 MM 迭代，平局各计半胜。完全胜负分离
 
 [统一运行说明](../../shared/experiments/README.md)给出环境、真实模型调用、冻结后评分和测试命令。离线模拟覆盖 `C003/BRCA`、`C020/PAAD` 的 18 个方法—题目组合，不使用隐藏分数选候选。所有模拟结果只在本地 `runs/` 保存。
 
-正式试跑前仍需作者确定实际基座/服务端模型名及预算。`method_defaults.json` 体现不同搜索规模，不是等成本成绩表。对 1–2 道开发题真实运行后，应先检查输出有效性、提示词长度与实际 token，再冻结正式对照配置。
+`hypoevolve-author-guidance-v2` 已通过 44 项回归检查及上述 18 个离线模拟组合。另检查了 350 次实际构造的模拟请求：同题九种方法的共同提示词摘要值一致，题面与证据一致；单条评审仅含本题、证据和当前候选。该检查验证信息分配与协议，不代表真实模型已完成语义操作或得到科学成绩。
+
+2026-12-29 已用中转站 `gpt-6-luna`、Responses 和 `smoke.json` 在 C003/BRCA、C020/PAAD 各跑九种方法一次，26 个角色共享请求设置。18 次运行中 13 次完整完成、5 次因输出/评审合同校验中断，共 276 次调用；首选与候选池冻结后才离线评分。本机阅读报告在 `runs/hypoevolve-live-pilot-20261229/review/`，原始失败同样保留。该批次使用 `exact-quote-title-first-v1` 引用格式补充，不提供额外科学事实。
+
+正式实验的主模型和预算仍需作者冻结。`method_defaults.json` 与本次 smoke 配置体现不同搜索规模，不是等成本成绩表。先核对结构化输出、无引用时的证据评分、动作范围和人工证据判断，再扩大规模。此次小样本不构成方法胜负结论。
