@@ -8,11 +8,11 @@ DC5708	bexagliflozin	CHEMBL1808388	DC5708	replacement	bexagliflozin	True	NDA2143
 DC401	bromfenac	CHEMBL1077	DC401	replacement	bromfenac sodium	True	ANDA202903|ANDA203395|ANDA204813|ANDA206027|ANDA207334|ANDA210560|ANDA210962|ANDA211029|ANDA211239|ANDA214340|NDA203168|NDA206911	bromfenac|bromfenac sodium|bromfenaco|bromsite|isv-303|prolensa
 DC499	carbinoxamine	CHEMBL864	DC499	replacement	carbinoxamine maleate	True	ANDA040458|ANDA040639|ANDA090756|ANDA207484|ANDA215476|NDA022556	carbinoxamina|carbinoxamine|carbinoxamine maleate|karbinal er|palgic
 DC5443	casimersen	CHEMBL4297566	DC5443	replacement	casimersen	True	NDA213026	amondys 45|casimersen|exon-45: ng-12-0064|srp-4045
-DC676	clidinium	CHEMBL620	DC676	replacement	clidinium bromide	False	ANDA210579|ANDA211421|ANDA212344|ANDA213530|ANDA214065|ANDA214698|ANDA215453|ANDA215555|ANDA215835|ANDA216419|ANDA216969|NDA012750	clidinium|clidinium bromide|clidinium cation|clidinium ion
+DC5410	clascoterone	CHEMBL3590187	DC5410	v2_reviewed_addition	clascoterone	True	NDA213433	breezula|cb-03-01|clascoterona|clascoterone|cortexolone 17-alpha-propionate|cortexolone 17.alpha.-propionate|cortexolone 17alpha propionate|cortodoxone 17.alpha.-propionate|winlevi
 DC5844	crinecerfont	CHEMBL291657	DC5844	replacement	crinecerfont	True	NDA218808|NDA218820	06-rori|crenessity|crinecerfont|nbi-74788|ssr 125543|ssr-125543|ssr125543
 DC5814	crovalimab-akkz	CHEMBL4594316	DC5814	replacement	crovalimab-akkz	True	BLA761388	crovalimab|crovalimab-akkz|piasky|rg-6107|rg6107|ro-7112689|ro7112689|sky-59|sky59
-DC757	cyclopentolate	CHEMBL1201338	DC757	replacement	cyclopentolate hydrochloride	True	ANDA040075|ANDA040164|ANDA040165|ANDA084108|ANDA084109|ANDA084110|ANDA084300	akpentolate|bell pentolate|ciclopentolato|cyclogyl|cyclopentolate|cyclopentolate hydrochloride|pentolair
 DC5493	daridorexant	CHEMBL4297590	R067	replacement	daridorexant hydrochloride	True	NDA214985	act-541468|daridorexant|daridorexant hydrochloride|dea no. 2410|nemorexant|quviviq
+DC5426	delgocitinib	CHEMBL4297507	DC5426	v2_reviewed_addition	delgocitinib	True	NDA219155	anzupgo|delgocitinib|jte-052|jte-052a|leo 124249|leo 124249a|leo-124249|leo-124249a
 DC5799	depemokimab-ulaa	CHEMBL4650469	DC5799	replacement	depemokimab-ulaa	True	BLA761458	aq-82742999|aq82742999|depemokimab|depemokimab-ulaa|exdensur|gsk-3511294|gsk3511294
 DC878	difenoxin	CHEMBL1201321	DC878	replacement	difenoxin hydrochloride	False	NDA017744	acscn-9168|difenoxin|difenoxin hydrochloride|difenoxina|difenoxine|diphenoxylate related compound a|diphenoxylic acid|ids-nd-007|lyspafen|mcn-jr 15403-11|mcn-jr-15,403-11|r 15,403 [as hydrochloride]|r 15,403 free base|r-15403 free base
 DC5827	donanemab-azbt	CHEMBL4297245	DC5827	replacement	donanemab-azbt	True	BLA761248	donanemab|donanemab-azbt|kisunla|ly 3002813|ly-3002813|ly3002813
@@ -21,39 +21,39 @@ DC5755	eplontersen	CHEMBL4594334	DC5755	replacement	eplontersen sodium	True	NDA2
 DC5386	eptinezumab	CHEMBL3833320	DC5386	replacement	eptinezumab-jjmr	True	BLA761119	ald-403|ald403|eptinezumab|eptinezumab jjmr|eptinezumab-jjmr|vyepti
 DC1056	estazolam	CHEMBL285674	DC1056	replacement	estazolam	True	ANDA074818|ANDA074826|ANDA074921	abbott-47631|estazolam|estazolam civ|eurodin|nsc-290818|prosom
 DC5181	etelcalcetide	CHEMBL3545184	R065	replacement	etelcalcetide	True	NDA208325	etelcalcetida|etelcalcetide|kai-4169|ono-5163|parsabiv|telcalcetide|velcalcetide
+DC5515	faricimab	CHEMBL4297750	DC5515	v2_reviewed_addition	faricimab-svoa	True	BLA761235	faricimab|faricimab svoa|faricimab-svoa|rg-7716|rg7716|rg77161|ro-6867461|ro6867461|vabysmo|y8ha1i28d3
 DC5766	fitusiran	CHEMBL4297754	DC5766	replacement	fitusiran sodium	True	NDA219019	aln-57213|aln-at3sc|fitusiran|fitusiran sodium|qfitlia
 DC1175	flavoxate	CHEMBL1493	DC1175	replacement	flavoxate hydrochloride	True	ANDA076831|ANDA076835	bladuril|flavoxate|flavoxate hydrochloride|flavoxato
 DC1217	fludroxycortide	CHEMBL1201012	DC1217	replacement	flurandrenolide	True	ANDA207133|ANDA207851|NDA016455	cordran|cordran sp|fludroxicortida|fludroxicortide|fludroxycortide|flurandrenolide|flurandrenolone|haelan|haelan-c|haelan-x|nsc-757869
 DC1251	frovatriptan	CHEMBL1279	R015	replacement	frovatriptan succinate	True	ANDA204730|ANDA211292|ANDA213891|ANDA216998	allergo filmtabletten|frovatriptan|frovatriptan succinate|migard|mylatrip
 DC5316	galcanezumab	CHEMBL3707328	DC5316	replacement	galcanezumab-gnlm	True	BLA761063	emgality|galcanezumab|galcanezumab gnlm|galcanezumab-gnlm|ly-2951742|ly2951742
+DC5354	givosiran	CHEMBL4297760	DC5354	v2_reviewed_addition	givosiran sodium	True	NDA212194	aln-as1|givlaari|givosiran|givosiran sodium
 DC5357	golodirsen	CHEMBL4297762	DC5357	replacement	golodirsen	True	NDA211970	golodirsen|ng-12-0163|srp-4053|vyondys 53
 DC5822	insulin icodec	CHEMBL4594581	DC5822	replacement	insulin icodec	True	BLA761326	awiqli|awiqli flextouch|insulin 287|insulin icodec|long-acting-insulin-287|nn1436|nnc0148-0287|nnc01480287
 DC5309	lanadelumab	CHEMBL3545189	DC5309	replacement	lanadelumab-flyo	True	BLA761090	dx-2930|lanadelumab|lanadelumab (shp643)|lanadelumab flyo|lanadelumab-flyo|shp-643|tak-743|takhzyro
 DC5794	lerodalcibep-liga	CHEMBL4650405	DC5794	replacement	lerodalcibep-liga	True	BLA761427	lerochol|lerodalcibep|lerodalcibep-liga
-DC4864	levomilnacipran	CHEMBL99946	DC4864	replacement	levomilnacipran hydrochloride	True	ANDA210771|NDA204168	(1s,2r)-milnacipran|f 2695|f-2695|f2695|fetzima|levomilnacipran|levomilnacipran hydrochloride|milnacipran, (1s,2r)-
 DC5476	lonapegsomatropin	CHEMBL4298185	DC5476	replacement	lonapegsomatropin-tcgd	True	BLA761177	acp-011|lonapegsomatropin|lonapegsomatropin tcgd|lonapegsomatropin-tcgd|lonapegsomatropina|lonapegsomatropine|rhgh-peg|skytrofa|skytrofa (previously lonapegsomatropin ascendis pharma)|stem-stat ortho|transconpeg hgh|transconpeg-hgh
 DC5415	lumasiran	CHEMBL4297779	DC5415	replacement	lumasiran sodium	True	NDA214103	ad-65585|aln-65585|aln-g01|aln-go1|lumasiran|lumasiran sodium|oxlumo
 DC5839	marstacimab-hncq	CHEMBL3990039	DC5839	replacement	marstacimab-hncq	True	BLA761369	hympavzi|marstacimab|marstacimab-hncq|pf-06741086
+DC5511	mavacamten	CHEMBL4297517	DC5511	v2_reviewed_addition	mavacamten	True	NDA214998	camzyos|mavacamten|myk-461|sar-439152
 DC1747	methocarbamol	CHEMBL1201117	DC1747	replacement	methocarbamol	True	ANDA040489|ANDA086988|ANDA090200|ANDA200958|ANDA203550|ANDA205354|ANDA205404|ANDA206128|ANDA207496|ANDA207522|ANDA208116|ANDA208507|ANDA209312|ANDA209331|ANDA211504|ANDA212623|ANDA212707|ANDA213967|NDA011790|NDA219843	atmeksi|delaxin|forbaxin|methocarbamol|metocarbamol|miolaxin|neuraxin|nsc-170960|robaxin|robaxin-750
 DC1758	methsuximide	CHEMBL697	DC1758	replacement	methsuximide	True	ANDA217213|NDA010596	celontin|mesuximida|mesuximide|methsuximide|nsc-760075
 DC1884	naratriptan	CHEMBL1278	R009	replacement	naratriptan hydrochloride	True	ANDA090381|ANDA091441|ANDA200502	naratriptan|naratriptan hydrochloride
-DC5846	olezarsen	CHEMBL4650438	DC5846	replacement	olezarsen sodium	True	NDA218614	akcea-apociii-lrx|ionis- apociii-lrx|ionis-apociii-lrx|isis 678354|isis-678354|isis-apociii-lrx|olezarsen|olezarsen sodium|tryngolza (autoinjector)
 DC4814	olodaterol	CHEMBL605846	R017	replacement	olodaterol hydrochloride	True	NDA203108|NDA206756	bi 1744|bi-1744|olodaterol|olodaterol hydrochloride|striverdi respimat
 DC5143	opicapone	CHEMBL1089318	R004	replacement	opicapone	True	NDA212489	bia 9-1067|bia-9-1067|bia-91067|ongentys|ontilyv|opicapona|opicapone
 DC5834	palopegteriparatide	CHEMBL5095475	DC5834	replacement	palopegteriparatide	True	NDA216490	acp-014|mpeg 40000-teriparatide|palopegteriparatide|transcon pth|transcon pth (1-34)|yorvipath
 DC5740	pozelimab	CHEMBL4298086	DC5740	replacement	pozelimab-bbfg	True	BLA761339	pozelimab|pozelimab-bbfg|regn-3918|regn3918|veopoz
+DC5797	rilzabrutinib	CHEMBL3702854	DC5797	v2_reviewed_addition	rilzabrutinib	True	NDA219685	(.alpha.e,3s)-|(e)-prn1008|(e)-rilzabrutinib|prn-1008|prn1008|rilzabrutinib|rilzabrutinib, (.alpha.e,3s)-|wayrilz
 DC2407	rotigotine	CHEMBL1303	R052	replacement	rotigotine	True	NDA021829	leganto|ly03003|neupro|rotigotina|rotigotine|spm 936|spm 962|spm-962
 DC5409	satralizumab	CHEMBL3833307	DC5409	replacement	satralizumab	True	BLA761149	enspryng|rg6168|sa-237|sa237|sapelizumab|satralizumab|satralizumab mwge|satralizumab-mwge
 DC5862	sibeprenlimab-szsi	CHEMBL4594614	DC5862	replacement	sibeprenlimab-szsi	True	BLA761434	sibeprenlimab|sibeprenlimab-szsi|vis-649|vis649|voyxact
 DC5428	sofpironium bromide	CHEMBL3707224	DC5428	replacement	sofpironium bromide	True	NDA217347	bbi-4000 ion|sofdra|sofpironium|sofpironium bromide|sofpironium cation
 DC5517	somatrogon	CHEMBL4297830	DC5517	replacement	somatrogon-ghla	True	BLA761184	ctp-somatropin fusion protein|mod-4023|mod4023|ngenla|pf-06836922|pf06836922|somatrogon|somatrogon-ghla|somatropin-ctp fusion protein
-DC5711	sparsentan	CHEMBL539423	DC5711	replacement	sparsentan	True	NDA216403	esparsentan|filspari|ps-433540|ps433540|re-021|sparsentan
-DC5676	spesolimab	CHEMBL4297911	DC5676	replacement	spesolimab-sbzo	True	BLA761244	bi 655130|bi-655130|bi655130|espesolimab|spesolimab|spesolimab sbzo|spesolimab-sbzo|spevigo
 DC5500	tezepelumab	CHEMBL3707229	DC5500	replacement	tezepelumab-ekko	True	BLA761224	amg 157|amg-157|medi-19929|medi-9929|medi19929|medi9929|tezepelumab|tezepelumab ekko|tezepelumab-ekko|tezspire
+DC5733	tofersen	CHEMBL3833346	DC5733	v2_reviewed_addition	tofersen	True	NDA215887	biib-067|biib067|isis-sod1rx|qalsody|tofersen
 DC5361	ubrogepant	CHEMBL2364638	R007	replacement	ubrogepant	True	ANDA219218|NDA211765	mk-1602|ubrelvy|ubrogepant|ubrogepant anhydrous
 DC1349	ulobetasol propionate	CHEMBL1200908	DC1349	replacement	halobetasol propionate	True	ANDA076872|ANDA077001|ANDA077109|ANDA077123|ANDA078162|ANDA209978|ANDA213560|ANDA215266|ANDA217190|NDA208183|NDA209354|NDA209355	21-chloro diflorasone|bmy-30056|bryhali|cgp-14,458|cgp-14458|halobetasol|halobetasol propionate|idp-122|jemdel|lexette|ulobetasol|ulobetasol propionate|ultravate
 DC4816	umeclidinium	CHEMBL1187833	D058	workbook	umeclidinium bromide	True	NDA203975|NDA205382|NDA209482	gsk-573719|gsk573719|incruse ellipta|umeclidinium|umeclidinium bromide|umeclidinium cation|umeclidinium ion
-DC5227	valbenazine	CHEMBL2364639	DC5227	replacement	valbenazine tosylate	True	ANDA216064|NDA209241|NDA218390	ingrezza|ingrezza sprinkle|mt-5199|nbi-98854|valbenazina|valbenazine|valbenazine tosylate
 DC5847	vanzacaftor	CHEMBL5314934	DC5847	replacement	vanzacaftor calcium	False	NDA218730	vanzacaftor|vanzacaftor calcium|vx-121
 DC5311	vibegron	CHEMBL2107826	D038	workbook	vibegron	True	NDA213006	gemtesa|krp-114v|mk-4618|mk4618|obgemsa|vibegron
 DC5480	vosoritide	CHEMBL3707276	DC5480	replacement	vosoritide	True	NDA214938	bmn 111|bmn-111|vosoritida|vosoritide|voxzogo

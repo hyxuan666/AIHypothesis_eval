@@ -1,0 +1,11 @@
+{
+  "profile": "hypoevolve-mechanism-development-v1",
+  "budget": {"max_calls": 40, "max_completion_tokens": 8192},
+  "methods": {
+    "direct": {},
+    "generate_rank": {"candidates": 3},
+    "bioverge": {"rounds": 2, "inner_steps": 3, "threshold": 50, "memory": "separate"},
+    "hypoevolve": {"population": 3, "offspring": 2, "generations": 2},
+    "evodiverse": {"slots": 12, "capacity": 2, "swap_every": 1, "swap_pairs": 1, "swap_window": 2}
+  }
+}

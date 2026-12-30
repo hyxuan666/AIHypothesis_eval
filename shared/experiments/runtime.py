@@ -113,7 +113,15 @@ class Context:
                 "Validation error: " + str(exc) + "\nPrevious response: " +
                 json.dumps(raw, ensure_ascii=False))
             repaired = self.call(role, correction, data)
-            return validator(repaired)
+            try:
+                result = validator(repaired)
+            except (KeyError, TypeError, ValueError) as repair_error:
+                self.emit("protocol_repair", {"call_id": self.calls[-1]["call_id"], "role": role,
+                    "policy": "one-contract-repair-v1", "status": "invalid", "error": str(repair_error)})
+                raise
+            self.emit("protocol_repair", {"call_id": self.calls[-1]["call_id"], "role": role,
+                "policy": "one-contract-repair-v1", "status": "valid"})
+            return result
 
     def add(self, idea, parents=(), operator="seed", **provenance):
         cid = f"H{len(self.archive) + 1:04d}"

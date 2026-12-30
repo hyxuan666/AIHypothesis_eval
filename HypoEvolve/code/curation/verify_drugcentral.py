@@ -2,6 +2,7 @@
 import argparse
 import csv
 import gzip
+import json
 from collections import defaultdict
 from pathlib import Path
 
@@ -11,6 +12,9 @@ from validate_release import read_tsv
 
 
 def verify(args):
+    manifest = json.loads((args.release / "manifest.json").read_text(encoding="utf-8"))
+    policy = manifest.get("target_coverage_policy", {})
+    partial = isinstance(policy, dict) and policy.get("allow_partial", False)
     names = {}
     aliases = defaultdict(set)
     for gene in read_tsv(args.hgnc):
@@ -35,9 +39,9 @@ def verify(args):
                 if symbol not in names and len(aliases[symbol]) == 1:
                     symbol = next(iter(aliases[symbol]))
                 eid = names.get(symbol)
-                if eid not in columns:
+                if eid not in columns and not (partial and eid):
                     raise ValueError(f"Unmapped {drug}: {token} ({r['TARGET_NAME']})")
-                found.add((drug, symbol, eid, columns[eid]))
+                found.add((drug, symbol, eid, columns.get(eid, "")))
     if found != expected or {r[0] for r in found} != drugs:
         raise ValueError("DrugCentral target set differs from the frozen crosswalk")
     return len(found)

@@ -93,7 +93,8 @@ class RequestTests(unittest.TestCase):
         with patch.dict(os.environ, {"TEST_TASK_API_KEY": "test-only", "TEST_ACTOR_AUTH": "private-header-value"}):
             client = RoleClient(requests, "direct")
             metadata = json.dumps(client.public_metadata())
-            self.assertIn("TEST_ACTOR_AUTH", metadata)
+            self.assertNotIn("TEST_ACTOR_AUTH", metadata)
+            self.assertIn('"authentication_configured": true', metadata)
             self.assertNotIn("private-header-value", metadata)
 
     def test_custom_header_config_rejects_values_and_reserved_names(self):

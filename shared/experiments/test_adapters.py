@@ -105,6 +105,9 @@ class AdapterTests(unittest.TestCase):
             self.adapter.validate(wrong)
 
     def test_vocabulary_and_evidence_identity(self):
+        adjacent = HypoEvolveTask("T1", self.knowledge, self.tasks)
+        self.assertEqual(adjacent.drug_ids, self.adapter.drug_ids)
+        self.assertEqual(adjacent.public_source_hashes["vocabulary_sha256"], hashlib.sha256(self.vocab.read_bytes()).hexdigest())
         with self.assertRaises(ValueError):
             HypoEvolveTask("T1", self.knowledge, self.tasks, ROOT / "HypoEvolve/data/vocabulary.tsv")
         packet = json.loads((self.knowledge / "T1.json").read_text())

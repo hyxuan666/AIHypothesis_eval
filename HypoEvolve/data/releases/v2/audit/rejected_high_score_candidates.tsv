@@ -1,0 +1,12 @@
+drug_id	ingredient	cancers	record_id	reason	url
+DC5363	brolucizumab	BLCA	40223853	已明确提出膀胱癌配对并开展分子对接和动力学研究。	https://pubmed.ncbi.nlm.nih.gov/40223853/
+DC5420	vadadustat	COAD|READ	40343532	已有结直肠癌抗肿瘤干预研究，不能作为这些目标癌种的未研究配对。	https://pubmed.ncbi.nlm.nih.gov/40343532/
+DC38	acamprosate	LIHC	39226131	已有本药及载药纳米粒在肝癌中的体外和计算抗肿瘤研究。	https://pubmed.ncbi.nlm.nih.gov/39226131/
+DC5504	abrocitinib	HNSC	41591363	已有药物干预头颈癌放疗反应的实验；不利结果仍构成既有直接研究。	https://pubmed.ncbi.nlm.nih.gov/41591363/
+DC5504	abrocitinib	COAD|READ	41225016	已有明确针对结直肠癌的计算重定位研究。	https://pubmed.ncbi.nlm.nih.gov/41225016/
+DC5502	diroximel fumarate	BRCA	35697980	检索同时覆盖活性代谢物单甲基富马酸，已在乳腺癌细胞进行药理干预。	https://pubmed.ncbi.nlm.nih.gov/35697980/
+DC5502	diroximel fumarate	LAML	38396960	活性代谢物单甲基富马酸已有抗白血病联合干预；不利用前药命名绕过既有研究。	https://pubmed.ncbi.nlm.nih.gov/38396960/
+DC1233	fomepizole	BRCA	37918853	已有包含本药救援的高剂量对乙酰氨基酚联合抗乳腺肿瘤方案。	https://pubmed.ncbi.nlm.nih.gov/37918853/
+DC5382	bempedoic acid	COAD|READ	38528462	已有结直肠癌计算重定位及细胞实验。	https://pubmed.ncbi.nlm.nih.gov/38528462/
+DC5382	bempedoic acid	HNSC	38545803	已有头颈癌药物干预及机制研究。	https://pubmed.ncbi.nlm.nih.gov/38545803/
+DC5394	ripretinib	GBM	PMC5691962	DCC-2618 已在胶质母细胞瘤患者中报告干预信号，不能按仅有 GIST 研究放行。	https://pmc.ncbi.nlm.nih.gov/articles/PMC5691962/

@@ -56,7 +56,7 @@ Instructions:
 # These exact criteria, including the counterexamples, are shared by EVERY role.
 ASSESSMENT_CRITERIA = COMPARISON.split("\n\n", 1)[1].split("\n\nRespond in exactly this format:", 1)[0]
 
-GUIDANCE_VERSION = "hypoevolve-author-guidance-v2"
+GUIDANCE_VERSION = "hypoevolve-author-guidance-v4-primary-target"
 CITATION_CONTRACT_VERSION = "exact-quote-title-first-v1"
 GUIDANCE_SOURCE = {
     "paper": "arxiv:2609.15938v1",
@@ -159,7 +159,12 @@ CARD_SCHEMA = """Return a JSON object with TITLE, SUMMARY, HYPOTHESIS, RATIONALE
 FINAL DRUG, CANCER TYPE, MECHANISM, PREDICTION (all eight fields must be nonempty
 strings, not arrays or objects). MECHANISM describes causal steps in text;
 PREDICTION describes a comparison, expected observation and a possible refutation.
-TARGETS (a nonempty array of proposed target genes or explicitly named pathways),
+PRIMARY_TARGET (a nonempty string naming the most important DIRECT drug target in
+this hypothesis; use a standard gene symbol when justified, MULTI_TARGET only for
+inseparable co-primary targets listed in TARGETS, or UNSPECIFIED when unknown).
+Do not invent a target to fill this field. A downstream pathway is not automatically
+a direct drug target. Do not choose a primary target merely because it is first in
+TARGETS. TARGETS (a nonempty array of proposed target genes or explicitly named pathways),
 and support (an array of {source_id, claim, quote}). FINAL DRUG must exactly match
 one allowed name; CANCER TYPE must exactly match task.tcga. Copy each short quote
 verbatim from its source title or abstract; use supplied source IDs only. Cite

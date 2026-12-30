@@ -47,6 +47,8 @@ BioVerge 的 2024 年未来文章预测，以及 MOOSE-Chem 的 2024 年论文�
 
 只在生成结束后用于外部阅卷、且不把结果反馈给搜索的评审模型，属于独立评估配置；不要与搜索内部的 `review`、`ranking` 混淆。HypoEvolve 的数据库阅卷器本身不调用 LLM。
 
+HypoEvolve 当前机制开发试跑按作者确认使用 `gpt-5.6-luna`，独立事后评价器使用 `gpt-6-sol`。搜索配置位于本地 `HypoEvolve/local/mechanism_search_requests.private.json`，评价器用单独的 `evaluator_requests.private.json`；[公共模板](HypoEvolve/evaluator_requests.example.json)及[运行说明](HypoEvolve/code/EVALUATION.md)可复用。新请求日志只保留端点哈希及认证是否配置，不保存实际中转地址和认证映射。没有提供中转价格表，USD 记 unavailable。
+
 ## JSON 如何继承和覆盖
 
 读取顺序为：`defaults` → `methods.<方法名>.defaults` → `methods.<方法名>.roles.<角色名>`。空对象继承上层。`extra_body` 作为整个对象替换，不暗中混合旧参数。角色名称已列在各任务文件中。
@@ -108,7 +110,7 @@ conda run -n bioverge python -m shared.experiments.run --method hypoevolve --ids
 本机的 `C003` 已有 14 条冻结文献；新机器须先按[数据说明](HypoEvolve/data/README.md)物化证据包。首选保存在输出目录的 `C003/hypoevolve/selection.json`，候选和日志在同目录。生成完成后再独立阅卷：
 
 ```powershell
-conda run -n bioverge python -m HypoEvolve.code.evaluate runs/hypoevolve-C003-pilot-01/C003/hypoevolve --scores HypoEvolve/local/offline-evaluation/verified_scores.tsv --output runs/hypoevolve-C003-pilot-01/C003/hypoevolve/evaluation.json
+conda run -n bioverge python -m HypoEvolve.code.evaluate runs/hypoevolve-C003-pilot-01/C003/hypoevolve --scores HypoEvolve/local/offline-evaluation/v2/verified_scores.tsv --output runs/hypoevolve-C003-pilot-01/C003/hypoevolve/evaluation.json
 ```
 
 2026-12-29 已完成九种方法在 C003/BRCA、C020/PAAD 的一次真实开发试跑：13 次完整完成、5 次因输出或评审合同问题中断。配置与逐角色解析结果、实际日志、本地阅读报告位于 `runs/hypoevolve-live-pilot-20261229/`。成功冻结的首选已独立离线阅卷，但小配置、不同调用量和一次重复不能形成正式方法排名。接口或模型不兼容时，会保留失败类型和服务返回的用量，不把失败当作完成成绩。

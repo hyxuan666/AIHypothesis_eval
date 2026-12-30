@@ -15,14 +15,10 @@ DC401	22570544	pubmed_title	no_direct_antitumor_intervention_for_task	Bromfenac 
 DC401	24838029	pubmed_title	no_direct_antitumor_intervention_for_task	Case report of corneal toxicity after bromfenac instillation.	https://pubmed.ncbi.nlm.nih.gov/24838029/
 DC401	38331335	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	HepG2 liver cells were used to model bromfenac-induced liver injury and drug metabolism.	https://pubmed.ncbi.nlm.nih.gov/38331335/
 DC5443	38660533	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Casimersen is cited as a splice-modifying therapy. The tested anti-survivin oligonucleotides are different molecules.	https://pubmed.ncbi.nlm.nih.gov/38660533/
-DC676	3159576	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Radiotracer accumulation in melanoma assessed for localisation.	https://pubmed.ncbi.nlm.nih.gov/3159576/
-DC676	7629956	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Case-control study of reflux medications and cancer risk, not treatment of established cancer.	https://pubmed.ncbi.nlm.nih.gov/7629956/
 DC5844	40430547	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Multi-drug approvals review. Crinecerfont was approved for congenital adrenal hyperplasia.	https://pubmed.ncbi.nlm.nih.gov/40430547/
 DC5844	41268173	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Treatment options for congenital adrenal hyperplasia.	https://pubmed.ncbi.nlm.nih.gov/41268173/
 DC5814	40515823	pubmed_title	no_direct_antitumor_intervention_for_task	Patient-reported outcomes in paroxysmal nocturnal haemoglobinuria receiving complement inhibition.	https://pubmed.ncbi.nlm.nih.gov/40515823/
 DC5814	42636034	pubmed_title	no_direct_antitumor_intervention_for_task	Indirect comparisons of complement inhibition for paroxysmal nocturnal haemoglobinuria.	https://pubmed.ncbi.nlm.nih.gov/42636034/
-DC757	26258277	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Eye inflammation following intravesical BCG was the clinical problem discussed.	https://pubmed.ncbi.nlm.nih.gov/26258277/
-DC757	37046057	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Topical cyclopentolate treated ocular adverse effects after anticancer therapy.	https://pubmed.ncbi.nlm.nih.gov/37046057/
 DC5493	32603512	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Transporter pharmacokinetics of rosuvastatin during insomnia drug development.	https://pubmed.ncbi.nlm.nih.gov/32603512/
 DC5493	37858005	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Healthy-participant pharmacokinetic study of P-glycoprotein and BCRP substrates.	https://pubmed.ncbi.nlm.nih.gov/37858005/
 DC5493	40605902	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Postoperative delirium case report.	https://pubmed.ncbi.nlm.nih.gov/40605902/
@@ -59,8 +55,6 @@ DC1251	NCT01254929	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	
 DC5316	33287305	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Pharmacology review of drugs used to treat migraine.	https://pubmed.ncbi.nlm.nih.gov/33287305/
 DC5357	38660533	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Golodirsen is an example of an approved splice-modifying therapy. The experiment tested different survivin-targeting oligonucleotides.	https://pubmed.ncbi.nlm.nih.gov/38660533/
 DC5794	41771767	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Annual approvals review describes lerodalcibep for LDL cholesterol reduction.	https://pubmed.ncbi.nlm.nih.gov/41771767/
-DC4864	24273397	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Levomilnacipran is discussed for major depression. The NSCLC treatment in this multi-drug approval report was afatinib.	https://pubmed.ncbi.nlm.nih.gov/24273397/
-DC4864	NCT02783430	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Palliative-care antidepressant trial with depression as the outcome.	https://clinicaltrials.gov/study/NCT02783430
 DC5415	38360001	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Lumasiran is discussed as an approved treatment for primary hyperoxaluria type 1.	https://pubmed.ncbi.nlm.nih.gov/38360001/
 DC5415	39716306	pubmed_title	no_direct_antitumor_intervention_for_task	Pricing model for lumasiran for primary hyperoxaluria.	https://pubmed.ncbi.nlm.nih.gov/39716306/
 DC1747	1055800	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Case report on jaw dysfunction and pain with metastasis, not a tumour-directed regimen.	https://pubmed.ncbi.nlm.nih.gov/1055800/
@@ -92,14 +86,6 @@ DC5409	40738679	pubmed_title	no_direct_antitumor_intervention_for_task	Adult T-c
 DC5409	42591078	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Used for autoimmune myelitis in a patient with small-cell lung cancer.	https://pubmed.ncbi.nlm.nih.gov/42591078/
 DC5409	NCT04963270	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Generalized myasthenia gravis trial.	https://clinicaltrials.gov/study/NCT04963270
 DC5517	41241277	pubmed_title	no_direct_antitumor_intervention_for_task	Survey of prescribing for paediatric growth hormone deficiency.	https://pubmed.ncbi.nlm.nih.gov/41241277/
-DC5711	NCT07224776	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Sparsentan is tested for proteinuria arising during VEGF inhibitor therapy.	https://clinicaltrials.gov/study/NCT07224776
-DC5676	38755971	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Review of spesolimab for generalized pustular psoriasis.	https://pubmed.ncbi.nlm.nih.gov/38755971/
-DC5676	38874489	pubmed_title	no_direct_antitumor_intervention_for_task	Spesolimab was used to manage pustular skin disease after other anti-inflammatory therapy.	https://pubmed.ncbi.nlm.nih.gov/38874489/
-DC5676	39036611	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Spesolimab treated psoriasis in a person with metastatic colon cancer.	https://pubmed.ncbi.nlm.nih.gov/39036611/
-DC5676	39928095	pubmed_title	no_direct_antitumor_intervention_for_task	Safety events across spesolimab trials, rather than testing the drug to suppress a cancer.	https://pubmed.ncbi.nlm.nih.gov/39928095/
-DC5676	40150946	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Spesolimab treated psoriasis in a person with breast cancer.	https://pubmed.ncbi.nlm.nih.gov/40150946/
-DC5676	40464310	pubmed_title	no_direct_antitumor_intervention_for_task	Lymphomatoid papulosis occurred after treatment of psoriasis.	https://pubmed.ncbi.nlm.nih.gov/40464310/
-DC5676	41769072	pubmed_title	no_direct_antitumor_intervention_for_task	Case of postoperative pyoderma gangrenosum with comorbid chronic myelomonocytic leukemia; interventions targeted the skin disorder.	https://pubmed.ncbi.nlm.nih.gov/41769072/
 DC5500	41791676	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	TSLP biology review describes tezepelumab for asthma and other airway indications.	https://pubmed.ncbi.nlm.nih.gov/41791676/
 DC5361	33287305	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Review of migraine-drug pharmacology and interactions.	https://pubmed.ncbi.nlm.nih.gov/33287305/
 DC5361	NCT05894954	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Trial of precision medicine for mild cognitive impairment and dementia.	https://clinicaltrials.gov/study/NCT05894954
@@ -113,8 +99,6 @@ DC4816	39607005	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Bron
 DC4816	40507284	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Inhaled COPD therapy was evaluated for pulmonary function before lung cancer surgery.	https://pubmed.ncbi.nlm.nih.gov/40507284/
 DC4816	NCT04536675	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Registered intervention studied perioperative bronchodilation in COPD patients undergoing lung surgery.	https://clinicaltrials.gov/study/NCT04536675
 DC4816	PPR:PPR526083	europe_pmc	no_direct_antitumor_intervention_for_task	Preprint about postoperative FEV1 after preoperative COPD treatment.	https://europepmc.org/article/PPR/PPR526083
-DC5227	24555207	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Clinical management of hereditary chorea in NKX2-1-related disorders.	https://pubmed.ncbi.nlm.nih.gov/24555207/
-DC5227	37210099	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Valbenazine was tested for chorea associated with Huntington disease.	https://pubmed.ncbi.nlm.nih.gov/37210099/
 DC5311	34713503	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Vibegron (Gemtesa) is listed for overactive bladder; the cancer drugs described in the same review are other agents.	https://pubmed.ncbi.nlm.nih.gov/34713503/
 DC5311	38198885	pubmed_title	no_direct_antitumor_intervention_for_task	Drug-concentration assay for bladder-symptom medication in patients with tumours, without a cancer response endpoint.	https://pubmed.ncbi.nlm.nih.gov/38198885/
 DC5311	39498183	pubmed_title	no_direct_antitumor_intervention_for_task	Neurogenic urinary dysfunction related to HTLV-associated myelopathy.	https://pubmed.ncbi.nlm.nih.gov/39498183/
@@ -124,3 +108,39 @@ DC5311	NCT05491525	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	
 DC5699	39980614	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Vutrisiran was used for amyloidosis found incidentally during lung cancer surgery.	https://pubmed.ncbi.nlm.nih.gov/39980614/
 DC5699	40730278	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Study of RNA-silencing performance against the original siRNA targets in a fatty-acid model.	https://pubmed.ncbi.nlm.nih.gov/40730278/
 DC5738	38116383	pubmed_title	no_direct_antitumor_intervention_for_task	Review of zuranolone treatment for psychiatric disorders, particularly postpartum depression.	https://pubmed.ncbi.nlm.nih.gov/38116383/
+DC5354	20301372	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	GeneReviews 急性间歇性卟啉病章节；本药治疗卟啉病发作，肝癌内容为并发症监测。	https://www.ncbi.nlm.nih.gov/sites/books/NBK1193/
+DC5354	23236641	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	遗传性粪卟啉病章节，命中为卟啉病治疗和肝癌风险背景，未报告本药抗目标癌种的干预。	https://www.ncbi.nlm.nih.gov/books/NBK114807/
+DC5354	33139979	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	急性间歇性卟啉病治疗综述，ALAS1 下调治疗卟啉病；HCC 仅为长期并发症筛查。	https://pubmed.ncbi.nlm.nih.gov/33139979/
+DC5354	36642627	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	急性肝卟啉病诊疗建议，分别讨论预防发作和肝癌监测，未研究本药治疗肝癌。	https://pubmed.ncbi.nlm.nih.gov/36642627/
+DC5354	37027823	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	RNAi 治疗卟啉病综述，本药主要由肝细胞摄取；肝癌风险背景不构成直接抗癌干预。	https://pubmed.ncbi.nlm.nih.gov/37027823/
+DC5354	38618923	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	卟啉病病例讨论，本药预防反复发作，HCC 为随访监测项目。	https://pubmed.ncbi.nlm.nih.gov/38618923/
+DC5354	38819621	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	卟啉病长期并发症综述，本药预防卟啉病发作，没有直接抗肝癌治疗。	https://pubmed.ncbi.nlm.nih.gov/38819621/
+DC5354	41287633	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	肝卟啉病综述，本药用于预防卟啉病发作，肝癌为并发症监测。	https://pubmed.ncbi.nlm.nih.gov/41287633/
+DC5354	41995049	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	登记研究明确分析未使用 givosiran 的卟啉病患者，未进行本药抗肿瘤干预。	https://pubmed.ncbi.nlm.nih.gov/41995049/
+DC5354	43005544	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	移植治疗卟啉病合并肾病病例，本药此前用于减少卟啉病发作，不是肿瘤干预。	https://pubmed.ncbi.nlm.nih.gov/43005544/
+DC5410	NCT06286397	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	试验明确为良性藏毛窦/藏毛囊肿的局部治疗，不是癌症治疗。	https://clinicaltrials.gov/study/NCT06286397
+DC5426	37454916	pubmed	no_direct_antitumor_intervention_for_task	综述区分炎症与肿瘤用药，未报告 delgocitinib 对目标癌种的直接抗肿瘤干预。	https://pubmed.ncbi.nlm.nih.gov/37454916/
+DC5426	38743700	pubmed_title	no_direct_antitumor_intervention_for_task	标题为皮肤 T 细胞假性淋巴瘤，疾病范围不同于 DLBC 等目标癌种；此记录无摘要，不据此推断恶性肿瘤治疗。	https://pubmed.ncbi.nlm.nih.gov/38743700/
+DC5426	41587611	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	年度激酶药物综述将 delgocitinib 用途列为手部湿疹，其他药物的肿瘤适应证不归给本药。	https://pubmed.ncbi.nlm.nih.gov/41587611/
+DC5426	42842113	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	乳腺癌患者外用药缓解卡培他滨手足综合征，治疗对象为不良反应，未作为抗乳腺癌干预。	https://pubmed.ncbi.nlm.nih.gov/42842113/
+DC5426	NCT07781449	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	直接治疗早期皮肤 T 细胞淋巴瘤/蕈样肉芽肿，属于当前 30 癌种之外；不等于弥漫大 B 细胞淋巴瘤。	https://clinicaltrials.gov/study/NCT07781449
+DC5515	37852928	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	双特异抗体综述在批准清单提及本药；具体血液瘤治疗针对其他双抗，不是 faricimab 干预。	https://pubmed.ncbi.nlm.nih.gov/37852928/
+DC5515	38753944	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	NCBI Bookshelf NBK603709 正文将 faricimab 用途明确列为眼底疾病，未将其他双抗的癌症治疗归给本药。	https://www.ncbi.nlm.nih.gov/books/NBK603709/
+DC5515	42130115	pubmed_title	no_direct_antitumor_intervention_for_task	治疗良性脉络膜骨瘤相关新生血管膜及液体，不是葡萄膜黑色素瘤等目标癌种的抗肿瘤干预。	https://pubmed.ncbi.nlm.nih.gov/42130115/
+DC5515	42158565	pubmed_title	no_direct_antitumor_intervention_for_task	视网膜血管增生性良性肿瘤及渗出性视网膜病，疾病范围不同于目标恶性癌种。	https://pubmed.ncbi.nlm.nih.gov/42158565/
+DC5515	42271300	pubmed_title	no_direct_antitumor_intervention_for_task	治疗 Usher 综合征伴脉络膜痣病例的息肉样脉络膜血管病，不是恶性肿瘤治疗。	https://pubmed.ncbi.nlm.nih.gov/42271300/
+DC5515	42369812	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	葡萄膜/脉络膜黑色素瘤放疗后的视网膜病和黄斑水肿治疗，属于治疗并发症。	https://pubmed.ncbi.nlm.nih.gov/42369812/
+DC5515	42521880	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	放射性视网膜病综述，本药用于改善眼部放疗损伤，不是抗癌干预。	https://pubmed.ncbi.nlm.nih.gov/42521880/
+DC5515	42827661	pubmed_title	no_direct_antitumor_intervention_for_task	良性脉络膜骨瘤相关视网膜下积液治疗，不是目标恶性癌种。	https://pubmed.ncbi.nlm.nih.gov/42827661/
+DC5511	37670168	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	肥厚型心肌病综述，黑色素瘤命中为分子名称；本药用于心肌病，没有目标癌种抗肿瘤干预。	https://pubmed.ncbi.nlm.nih.gov/37670168/
+DC5511	41313290	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	结肠癌患者合并梗阻性心肌病，本药改善心脏症状，化疗继续，肿瘤后来进展；属于合并症治疗。	https://pubmed.ncbi.nlm.nih.gov/41313290/
+DC5511	42828525	pubmed_title	no_direct_antitumor_intervention_for_task	胰腺神经内分泌肿瘤患者合并梗阻性心肌病，本药处理流出道梗阻，不是抗肿瘤干预。	https://pubmed.ncbi.nlm.nih.gov/42828525/
+DC5733	34704267	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	ALS 核酸治疗综述，tofersen 降低 SOD1；未将其作为目标癌种治疗。	https://pubmed.ncbi.nlm.nih.gov/34704267/
+DC5733	35691950	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	ALS 基因治疗综述，fused in sarcoma 是基因名称，未研究本药治疗肉瘤。	https://pubmed.ncbi.nlm.nih.gov/35691950/
+DC5733	38660533	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	实验抗肿瘤药为抑制 survivin 的 ASO-7；tofersen 仅列为既有获批 ASO，不能把 ASO-7 结果归给它。	https://pubmed.ncbi.nlm.nih.gov/38660533/
+DC5733	40057669	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	生物标志物综述，tofersen 用于 ALS，癌症案例为另一药 osimertinib。	https://pubmed.ncbi.nlm.nih.gov/40057669/
+DC5733	41850233	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	ALS VALOR 试验脑脊液蛋白组和药效标志物研究，无肿瘤治疗。	https://pubmed.ncbi.nlm.nih.gov/41850233/
+DC5733	42432430	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	ASO 设计综述，tofersen 为 ALS 代表案例，MALAT1 抗癌 ASO 是其他药物。	https://pubmed.ncbi.nlm.nih.gov/42432430/
+DC5797	35302767	pubmed_title	no_direct_antitumor_intervention_for_task	PRN1008 本药研究免疫性疾病；摘要中既有肿瘤用途描述针对其他已上市 BTK 抑制剂。	https://pubmed.ncbi.nlm.nih.gov/35302767/
+DC5797	36519029	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	小细胞肺癌病例及讨论涉及免疫治疗相关血小板减少处理建议，不是本药抗肿瘤干预。	https://pubmed.ncbi.nlm.nih.gov/36519029/
+DC5797	41587611	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	年度激酶药物综述列本药为免疫性血小板减少症用药，未报告目标癌种的本药治疗实验。	https://pubmed.ncbi.nlm.nih.gov/41587611/

@@ -1,0 +1,9 @@
+stage	count	meaning
+FDA_names_checked	2440	DrugCentral/FDA 候选名称，不是全部通过审核的药物数
+FDA_target_preliminary_eligible	558	已核对身份、产品和至少一个机制靶点可计算；尚不代表文献放行
+expanded_literature_queue	184	对照外部指标形成的重点补查队列
+all_four_searches_complete	178	四类查询完整；仍需逐条判读才能放行
+new_drugs_admitted	7	实际纳入并完成逐条文献及登记判读的新增药物
+legacy_drugs_retained	53	沿用 v1 对全部 30 癌种更宽范围的已完成核查
+final_drugs	60	每题共用完整封闭药表
+final_cancers	19	每题至少一个达到工作阈值的候选，16 题至少两个

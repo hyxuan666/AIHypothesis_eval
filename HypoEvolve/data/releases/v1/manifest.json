@@ -1,0 +1,59 @@
+{
+  "state": "frozen_adapted",
+  "cutoff": "2026-12-25",
+  "metadata_release": "26Q1",
+  "genes_in_matrix": 18434,
+  "models_in_matrix": 1361,
+  "input_retained": 3,
+  "cancers": 30,
+  "drugs": 60,
+  "pairs": 1800,
+  "splits": {
+    "interim_inspection": 3,
+    "development": 4,
+    "held_out": 23
+  },
+  "queries": 240,
+  "record_drug_judgments": 125,
+  "register_checks": 60,
+  "known_direct_original_examples": 38,
+  "input_dispositions": {
+    "target_or_ingredient_failed": 2,
+    "known_direct": 31,
+    "not_cleared": 24,
+    "retained": 3
+  },
+  "ot_direct_scorable": 991,
+  "ot_indirect_scorable": 1145,
+  "files": {
+    "audit/pair_screen.tsv": "74b8e07c04c4bc30ac9936e0d244e102dc6541b2d2b5a88fc1d2d890af027944",
+    "audit/positive_controls.tsv": "099ded2a2531d459338380fcc3f1879f6361568422cea15d1096bbe268f6efcf",
+    "audit/prior_examples.tsv": "e24e0b8d584de50c13d1ae6491e1544534fc94ae0d85fb9346128686391e254a",
+    "audit/queries.jsonl": "03d43fb343fa836df19421fc98bc6c9f1fd508ae1a4ee8c0795fe55624714c90",
+    "audit/record_decisions.tsv": "aed4a2bbc940f6f90d1307392bb767c143eff71d99f191bba870c647e12fd126",
+    "audit/screening_counts.tsv": "018a10964967f54ca0c4354cc4bfd2f9ca8b413321687442bd934678dcc2a5a3",
+    "audit/sources.json": "67ddb97b1abca01dc1c569a403d208fc455288256044340cd7ad6f43f943320e",
+    "audit/workbook_drugs.tsv": "0d4fd501c0cae93df155359f56859e6bb70e08aebdfa202e5f0bd44f28df9dcc",
+    "cancers.tsv": "c9bacd2724943a906e068b5a8840db152837181b9080478e8882d3e35e811fb3",
+    "evaluation/coverage.tsv": "d81257acb2deac23cdfd641e278d6747afa3a0fc6794324c62f4e56b3b824b27",
+    "evaluation/target_crosswalk.tsv": "7adedf18b9a87611c31cd4b6506d375562631c2902bafa78124fed4fd6c1751a",
+    "evidence_refs.jsonl": "29c72df8e47e49a870bbb1e9c136819ed9471ff098e9a82bad4d2e3b4c55a92d",
+    "README.md": "f301d208cb7e37de8483a814cc46d13441abf5de7c96241fa5a0b1d7967dfd2c",
+    "tasks.jsonl": "319f1616cca1dafa47ba7377f3336618043cc59d9ba9b01540b5000d608571e5",
+    "vocabulary.tsv": "842e8c3dcbf7a7623df6e8f0e64f39247df385d8f93af8739ee27f784440da94"
+  },
+  "matrix_release": "26Q3",
+  "model_metadata_release": "26Q1",
+  "same_release_pathology_verified": false,
+  "cohort_definition": "26Q1 pathology labels intersected by ACH ID and exact lineage with measured 26Q3 rows",
+  "same_id_models": 1228,
+  "same_id_and_lineage_models": 1227,
+  "unique_models_in_evaluation_cohorts": 767,
+  "supporting_searches": 90,
+  "supporting_reference_slots": 533,
+  "supporting_slots_with_abstract": 508,
+  "curation_rule_sha256_lf": {
+    "cohort_rules.tsv": "18bd34a06a5d5d216bc97d17776bcac9ab0f893d81a996489ff810f0d1df35e2",
+    "disease_search_terms.tsv": "e905d1a8021773a038ae743e70e96766f50fb809e3dcfb01cb55d97d5abac4dd"
+  }
+}

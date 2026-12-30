@@ -16,6 +16,8 @@ from .fixture import FixtureChat
 from .models import DEFAULT_REQUESTS, ModelRequests, RoleClient, load_env
 from .registry import METHODS, load
 from .runtime import Budget, BudgetExceeded, Context
+from .costs import usage_summary
+from HypoEvolve.code.frozen import public_context
 
 
 def read_profile(path):
@@ -53,7 +55,8 @@ def code_fingerprints(algorithm, adapter):
     names += [entry[1] for entry in registry.values()]
     names += [__name__, "shared.experiments.runtime", "shared.experiments.client", "shared.experiments.registry", "shared.experiments.fixture", "shared.experiments.models",
               type(adapter).__module__, "HypoEvolve.code.prompts", "CycleResearcher.code.tasks",
-              "CycleResearcher.code.workflow", "EvoDiverse.code.search", "EvoDiverse.code.scoring"]
+              "CycleResearcher.code.workflow", "EvoDiverse.code.search", "EvoDiverse.code.scoring",
+              "HypoEvolve.code.frozen", "shared.experiments.costs"]
     files = {Path(importlib.import_module(name).__file__).resolve() for name in names}
     files.add(Path(algorithm.__file__).resolve())
     return {path.relative_to(root).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest() for path in sorted(files)}
@@ -106,7 +109,9 @@ def prepare(method, task_id, *, knowledge=None, task_file=None, profile=None, fi
 
 def execute(method, task_id, output, *, knowledge=None, task_file=None, profile=None, fixture=False,
             model=None, seed=42, temperature=None, training_cutoff=None,
-            token_parameter="max_completion_tokens", json_mode=True, requests=None):
+            token_parameter="max_completion_tokens", json_mode=True, requests=None, log_level="full"):
+    if log_level not in ("full", "summary"):
+        raise ValueError("log_level must be full or summary")
     algorithm, adapter, label, config, budget, client, model_metadata = prepare(
         method, task_id, knowledge=knowledge, task_file=task_file, profile=profile, fixture=fixture,
         model=model, seed=seed, temperature=temperature, training_cutoff=training_cutoff,
@@ -120,12 +125,25 @@ def execute(method, task_id, output, *, knowledge=None, task_file=None, profile=
         "shared_prompt": adapter.common_prompt(), "shared_prompt_hash": digest(adapter.common_prompt()),
         "prompt_policy": adapter.prompt_metadata() if hasattr(adapter, "prompt_metadata") else None,
         **model_metadata, "scheduler_seed": seed, "python": sys.version, "git": git_revision(),
-        "source_files": code_fingerprints(algorithm, adapter)}
+        "source_files": code_fingerprints(algorithm, adapter), "log_level": log_level}
     save(metadata, output / "inputs.json")
     started = time.monotonic()
     status, error, details = "complete", None, None
     with (output / "events.jsonl").open("x", encoding="utf-8", buffering=1) as log:
         def emit(kind, data):
+            if log_level == "summary":
+                data = dict(data)
+                event_type = kind.rsplit(":", 1)[-1]
+                if event_type == "request":
+                    if "payload" in data:
+                        data["payload_hash"] = digest(data["payload"])
+                    data.pop("prompt", None)
+                    data.pop("payload", None)
+                if event_type == "response":
+                    if "raw" in data:
+                        data["raw_response_hash"] = digest(data["raw"])
+                    data.pop("raw", None)
+                data.pop("output_text", None)
             log.write(json.dumps({"event": kind, "data": data}, ensure_ascii=False, allow_nan=False) + "\n")
 
         ctx = Context(adapter, client, budget, seed, emit)
@@ -143,6 +161,11 @@ def execute(method, task_id, output, *, knowledge=None, task_file=None, profile=
             "model_routing": model_metadata["model_routing"],
             "execution_mode": mode, "status": status, "error": error, "input_hash": adapter.input_hash,
             "task_id": task_id, "method_details": details, "elapsed_seconds": time.monotonic() - started}
+        result["usage_summary"] = usage_summary(result["calls"], elapsed_seconds=result["elapsed_seconds"],
+                                                 successful_candidates=len(ctx.archive))
+        if log_level == "summary":
+            for call in result["calls"]:
+                call.pop("output_text", None)
         emit("finished", {"status": status, "selected": ctx.selected, "error": error})
     # Freeze before any evaluator is constructed or opened.
     exported = [adapter.export(candidate) for candidate in ctx.archive.values()]
@@ -153,7 +176,8 @@ def execute(method, task_id, output, *, knowledge=None, task_file=None, profile=
         frozen = {"schema_version": 1, "method": method, "execution_mode": mode, "status": status,
                   "comparison_mode": model_metadata["comparison_mode"], "model_request_hash": model_metadata["model_request_hash"],
                   "input_hash": adapter.input_hash, "selected": ctx.selected,
-                  "answer": adapter.export(ctx.archive[ctx.selected]), "pool_hash": digest(exported)}
+                  "answer": adapter.export(ctx.archive[ctx.selected]), "pool_hash": digest(exported),
+                  "public_context_hash": digest(public_context(metadata))}
         frozen["answer_hash"] = digest(frozen["answer"])
         save(frozen, output / "selection.json")
     save(result, output / "result.json")
@@ -174,6 +198,7 @@ def main():
     cli.add_argument("--env-file", type=Path, help="Local secrets file; default repository .env")
     cli.add_argument("--check", action="store_true", help="Validate local task, evidence, requests and key presence; no network calls or output directory")
     cli.add_argument("--fixture", action="store_true", help="Deterministic protocol test, NOT a scientific experiment")
+    cli.add_argument("--log-level", choices=("full", "summary"), default="full")
     cli.add_argument("--model", help="Legacy single-model CLI mode; cannot combine with --requests")
     cli.add_argument("--seed", type=int, default=42, help="Scheduler seed; does not seed the remote model")
     cli.add_argument("--temperature", type=float)
@@ -222,7 +247,7 @@ def main():
                     knowledge=args.knowledge, task_file=args.task_file, profile=profile, fixture=args.fixture,
                     model=model, seed=args.seed, temperature=args.temperature, training_cutoff=args.training_cutoff,
                     token_parameter=args.token_parameter or "max_completion_tokens", json_mode=not args.no_json_mode,
-                    requests=requests)
+                    requests=requests, log_level=args.log_level)
                 print(f"{task_id} {method}: {result['status']}; mode={result['execution_mode']}; "
                       f"calls={len(result['calls'])}; candidates={len(result['archive'])}; selected={result['selected']}")
                 if result["error"]:

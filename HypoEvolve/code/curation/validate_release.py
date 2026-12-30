@@ -27,6 +27,8 @@ def validate(root):
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
     for name, expected in manifest["files"].items():
         require(hashlib.sha256((root / name).read_bytes()).hexdigest() == expected, f"Changed file: {name}")
+        if manifest.get("text_line_endings") == "LF":
+            require(b"\r\n" not in (root / name).read_bytes(), f"Nonportable line endings: {name}")
     for name, expected in manifest["curation_rule_sha256_lf"].items():
         rule = Path(__file__).with_name(name).read_bytes().replace(b"\r\n", b"\n")
         require(hashlib.sha256(rule).hexdigest() == expected, f"Changed curation rule: {name}")
@@ -81,14 +83,22 @@ def validate(root):
     cross = read_tsv(root / "evaluation/target_crosswalk.tsv")
     ot = Counter(r["drug_id"] for r in cross if r["open_targets_moa"] == "1")
     dc = {r["drug_id"] for r in cross if r["drugcentral_human_interaction"] == "1"}
-    require(set(ot) == dc == drugs and all(r["depmap_column"].endswith(f'({r["entrez"]})') for r in cross),
+    policy = manifest.get("target_coverage_policy", {})
+    partial = isinstance(policy, dict) and policy.get("allow_partial", False)
+    require(set(ot) == dc == drugs and all((not r["depmap_column"] and partial) or
+                r["depmap_column"].endswith(f'({r["entrez"]})') for r in cross),
             "Target crosswalk")
     cells = read_tsv(root / "evaluation/coverage.tsv")
     require(len(cells) == len(expected) and {r["pair_id"] for r in cells} == {r["pair_id"] for r in pairs},
             "Scoring coverage grid")
     for r in cells:
-        require(int(r["depmap_finite_targets"]) == ot[r["pair_id"].split("__")[1]]
+        count = int(r["depmap_finite_targets"])
+        total = ot[r["pair_id"].split("__")[1]]
+        require((1 <= count <= total if partial else count == total)
                 and int(r["model_count"]) >= 1, r["pair_id"])
+        if partial:
+            require(int(r["annotated_moa_targets"]) == total and
+                    int(r["missing_depmap_target_count"]) == total - count, r["pair_id"])
     for mode in ("direct", "indirect"):
         count = sum(int(r[f"{mode}_association_targets"]) > 0 for r in cells)
         require(count == manifest[f"ot_{mode}_scorable"], f"Open Targets {mode} coverage")

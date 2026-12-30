@@ -1,0 +1,8 @@
+drug_id	ingredient	first_recorded_approval	fda_applications	chembl_id	annotated_moa_targets	matrix_moa_targets	distinct_records_reviewed	all_four_searches_complete
+DC5354	givosiran	20191120	NDA212194	CHEMBL4297760	1	1	10	True
+DC5410	clascoterone	20200826	NDA213433	CHEMBL3590187	1	1	1	True
+DC5426	delgocitinib	20250723	NDA219155	CHEMBL4297507	4	4	5	True
+DC5515	faricimab	20220128	BLA761235	CHEMBL4297750	2	2	8	True
+DC5511	mavacamten	20220428	NDA214998	CHEMBL4297517	7	6	3	True
+DC5733	tofersen	20230425	NDA215887	CHEMBL3833346	1	1	6	True
+DC5797	rilzabrutinib	20250829	NDA219685	CHEMBL3702854	1	1	3	True

@@ -8,8 +8,45 @@ from pathlib import Path
 
 import numpy as np
 
-from prepare_cohorts import cohorts
-from validate_release import read_tsv
+if __package__:
+    from .prepare_cohorts import cohorts
+    from .validate_release import read_tsv
+else:
+    from prepare_cohorts import cohorts
+    from validate_release import read_tsv
+
+
+def finite_median(values):
+    available = values[np.isfinite(values)]
+    return (float(np.median(available)), len(available)) if len(available) else (None, 0)
+
+
+def depmap_target_scores(effects, cohort_indices, genes, gene_index, pan=None):
+    """Ignore unmeasured targets; retain per-target model counts and missing reasons."""
+    pan = {} if pan is None else pan
+    details = []
+    for gene in genes:
+        column = gene_index.get(gene["depmap_column"])
+        item = {"ensembl": gene["ensembl"], "gene": gene["gene"], "depmap_column": gene["depmap_column"],
+                "pan_models": 0, "cancer_models": 0, "selectivity": None}
+        if column is None:
+            item["missing_reason"] = "no_matrix_column"
+        else:
+            if column not in pan:
+                pan[column] = finite_median(effects[:, column])
+            global_median, global_count = pan[column]
+            cancer_median, cancer_count = finite_median(effects[cohort_indices, column])
+            item.update(pan_models=global_count, cancer_models=cancer_count)
+            if global_median is None or cancer_median is None:
+                item["missing_reason"] = "no_finite_measurements"
+            else:
+                # Keep float32 subtraction for the complete-data v1 scores.
+                item["selectivity"] = float(np.asarray(global_median, dtype=effects.dtype) -
+                                            np.asarray(cancer_median, dtype=effects.dtype))
+                item["missing_reason"] = ""
+        details.append(item)
+    available = [r["selectivity"] for r in details if r["selectivity"] is not None]
+    return max(available, default=None), details
 
 
 def associations(path, urls, diseases):
@@ -49,8 +86,9 @@ def prepare(args):
         gene_index = {str(g): i for i, g in enumerate(matrix["genes"])}
         model_index = {str(m): i for i, m in enumerate(matrix["depmap_id"])}
         effects = matrix["scores"]
-    selected = {drug: [gene_index[g["depmap_column"]] for g in genes] for drug, genes in targets.items()}
-    pan = {drug: np.median(effects[:, ix], axis=0) for drug, ix in selected.items()}
+    pan = {}
+    policy = json.loads((args.release / "manifest.json").read_text(encoding="utf-8")).get("target_coverage_policy", {})
+    partial = isinstance(policy, dict) and policy.get("allow_partial", False)
     rows = []
     for c in cancer_rows:
         code = c["tcga"]
@@ -61,11 +99,22 @@ def prepare(args):
         ix = [model_index[m] for m in ids]
         for drug, genes in targets.items():
             pair = code + "__" + drug
-            score = float(np.max(pan[drug] - np.median(effects[np.ix_(ix, selected[drug])], axis=0)))
-            if not np.isfinite(score):
+            score, details = depmap_target_scores(effects, ix, genes, gene_index, pan)
+            usable = [g for g in details if g["selectivity"] is not None]
+            if score is None or not np.isfinite(score):
                 raise ValueError(f"Undefined DepMap score for {pair}")
+            if not partial and (len(usable) != len(genes) or any(
+                    g["pan_models"] != effects.shape[0] or g["cancer_models"] != len(ix) for g in details)):
+                raise ValueError(f"Incomplete target measurements in strict release for {pair}")
             row = dict(pair_id=pair, tcga=code, drug_id=drug, model_count=len(ids),
                        n_ot_targets=len(genes), depmap_selectivity=score)
+            if partial:
+                expected_count = int(coverage[pair]["depmap_finite_targets"])
+                if len(usable) != expected_count:
+                    raise ValueError(f"Unexpected usable target count for {pair}")
+                row.update(n_depmap_targets=len(usable),
+                    missing_depmap_targets="|".join(g["ensembl"] for g in details if g["selectivity"] is None),
+                    min_depmap_target_models=min(g["cancer_models"] for g in usable))
             for mode, mapping in maps.items():
                 available = [mapping[g["ensembl"], c["ot_disease_id"]] for g in genes
                              if (g["ensembl"], c["ot_disease_id"]) in mapping]

@@ -1,0 +1,8 @@
+drug_id	ingredient	reason	objective_after_removal
+DC5227	valbenazine	redundant_for_predeclared_coverage_and_ceiling_objective	[1, 35, 57.06722648480912]
+DC4864	levomilnacipran	redundant_for_predeclared_coverage_and_ceiling_objective	[1, 35, 57.06722648480912]
+DC5846	olezarsen	redundant_for_predeclared_coverage_and_ceiling_objective	[1, 35, 57.06722648480912]
+DC757	cyclopentolate	redundant_for_predeclared_coverage_and_ceiling_objective	[1, 35, 57.06722648480912]
+DC676	clidinium	redundant_for_predeclared_coverage_and_ceiling_objective	[1, 35, 57.06722648480912]
+DC5676	spesolimab	redundant_for_predeclared_coverage_and_ceiling_objective	[1, 35, 57.06722648480912]
+DC5711	sparsentan	redundant_for_predeclared_coverage_and_ceiling_objective	[1, 35, 57.06722648480912]

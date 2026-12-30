@@ -1,0 +1,39 @@
+drug	tcga	source_type	url	assessment
+losartan	PAAD	interventional trial	https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2021-13832	Investigational losartan-containing regimens test tumor response.
+fenofibrate	GBM	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/42069577/	Fenofibrate tested for anti-tumour activity in glioblastoma models.
+tadalafil	HNSC	interventional trial	https://pubmed.ncbi.nlm.nih.gov/34911681/	Randomized neoadjuvant nivolumab with or without tadalafil in HNSCC.
+pioglitazone	LAML	interventional case series	https://pmc.ncbi.nlm.nih.gov/articles/PMC4281320/	Pioglitazone included in a leukemia-directed regimen in refractory AML.
+levetiracetam	GBM	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/20525765/	Tested as a temozolomide sensitizer in glioblastoma.
+loperamide	GBM	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/30250198/	Tested for induction of cell death in glioblastoma models.
+bosentan	SKCM	randomized trial	https://pubmed.ncbi.nlm.nih.gov/20350333/	Bosentan added to dacarbazine in metastatic cutaneous melanoma. Negative efficacy results still establish prior study.
+omeprazole	BRCA	interventional trial	https://pubmed.ncbi.nlm.nih.gov/34400413/	Investigated alongside neoadjuvant chemotherapy for operable triple-negative breast cancer.
+dapagliflozin	PAAD	phase 1b combination study	https://pubmed.ncbi.nlm.nih.gov/37202813/	Dapagliflozin tested alongside chemotherapy in advanced pancreatic adenocarcinoma.
+sitagliptin	PAAD	interventional trial	https://pmc.ncbi.nlm.nih.gov/articles/PMC13728121/	SITGEM-CARE phase 2 trial in advanced pancreatic ductal adenocarcinoma.
+amlodipine	LIHC	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/37909988/	Tested for suppression of hepatocellular carcinoma stem cells.
+carvedilol	UVM	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/35804869/	Tested in uveal melanoma tumor spheroids.
+empagliflozin	BRCA	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/33344906/	Tested with doxorubicin in triple-negative breast cancer cells.
+eplerenone	LIHC	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/20412330/	Tested for inhibition of hepatocellular carcinoma growth in mice.
+ezetimibe	BRCA	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/38531630/	Tested for inhibition of TNBC cell migration and invasion.
+ezetimibe	LIHC	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/38275586/	Evaluated anti-tumor effects on HCC cells.
+ivabradine	BRCA	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/40764992/	Tested for PARP inhibitor sensitization in TNBC.
+telmisartan	GBM	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/33945216/	Tested for effects on human glioblastoma cell growth.
+warfarin	PAAD	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/41510069/	Warfarin combined with bevacizumab in PDAC models.
+montelukast	UVM	translational case report	https://pubmed.ncbi.nlm.nih.gov/41353847/	Patient case and laboratory study in metastatic uveal melanoma.
+atomoxetine	GBM	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/39501373/	Atomoxetine evaluated for glioblastoma radiosensitization.
+memantine	GBM	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/41588590/	Memantine tested with nicotinamide in U87MG glioblastoma cells.
+sildenafil	LIHC	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/35608386/	Evaluated as an anticancer agent in an experimental HCC model.
+tadalafil	LIHC	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/35608386/	Evaluated as an anticancer agent in an experimental HCC model.
+ranolazine	BRCA	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/42735613/	Evaluated against invasion by triple-negative breast cancer cells.
+aclidinium bromide	STAD	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/29956761/	Gastric cancer cell growth and metastasis
+aclidinium bromide	OV	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/30405778/	Growth of ovarian cancer cells
+aclidinium bromide	LUAD	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/31128006/	A549 lung adenocarcinoma study
+prucalopride	OV	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/29909423/	Ovarian cancer cell proliferation
+famotidine	BRCA	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/41940059/	Breast adenocarcinoma cell cytotoxicity
+famotidine	STAD	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/34686215/	Induction of pyroptosis in gastric cancer cells
+febuxostat	CESC	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/42324332/	Febuxostat formulation investigated against HeLa cervical carcinoma cells.
+febuxostat	LUAD	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/43041748/	A549 lung adenocarcinoma and SK-MES-1 cells were tested for drug effects on proliferation.
+febuxostat	LUSC	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/43041748/	SK-MES-1 squamous lung cancer cells and A549 cells were tested in the same study.
+indacaterol	BRCA	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/37904233/	The study tested migration of MDA-MB-231 triple-negative breast cancer cells.
+lamotrigine	BRCA	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/29523760/	Lamotrigine was studied for inhibition of breast cancer growth.
+vardenafil	COAD	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/40473893/	Study of a vardenafil-containing combination in HCT116, HT29 and other colorectal cancer models.
+clopidogrel	SKCM	preclinical intervention	https://pubmed.ncbi.nlm.nih.gov/40295007/	Mouse B16-BL6 melanoma metastatic model with clopidogrel as an antimetastatic intervention.

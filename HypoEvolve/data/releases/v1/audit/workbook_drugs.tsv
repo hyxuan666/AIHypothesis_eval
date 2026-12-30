@@ -1,0 +1,61 @@
+drug_id	input_name	ingredient	human_gene_count	covered_count	missing_genes	unresolved_targets	drugcentral_full_coverage	ot_overlap_ok	disposition	examples	candidate_pubmed_hit_count	candidate_pubmed_complete	candidate_europe_pmc_hit_count	candidate_europe_pmc_complete	reason
+D001	Acarbose	acarbose	5	4	AMY1A		False	True	target_or_ingredient_failed						Acarbose has human target AMY1A in DrugCentral; no matching 26Q3 CRISPR gene column.
+D002	Sitagliptin	sitagliptin	6	6			True	True	known_direct	https://pmc.ncbi.nlm.nih.gov/articles/PMC13728121/					Prior intervention documented; see example links.
+D003	Dapagliflozin	dapagliflozin	5	5			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/37202813/					Prior intervention documented; see example links.
+D004	Empagliflozin	empagliflozin	5	5			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/33344906/					Prior intervention documented; see example links.
+D005	Pioglitazone	pioglitazone	10	10			True	True	known_direct	https://pmc.ncbi.nlm.nih.gov/articles/PMC4281320/					Prior intervention documented; see example links.
+D006	Fenofibrate	fenofibrate	11	11			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/42069577/					Prior intervention documented; see example links.
+D007	Ezetimibe	ezetimibe	2	2			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/38275586/|https://pubmed.ncbi.nlm.nih.gov/38531630/					Prior intervention documented; see example links.
+D008	Bempedoic acid	bempedoic acid	1	1			True	True	not_cleared		18	true	17	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D009	Allopurinol	allopurinol	3	3			True	True	not_cleared		398	true			Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D010	Febuxostat	febuxostat	6	6			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/42324332/|https://pubmed.ncbi.nlm.nih.gov/43041748/	49	true	51	true	Prior intervention documented; see example links.
+D011	Losartan	losartan	15	15			True	True	known_direct	https://www.cancer.gov/research/participate/clinical-trials-search/v?id=NCI-2021-13832					Prior intervention documented; see example links.
+D012	Telmisartan	telmisartan	7	7			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/33945216/					Prior intervention documented; see example links.
+D013	Amlodipine	amlodipine	15	15			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/37909988/					Prior intervention documented; see example links.
+D014	Ivabradine	ivabradine	4	4			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/40764992/					Prior intervention documented; see example links.
+D015	Ranolazine	ranolazine	3	3			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/42735613/					Prior intervention documented; see example links.
+D016	Eplerenone	eplerenone	4	4			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/20412330/					Prior intervention documented; see example links.
+D017	Furosemide	furosemide	17	17			True	True	not_cleared		477	true			Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D018	Hydrochlorothiazide	hydrochlorothiazide	6	6			True	True	not_cleared		218	true	224	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D019	Metoprolol	metoprolol	2	2			True	True	not_cleared		119	true	119	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D020	Carvedilol	carvedilol	29	29			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/35804869/					Prior intervention documented; see example links.
+D021	Clopidogrel	clopidogrel	3	3			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/40295007/					Prior intervention documented; see example links.
+D022	Apixaban	apixaban	2	2			True	True	not_cleared		178	true	186	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D023	Warfarin	warfarin	5	5			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/41510069/					Prior intervention documented; see example links.
+D024	Dabigatran	dabigatran	0	0			False	False	target_or_ingredient_failed						Submitted dabigatran was not verified as the approved product ingredient. Dabigatran etexilate is a different prodrug; no substitution was made.
+D025	Bosentan	bosentan	5	5			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/20350333/					Prior intervention documented; see example links.
+D026	Riociguat	riociguat	2	2			True	True	not_cleared		11	true	12	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D027	Selexipag	selexipag	4	4			True	True	not_cleared		4	true	4	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D028	Montelukast	montelukast	22	22			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/41353847/					Prior intervention documented; see example links.
+D029	Tiotropium	tiotropium bromide	8	8			True	True	not_cleared		36	true	37	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D030	Indacaterol	indacaterol	15	15			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/37904233/					Prior intervention documented; see example links.
+D031	Roflumilast	roflumilast	4	4			True	True	not_cleared		46	true	3244	false	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D032	Fexofenadine	fexofenadine	6	6			True	True	not_cleared		48	true	49	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D033	Cetirizine	cetirizine	3	3			True	True	not_cleared		41	true	44	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D034	Tadalafil	tadalafil	11	11			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/34911681/|https://pubmed.ncbi.nlm.nih.gov/35608386/					Prior intervention documented; see example links.
+D035	Tamsulosin	tamsulosin	9	9			True	True	not_cleared		113	true	117	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D036	Solifenacin	solifenacin	5	5			True	True	not_cleared		22	true	22	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D037	Mirabegron	mirabegron	2	2			True	True	not_cleared		21	true	21	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D038	Vibegron	vibegron	1	1			True	True	retained		2	true	2	true	Admitted after complete drug, literature and registry checks.
+D039	Latanoprost	latanoprost	3	3			True	True	not_cleared		23	true	24	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D040	Timolol	timolol	6	6			True	True	not_cleared		74	true	72	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D041	Donepezil	donepezil	15	15			True	True	not_cleared		71	true	73	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D042	Memantine	memantine	7	7			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/41588590/					Prior intervention documented; see example links.
+D043	Levetiracetam	levetiracetam	15	15			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/20525765/					Prior intervention documented; see example links.
+D044	Gabapentin	gabapentin	10	10			True	True	not_cleared		366	true			Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D045	Lamotrigine	lamotrigine	10	10			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/29523760/	66	true	71	true	Prior intervention documented; see example links.
+D046	Topiramate	topiramate	26	26			True	True	not_cleared		54	true	57	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D047	Atomoxetine	atomoxetine	9	9			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/39501373/					Prior intervention documented; see example links.
+D048	Sumatriptan	sumatriptan	12	12			True	True	not_cleared		38	true	39	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D049	Famotidine	famotidine	17	17			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/34686215/|https://pubmed.ncbi.nlm.nih.gov/41940059/	217	true	208	true	Prior intervention documented; see example links.
+D050	Omeprazole	omeprazole	12	12			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/34400413/					Prior intervention documented; see example links.
+D051	Prucalopride	prucalopride	3	3			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/29909423/	16	true	16	true	Prior intervention documented; see example links.
+D052	Linaclotide	linaclotide	1	1			True	True	not_cleared		34	true	30	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D053	Plecanatide	plecanatide	4	4			True	True	not_cleared		10	true	8	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.
+D054	Eluxadoline	eluxadoline	3	3			True	True	retained		1	true	1	true	Admitted after complete drug, literature and registry checks.
+D055	Loperamide	loperamide	36	36			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/30250198/					Prior intervention documented; see example links.
+D056	Sildenafil	sildenafil	23	23			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/35608386/					Prior intervention documented; see example links.
+D057	Vardenafil	vardenafil	13	13			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/40473893/	61	true	58	true	Prior intervention documented; see example links.
+D058	Umeclidinium	umeclidinium	5	5			True	True	retained		5	true	6	true	Admitted after complete drug, literature and registry checks.
+D059	Aclidinium	aclidinium bromide	5	5			True	True	known_direct	https://pubmed.ncbi.nlm.nih.gov/29956761/|https://pubmed.ncbi.nlm.nih.gov/30405778/|https://pubmed.ncbi.nlm.nih.gov/31128006/	9	true	9	true	Prior intervention documented; see example links.
+D060	Brimonidine	brimonidine	7	7			True	True	not_cleared		26	true	26	true	Not admitted: the remaining evidence or identity checks were not fully cleared in this release.

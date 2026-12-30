@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "purpose": "posthoc_hypothesis_evaluation",
+  "prompt_version": "hypoevolve-posthoc-mechanism-v1",
+  "request": {
+    "model": "gpt-6-sol",
+    "api": "responses",
+    "base_url": "https://api.openai.com/v1",
+    "api_key_env": "OPENAI_API_KEY",
+    "temperature": 0,
+    "max_completion_tokens": 4096,
+    "timeout_seconds": 180,
+    "json_mode": true,
+    "extra_body": {},
+    "headers_env": {}
+  }
+}

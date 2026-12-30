@@ -2,7 +2,9 @@
 
 目前接通 HypoEvolve 的 9 种方法：`direct`、`generate_rank`、`tree_of_thoughts`、`bioverge`、`moose_chem`、`hypoevolve`、`co_scientist`、`cycleresearcher`、`evodiverse`。各方法的搜索代码放在自己的工作目录，`adapters/hypoevolve.py` 绑定同一份任务输入、提示词公共部分和输出校验。[实现来源与适配差异](../../HypoEvolve/code/implementation.md)
 
-当前提示词版本 `hypoevolve-author-guidance-v2` 按作者公开正文和附录对齐任务指导。所有角色共享科学标准与原始证据；生成、变异、筛启发、评审等按职责取得相应指引，已知角色的输入字段在模型调用前校验。[来源清单与角色范围](../../HypoEvolve/code/prompt_guidance.md)。癌症官方代码尚未取得，不能将本次适配记为官方代码级复现。
+当前提示词版本 `hypoevolve-author-guidance-v3` 按作者公开正文和附录对齐任务指导。所有角色共享科学标准与原始证据；生成、变异、筛启发、评审等按职责取得相应指引，已知角色的输入字段在模型调用前校验。[来源清单与角色范围](../../HypoEvolve/code/prompt_guidance.md)。癌症官方代码尚未取得，不能将本次适配记为官方代码级复现。
+
+默认数据已切换到 [v2 的 19 癌种、60 药](../../HypoEvolve/data/README.md)。使用 v1 题库须传 `--task-file HypoEvolve/data/releases/v1/tasks.jsonl`，会自动读取相邻的旧药表；当前程序仍采用 v3 输出协议，旧试跑和旧评分文件继续保留，不把两种协议当成相同条件。模型输入记录题面和药表文件摘要值；构建者看过 v2 外部分数，生成角色和内部评审仍不可见。
 
 ## 先检查流程
 
@@ -61,10 +63,12 @@ conda run -n bioverge python -m shared.experiments.run --method hypoevolve --ids
 
 ## 冻结后评分
 
+新版候选完整导出主要靶点、机制、预测、理由和谱系，保留原六字段提交。独立的机制评价、靶点匹配、专家盲评及可点击案例页见 [HypoEvolve 评价说明](../../HypoEvolve/code/EVALUATION.md)。这套0–5机制量表与上面的旧0/1/2核对表分开，不覆盖历史人工材料。`--log-level summary` 可省略逐次完整 prompt/原始响应，默认仍为 `full`；请求配置摘要中的中转地址和认证配置已脱敏。
+
 搜索入口不导入阅卷器，也不读取靶点映射、评分覆盖率或外部数值。真实运行完成后单独执行：
 
 ```powershell
-conda run -n bioverge python -m HypoEvolve.code.evaluate runs/hypoevolve-live-pilot/C003/hypoevolve --scores HypoEvolve/local/offline-evaluation/verified_scores.tsv --output runs/hypoevolve-live-pilot/C003/hypoevolve/evaluation.json
+conda run -n bioverge python -m HypoEvolve.code.evaluate runs/hypoevolve-live-pilot/C003/hypoevolve --scores HypoEvolve/local/offline-evaluation/v2/verified_scores.tsv --output runs/hypoevolve-live-pilot/C003/hypoevolve/evaluation.json
 ```
 
 阅卷器先检查首选和候选池摘要值，再打开外部分数。使用冻结的药物标准 ID 匹配已有评分表；模型声称的靶点单独保留，不替换阅卷端的映射。分别给出三列指标、各列可评分候选数、首选分、档案中最好分和选择损失。首选缺分时损失也缺失；Open Targets 缺记录不补零。`Generate-Rank` 和 `CycleResearcher-inspired` 同时提供同池第一条的分数。随机期望仅在整池该指标完整覆盖时提供，另列可评分部分的均值与分母。
@@ -74,7 +78,7 @@ conda run -n bioverge python -m HypoEvolve.code.evaluate runs/hypoevolve-live-pi
 ## 回归检查
 
 ```powershell
-conda run -n bioverge python -m unittest shared.experiments.test_models shared.experiments.test_adapters shared.retrieval.test_literature CycleResearcher.code.test_workflow EvoDiverse.code.test_search
+conda run -n bioverge python -m unittest shared.experiments.test_models shared.experiments.test_adapters shared.retrieval.test_literature CycleResearcher.code.test_workflow EvoDiverse.code.test_search HypoEvolve.code.curation.test_scores
 ```
 
 覆盖输入白名单、九种方法实际调用中的共同指导与角色输入范围、冷/热池操作指引、无证据/无引用处理、非法药物与引文、比较顺序与评语对应、Bradley–Terry 与锦标赛分布、空变异回退、跨启发组合、六种进化操作、预算和失败计费、冻结与离线缺分处理。科学质量仍需真实模型试跑和独立阅卷。

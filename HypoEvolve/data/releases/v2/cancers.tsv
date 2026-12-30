@@ -1,0 +1,20 @@
+task_id	tcga	cancer	split	ot_disease_id	ot_disease_label	model_count	models_sha256	metadata_release	depmap_scorable	ot_direct_scorable	ot_indirect_scorable
+C002	BLCA	Bladder urothelial carcinoma	interim_inspection	MONDO_0005611	bladder transitional cell carcinoma	30	bdce29d7f176365e3a7c219f7a019a3d4f828ca17f63591ec16fa3ab73a8a3df	26Q1	60	34	34
+C003	BRCA	Breast invasive carcinoma	development	MONDO_0006256	invasive breast carcinoma	55	8d9a6d8e8c5364fc61b78845d1ca5416f10842d988f7c4482a5379693bf46772	26Q1	60	34	43
+C004	CESC	Cervical squamous cell carcinoma and endocervical adenocarcinoma	held_out	MONDO_0005131	cervical carcinoma	16	0d48d722a718c4ecf614d09b87f94abadf4569bfcea45d2e9cddbe2223c03a31	26Q1	60	50	50
+C006	COAD	Colon adenocarcinoma	held_out	MONDO_0002271	colon adenocarcinoma	64	a7f6321117968607ab068638d923179c62a31a2f175d73442ece46349e88f558	26Q1	60	39	42
+C007	DLBC	Diffuse large B-cell lymphoma	held_out	MONDO_0018905	diffuse large B-cell lymphoma	20	512676cd114f1394bcc92b5f2df0bcbf03bee7443a0b0a1d2af444186f21e8e9	26Q1	60	37	37
+C008	ESCA	Esophageal carcinoma	held_out	MONDO_0019086	carcinoma of esophagus	35	f43e50ab4d9042f9d239dc462522bf14133bcca6b842fea8fb7cdfe8215dc649	26Q1	60	28	47
+C009	GBM	Glioblastoma	held_out	MONDO_0018177	glioblastoma	69	604e7b8fb68195c677251e8278027f15ee9b26780c16dd6b2e2c7122bd2a4a97	26Q1	60	58	58
+C010	HNSC	Head and neck squamous cell carcinoma	held_out	MONDO_0010150	head and neck squamous cell carcinoma	72	36baacdfd9d94876b5f3e694f30fe6b3cf1aff4f3951bcc588e6a1985aba3015	26Q1	60	49	56
+C011	KIRC	Kidney renal clear cell carcinoma	held_out	MONDO_0005005	clear cell renal carcinoma	29	bdda3fb3278b9ccc66dea0460f32ff27813d2512ecd36870ffb39adcaa51a0dd	26Q1	60	34	46
+C013	LAML	Acute myeloid leukemia	development	MONDO_0018874	acute myeloid leukemia	32	750c28ae0b24c2f5d6c96a4e85550b21db89714ac9163f36957f3051200c8ad6	26Q1	60	53	54
+C015	LIHC	Liver hepatocellular carcinoma	held_out	MONDO_0007256	hepatocellular carcinoma	21	3f20dfa39782d291f78c5cb2770c1e13f1771fe76420c21bf9d9c7ee8cc77233	26Q1	60	59	59
+C016	LUAD	Lung adenocarcinoma	held_out	MONDO_0005061	lung adenocarcinoma	53	b15fe5871dd4fe735d08f8fb5a12893f78369dce2fef8816fa6f0ffdf3f0221e	26Q1	60	55	55
+C017	LUSC	Lung squamous cell carcinoma	held_out	MONDO_0005097	squamous cell lung carcinoma	21	204b755f9ffa5d9ab50b331554bbf879ccebccfe27eb7c647cf5d23c9d7eedc7	26Q1	60	36	36
+C020	PAAD	Pancreatic adenocarcinoma	development	MONDO_0006047	pancreatic adenocarcinoma	50	42336cae3387ab754a07d60c23c013a3e99b79ac53349b3e9f820316709c35d8	26Q1	60	47	58
+C023	SARC	Sarcoma	held_out	MONDO_0005089	sarcoma	21	a9491144fc0ecb1755a77f342d364093e9797e0bd237d409843350d651f2e6cb	26Q1	60	40	57
+C024	SKCM	Skin cutaneous melanoma	development	MONDO_0005012	cutaneous melanoma	12	ecf99042d410bc4fd37bfd63657919bb029ce6fdf5b1e57d1043634991573f6f	26Q1	60	24	28
+C025	STAD	Stomach adenocarcinoma	held_out	MONDO_0005036	gastric adenocarcinoma	39	937b0d296083a1c79f61868d72d3044ec3808685c2a2167e8ff1102df593728b	26Q1	60	38	38
+C028	UCEC	Uterine corpus endometrial carcinoma	held_out	MONDO_0002447	endometrial carcinoma	21	38381c78052debd9fb818a39b1053d84f2b64fee8d8a7e6b8bafea92b383fe2a	26Q1	60	29	34
+C030	UVM	Uveal melanoma	held_out	MONDO_0006486	uveal melanoma	8	f6b1d172bf8efaddb4be2263bb82591d31973240b5ba65b3ba31ea55a7b5a22d	26Q1	60	33	33

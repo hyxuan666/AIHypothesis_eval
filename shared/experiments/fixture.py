@@ -16,7 +16,8 @@ class FixtureChat:
             support = [{"source_id": source["id"], "claim": "This is the supplied source title.", "quote": source["title"][:60]}]
         return {"TITLE": note, "SUMMARY": note, "HYPOTHESIS": note, "RATIONALE": note,
                 "FINAL DRUG": task["choices"][index % len(task["choices"])], "CANCER TYPE": task["tcga"],
-                "MECHANISM": note, "PREDICTION": note, "TARGETS": ["FIXTURE_TARGET"], "support": support}
+                "MECHANISM": note, "PREDICTION": note, "PRIMARY_TARGET": "UNSPECIFIED",
+                "TARGETS": ["FIXTURE_TARGET"], "support": support}
 
     def __call__(self, prompt, payload):
         self.count += 1

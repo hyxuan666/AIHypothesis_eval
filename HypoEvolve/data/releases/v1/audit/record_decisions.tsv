@@ -1,0 +1,126 @@
+drug_id	record_id	sources	judgment	reason	url
+DC4493	23827771	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Study endpoint was radiotherapy-related dermatitis; topical treatment concerned skin toxicity.	https://pubmed.ncbi.nlm.nih.gov/23827771/
+DC4493	27287210	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Topical alclometasone targeted dermatologic adverse events during dacomitinib therapy.	https://pubmed.ncbi.nlm.nih.gov/27287210/
+DC4493	NCT01465802	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Alclometasone was a prophylactic intervention against dermatologic side effects of dacomitinib.	https://clinicaltrials.gov/study/NCT01465802
+DC128	11134654	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Transfected HeLa cells were used to measure serotonin-receptor signalling for migraine pharmacology.	https://pubmed.ncbi.nlm.nih.gov/11134654/
+DC5812	31552642	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Pharmacokinetic interactions with transporter substrates in healthy participants.	https://pubmed.ncbi.nlm.nih.gov/31552642/
+DC5812	32592633	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Aprocitentan and rosuvastatin interaction study.	https://pubmed.ncbi.nlm.nih.gov/32592633/
+DC5812	39520722	pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Review of aprocitentan for hypertension.	https://pubmed.ncbi.nlm.nih.gov/39520722/
+DC5812	39930646	pubmed_title	no_direct_antitumor_intervention_for_task	Aprocitentan was studied to reduce doxorubicin-induced cardiotoxicity.	https://pubmed.ncbi.nlm.nih.gov/39930646/
+DC3070	23235134	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Articaine was the local anaesthetic for dental extraction.	https://pubmed.ncbi.nlm.nih.gov/23235134/
+DC3070	32687258	pubmed_title	no_direct_antitumor_intervention_for_task	Renal inflammatory injury study.	https://pubmed.ncbi.nlm.nih.gov/32687258/
+DC3070	35020766	pubmed	no_direct_antitumor_intervention_for_task	Workplace chest imaging study; no tumour-directed intervention with articaine.	https://pubmed.ncbi.nlm.nih.gov/35020766/
+DC401	17549590	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Cell-line assay for drug hepatotoxicity; endpoint concerns safety and metabolism.	https://pubmed.ncbi.nlm.nih.gov/17549590/
+DC401	22570544	pubmed_title	no_direct_antitumor_intervention_for_task	Bromfenac is discussed for postoperative ocular inflammation.	https://pubmed.ncbi.nlm.nih.gov/22570544/
+DC401	24838029	pubmed_title	no_direct_antitumor_intervention_for_task	Case report of corneal toxicity after bromfenac instillation.	https://pubmed.ncbi.nlm.nih.gov/24838029/
+DC401	38331335	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	HepG2 liver cells were used to model bromfenac-induced liver injury and drug metabolism.	https://pubmed.ncbi.nlm.nih.gov/38331335/
+DC5443	38660533	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Casimersen is cited as a splice-modifying therapy. The tested anti-survivin oligonucleotides are different molecules.	https://pubmed.ncbi.nlm.nih.gov/38660533/
+DC676	3159576	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Radiotracer accumulation in melanoma assessed for localisation.	https://pubmed.ncbi.nlm.nih.gov/3159576/
+DC676	7629956	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Case-control study of reflux medications and cancer risk, not treatment of established cancer.	https://pubmed.ncbi.nlm.nih.gov/7629956/
+DC5844	40430547	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Multi-drug approvals review. Crinecerfont was approved for congenital adrenal hyperplasia.	https://pubmed.ncbi.nlm.nih.gov/40430547/
+DC5844	41268173	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Treatment options for congenital adrenal hyperplasia.	https://pubmed.ncbi.nlm.nih.gov/41268173/
+DC5814	40515823	pubmed_title	no_direct_antitumor_intervention_for_task	Patient-reported outcomes in paroxysmal nocturnal haemoglobinuria receiving complement inhibition.	https://pubmed.ncbi.nlm.nih.gov/40515823/
+DC5814	42636034	pubmed_title	no_direct_antitumor_intervention_for_task	Indirect comparisons of complement inhibition for paroxysmal nocturnal haemoglobinuria.	https://pubmed.ncbi.nlm.nih.gov/42636034/
+DC757	26258277	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Eye inflammation following intravesical BCG was the clinical problem discussed.	https://pubmed.ncbi.nlm.nih.gov/26258277/
+DC757	37046057	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Topical cyclopentolate treated ocular adverse effects after anticancer therapy.	https://pubmed.ncbi.nlm.nih.gov/37046057/
+DC5493	32603512	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Transporter pharmacokinetics of rosuvastatin during insomnia drug development.	https://pubmed.ncbi.nlm.nih.gov/32603512/
+DC5493	37858005	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Healthy-participant pharmacokinetic study of P-glycoprotein and BCRP substrates.	https://pubmed.ncbi.nlm.nih.gov/37858005/
+DC5493	40605902	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Postoperative delirium case report.	https://pubmed.ncbi.nlm.nih.gov/40605902/
+DC5827	38371416	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Donanemab appears in the background on Alzheimer disease.	https://pubmed.ncbi.nlm.nih.gov/38371416/
+DC5001	30883385	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Diarrhoea evaluation and symptomatic management, with no tumour-directed eluxadoline intervention.	https://pubmed.ncbi.nlm.nih.gov/30883385/
+DC5386	31847708	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Multi-antibody approvals and pipeline review; eptinezumab is a migraine drug.	https://pubmed.ncbi.nlm.nih.gov/31847708/
+DC5386	33287305	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Migraine drug pharmacokinetics and interactions.	https://pubmed.ncbi.nlm.nih.gov/33287305/
+DC1056	30176833	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Prospective memory, sleep and hormonal therapy in breast cancer.	https://pubmed.ncbi.nlm.nih.gov/30176833/
+DC1056	35496292	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Medication appropriateness study in older cancer outpatients.	https://pubmed.ncbi.nlm.nih.gov/35496292/
+DC1056	35636168	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Estazolam was an insomnia comparator.	https://pubmed.ncbi.nlm.nih.gov/35636168/
+DC1056	35924052	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Estazolam was a potentially inappropriate prescription among older lung cancer patients.	https://pubmed.ncbi.nlm.nih.gov/35924052/
+DC1056	42318383	pubmed_title	no_direct_antitumor_intervention_for_task	Hospice care, sleep and psychological distress were the outcomes.	https://pubmed.ncbi.nlm.nih.gov/42318383/
+DC1056	6150872	pubmed_title	no_direct_antitumor_intervention_for_task	Long-term rodent carcinogenicity study to assess drug toxicity.	https://pubmed.ncbi.nlm.nih.gov/6150872/
+DC1056	NCT01391962	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	The investigational antitumour agents were sunitinib and cediranib.	https://clinicaltrials.gov/study/NCT01391962
+DC1056	NCT06859190	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Insomnia in people with cancer was the indication.	https://clinicaltrials.gov/study/NCT06859190
+DC5181	33047189	pubmed_title	no_direct_antitumor_intervention_for_task	Measurement of PTH secretion in cells from primary hyperparathyroidism.	https://pubmed.ncbi.nlm.nih.gov/33047189/
+DC5181	42853437	pubmed_title	no_direct_antitumor_intervention_for_task	Uraemic tumoral calcinosis is a mineral deposition disorder in this dialysis patient.	https://pubmed.ncbi.nlm.nih.gov/42853437/
+DC5181	NCT03960437	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Trial of CKD-related mineral and bone disorder and vascular calcification.	https://clinicaltrials.gov/study/NCT03960437
+DC5181	PMC8089215	europe_pmc	no_direct_antitumor_intervention_for_task	Proposed use concerns ectopic PTH and hypercalcaemia secondary to ovarian cancer.	https://europepmc.org/articles/PMC8089215
+DC5766	41771767	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	The approvals review attributes the haemophilia indication to fitusiran. Other drugs were used for ovarian cancer.	https://pubmed.ncbi.nlm.nih.gov/41771767/
+DC5766	42992186	pubmed_title	no_direct_antitumor_intervention_for_task	Review of antithrombin-targeting therapy for bleeding prophylaxis in haemophilia.	https://pubmed.ncbi.nlm.nih.gov/42992186/
+DC1175	1724398	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Flavoxate is discussed as a bladder relaxant.	https://pubmed.ncbi.nlm.nih.gov/1724398/
+DC1175	2014611	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Smooth-muscle antispasmodic pharmacology in bladder and prostate.	https://pubmed.ncbi.nlm.nih.gov/2014611/
+DC1175	3350206	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Symptomatic treatment of urinary urgency after radiotherapy.	https://pubmed.ncbi.nlm.nih.gov/3350206/
+DC1175	35941754	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Discussed for opioid-induced urinary retention.	https://pubmed.ncbi.nlm.nih.gov/35941754/
+DC1175	4903954	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Study of symptomatic relief of bladder spasm.	https://pubmed.ncbi.nlm.nih.gov/4903954/
+DC1217	26138287	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Brand-name collision. The pancreatic cancer experiment tested the Haelan 951 soy beverage and a calpain inhibitor.	https://pubmed.ncbi.nlm.nih.gov/26138287/
+DC1217	39755449	pubmed_title	no_direct_antitumor_intervention_for_task	Treatment of actinic cheilitis, a premalignant condition outside the task diagnoses.	https://pubmed.ncbi.nlm.nih.gov/39755449/
+DC1217	4276985	pubmed_title	no_direct_antitumor_intervention_for_task	Topical treatment of a myxoid cyst.	https://pubmed.ncbi.nlm.nih.gov/4276985/
+DC1217	NCT00558558	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Haelan is fermented soy in this cachexia trial, unrelated to the corticosteroid.	https://clinicaltrials.gov/study/NCT00558558
+DC1251	38263353	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Study evaluated ritlecitinib for alopecia areata and reported its safety; frovatriptan was not investigated as cancer treatment.	https://pubmed.ncbi.nlm.nih.gov/38263353/
+DC1251	NCT00330109	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Glioma imaging study for mapping occult cells. The registry lists diagnostic imaging interventions.	https://clinicaltrials.gov/study/NCT00330109
+DC1251	NCT01254929	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Comparison of diagnostic bone scans for detecting metastases.	https://clinicaltrials.gov/study/NCT01254929
+DC5316	33287305	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Pharmacology review of drugs used to treat migraine.	https://pubmed.ncbi.nlm.nih.gov/33287305/
+DC5357	38660533	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Golodirsen is an example of an approved splice-modifying therapy. The experiment tested different survivin-targeting oligonucleotides.	https://pubmed.ncbi.nlm.nih.gov/38660533/
+DC5794	41771767	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Annual approvals review describes lerodalcibep for LDL cholesterol reduction.	https://pubmed.ncbi.nlm.nih.gov/41771767/
+DC4864	24273397	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Levomilnacipran is discussed for major depression. The NSCLC treatment in this multi-drug approval report was afatinib.	https://pubmed.ncbi.nlm.nih.gov/24273397/
+DC4864	NCT02783430	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Palliative-care antidepressant trial with depression as the outcome.	https://clinicaltrials.gov/study/NCT02783430
+DC5415	38360001	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Lumasiran is discussed as an approved treatment for primary hyperoxaluria type 1.	https://pubmed.ncbi.nlm.nih.gov/38360001/
+DC5415	39716306	pubmed_title	no_direct_antitumor_intervention_for_task	Pricing model for lumasiran for primary hyperoxaluria.	https://pubmed.ncbi.nlm.nih.gov/39716306/
+DC1747	1055800	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Case report on jaw dysfunction and pain with metastasis, not a tumour-directed regimen.	https://pubmed.ncbi.nlm.nih.gov/1055800/
+DC1747	13667004	pubmed_title	no_direct_antitumor_intervention_for_task	Methocarbamol interfered with a diagnostic urinary metabolite test.	https://pubmed.ncbi.nlm.nih.gov/13667004/
+DC1747	14185803	pubmed_title	no_direct_antitumor_intervention_for_task	Report of drug interference in a urinary VMA screening test.	https://pubmed.ncbi.nlm.nih.gov/14185803/
+DC1747	5695627	pubmed_title	no_direct_antitumor_intervention_for_task	Myasthenia gravis report.	https://pubmed.ncbi.nlm.nih.gov/5695627/
+DC1884	10193663	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Binding and kinetic study at serotonin receptors, without a tumour-growth endpoint.	https://pubmed.ncbi.nlm.nih.gov/10193663/
+DC1884	9225275	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Transfected glial cells were used to assay serotonergic signalling, with no antitumour endpoint.	https://pubmed.ncbi.nlm.nih.gov/9225275/
+DC1884	9650800	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Recombinant serotonin-receptor pharmacology.	https://pubmed.ncbi.nlm.nih.gov/9650800/
+DC4814	35832613	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Drug repositioning analysis concerned HCV proteins.	https://pubmed.ncbi.nlm.nih.gov/35832613/
+DC5143	28916530	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Breast cancer resistance protein is a transporter. Study measured brain exposure and transporter substrates.	https://pubmed.ncbi.nlm.nih.gov/28916530/
+DC5740	37856038	pubmed_title	no_direct_antitumor_intervention_for_task	Review of approval for CD55-deficient enteropathy and non-oncologic complement indications.	https://pubmed.ncbi.nlm.nih.gov/37856038/
+DC5740	NCT05070858	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Trial in generalized myasthenia gravis.	https://clinicaltrials.gov/study/NCT05070858
+DC2407	17443935	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Parkinson disease symptoms and dysphagia.	https://pubmed.ncbi.nlm.nih.gov/17443935/
+DC2407	24247887	pubmed_title	no_direct_antitumor_intervention_for_task	Treatment of apathy in autoimmune encephalitis.	https://pubmed.ncbi.nlm.nih.gov/24247887/
+DC2407	25640758	pubmed_title	no_direct_antitumor_intervention_for_task	Neuroprotective formulation in a mouse model of Parkinson disease.	https://pubmed.ncbi.nlm.nih.gov/25640758/
+DC2407	26465778	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Metabolic study of human sulphotransferases.	https://pubmed.ncbi.nlm.nih.gov/26465778/
+DC2407	27994458	pubmed_title	no_direct_antitumor_intervention_for_task	Intranasal rotigotine delivery for Parkinson disease.	https://pubmed.ncbi.nlm.nih.gov/27994458/
+DC2407	30363435	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Review of skin disorders in Parkinson disease, including melanoma risk.	https://pubmed.ncbi.nlm.nih.gov/30363435/
+DC2407	30404581	pubmed_title	no_direct_antitumor_intervention_for_task	Used in management of refractory nausea and vomiting in Parkinson disease.	https://pubmed.ncbi.nlm.nih.gov/30404581/
+DC2407	33248395	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Review of dermatologic conditions and drug-related skin effects in Parkinson disease.	https://pubmed.ncbi.nlm.nih.gov/33248395/
+DC2407	39565417	pubmed_title	no_direct_antitumor_intervention_for_task	Mouse model of neuroinflammation and memory impairment.	https://pubmed.ncbi.nlm.nih.gov/39565417/
+DC2407	NCT02670161	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Neurology practice quality improvement registry enrolling multiple diagnostic groups.	https://clinicaltrials.gov/study/NCT02670161
+DC5409	31847708	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Antibody pipeline review describes satralizumab for neuromyelitis optica spectrum disorder.	https://pubmed.ncbi.nlm.nih.gov/31847708/
+DC5409	39193150	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Trial design for autoimmune encephalitis.	https://pubmed.ncbi.nlm.nih.gov/39193150/
+DC5409	39862880	pubmed_title	no_direct_antitumor_intervention_for_task	Satralizumab was investigated for myasthenia gravis.	https://pubmed.ncbi.nlm.nih.gov/39862880/
+DC5409	40324548	pubmed_title	no_direct_antitumor_intervention_for_task	Review of IL-6 signalling and satralizumab in neuroimmunological disorders.	https://pubmed.ncbi.nlm.nih.gov/40324548/
+DC5409	40738679	pubmed_title	no_direct_antitumor_intervention_for_task	Adult T-cell leukaemia occurred after satralizumab for neuromyelitis optica.	https://pubmed.ncbi.nlm.nih.gov/40738679/
+DC5409	42591078	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Used for autoimmune myelitis in a patient with small-cell lung cancer.	https://pubmed.ncbi.nlm.nih.gov/42591078/
+DC5409	NCT04963270	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Generalized myasthenia gravis trial.	https://clinicaltrials.gov/study/NCT04963270
+DC5517	41241277	pubmed_title	no_direct_antitumor_intervention_for_task	Survey of prescribing for paediatric growth hormone deficiency.	https://pubmed.ncbi.nlm.nih.gov/41241277/
+DC5711	NCT07224776	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Sparsentan is tested for proteinuria arising during VEGF inhibitor therapy.	https://clinicaltrials.gov/study/NCT07224776
+DC5676	38755971	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Review of spesolimab for generalized pustular psoriasis.	https://pubmed.ncbi.nlm.nih.gov/38755971/
+DC5676	38874489	pubmed_title	no_direct_antitumor_intervention_for_task	Spesolimab was used to manage pustular skin disease after other anti-inflammatory therapy.	https://pubmed.ncbi.nlm.nih.gov/38874489/
+DC5676	39036611	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Spesolimab treated psoriasis in a person with metastatic colon cancer.	https://pubmed.ncbi.nlm.nih.gov/39036611/
+DC5676	39928095	pubmed_title	no_direct_antitumor_intervention_for_task	Safety events across spesolimab trials, rather than testing the drug to suppress a cancer.	https://pubmed.ncbi.nlm.nih.gov/39928095/
+DC5676	40150946	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Spesolimab treated psoriasis in a person with breast cancer.	https://pubmed.ncbi.nlm.nih.gov/40150946/
+DC5676	40464310	pubmed_title	no_direct_antitumor_intervention_for_task	Lymphomatoid papulosis occurred after treatment of psoriasis.	https://pubmed.ncbi.nlm.nih.gov/40464310/
+DC5676	41769072	pubmed_title	no_direct_antitumor_intervention_for_task	Case of postoperative pyoderma gangrenosum with comorbid chronic myelomonocytic leukemia; interventions targeted the skin disorder.	https://pubmed.ncbi.nlm.nih.gov/41769072/
+DC5500	41791676	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	TSLP biology review describes tezepelumab for asthma and other airway indications.	https://pubmed.ncbi.nlm.nih.gov/41791676/
+DC5361	33287305	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Review of migraine-drug pharmacology and interactions.	https://pubmed.ncbi.nlm.nih.gov/33287305/
+DC5361	NCT05894954	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Trial of precision medicine for mild cognitive impairment and dementia.	https://clinicaltrials.gov/study/NCT05894954
+DC1349	28761841	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Topical treatment of a verrucous haemangioma, outside the malignant task diagnoses.	https://pubmed.ncbi.nlm.nih.gov/28761841/
+DC1349	37577786	pubmed_title	no_direct_antitumor_intervention_for_task	Topical halobetasol and tazarotene studied for inflammatory changes in psoriasis.	https://pubmed.ncbi.nlm.nih.gov/37577786/
+DC1349	40773618	pubmed_title	no_direct_antitumor_intervention_for_task	Study of topical treatment for hyperkeratotic psoriasis.	https://pubmed.ncbi.nlm.nih.gov/40773618/
+DC4816	33149569	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	COPD symptom burden and bronchodilator use.	https://pubmed.ncbi.nlm.nih.gov/33149569/
+DC4816	33678282	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Umeclidinium was a pre-existing home medication in a pulmonary case report.	https://pubmed.ncbi.nlm.nih.gov/33678282/
+DC4816	37197513	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Preoperative bronchodilation for comorbid COPD; outcome was postoperative lung function.	https://pubmed.ncbi.nlm.nih.gov/37197513/
+DC4816	39607005	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Bronchodilators and rehabilitation were assessed for perioperative pulmonary function.	https://pubmed.ncbi.nlm.nih.gov/39607005/
+DC4816	40507284	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Inhaled COPD therapy was evaluated for pulmonary function before lung cancer surgery.	https://pubmed.ncbi.nlm.nih.gov/40507284/
+DC4816	NCT04536675	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Registered intervention studied perioperative bronchodilation in COPD patients undergoing lung surgery.	https://clinicaltrials.gov/study/NCT04536675
+DC4816	PPR:PPR526083	europe_pmc	no_direct_antitumor_intervention_for_task	Preprint about postoperative FEV1 after preoperative COPD treatment.	https://europepmc.org/article/PPR/PPR526083
+DC5227	24555207	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Clinical management of hereditary chorea in NKX2-1-related disorders.	https://pubmed.ncbi.nlm.nih.gov/24555207/
+DC5227	37210099	europe_pmc|pubmed|pubmed_title	no_direct_antitumor_intervention_for_task	Valbenazine was tested for chorea associated with Huntington disease.	https://pubmed.ncbi.nlm.nih.gov/37210099/
+DC5311	34713503	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Vibegron (Gemtesa) is listed for overactive bladder; the cancer drugs described in the same review are other agents.	https://pubmed.ncbi.nlm.nih.gov/34713503/
+DC5311	38198885	pubmed_title	no_direct_antitumor_intervention_for_task	Drug-concentration assay for bladder-symptom medication in patients with tumours, without a cancer response endpoint.	https://pubmed.ncbi.nlm.nih.gov/38198885/
+DC5311	39498183	pubmed_title	no_direct_antitumor_intervention_for_task	Neurogenic urinary dysfunction related to HTLV-associated myelopathy.	https://pubmed.ncbi.nlm.nih.gov/39498183/
+DC5311	41626149	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Vibegron was proposed for urinary frequency after prostate radiotherapy, a symptom endpoint.	https://pubmed.ncbi.nlm.nih.gov/41626149/
+DC5311	41656786	pubmed_title	no_direct_antitumor_intervention_for_task	Urinary dysfunction in a diabetic rat model.	https://pubmed.ncbi.nlm.nih.gov/41656786/
+DC5311	NCT05491525	clinicaltrials_gov	no_direct_antitumor_intervention_for_task	Paediatric study of neurogenic detrusor overactivity and pharmacokinetics.	https://clinicaltrials.gov/study/NCT05491525
+DC5699	39980614	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Vutrisiran was used for amyloidosis found incidentally during lung cancer surgery.	https://pubmed.ncbi.nlm.nih.gov/39980614/
+DC5699	40730278	europe_pmc|pubmed	no_direct_antitumor_intervention_for_task	Study of RNA-silencing performance against the original siRNA targets in a fatty-acid model.	https://pubmed.ncbi.nlm.nih.gov/40730278/
+DC5738	38116383	pubmed_title	no_direct_antitumor_intervention_for_task	Review of zuranolone treatment for psychiatric disorders, particularly postpartum depression.	https://pubmed.ncbi.nlm.nih.gov/38116383/

@@ -7,6 +7,7 @@ from pathlib import Path
 
 from CycleResearcher.code.run import save
 from .task import digest
+from .frozen import load_frozen
 
 METRICS = ("depmap_selectivity", "ot_direct", "ot_indirect")
 
@@ -29,25 +30,10 @@ def read_scores(path):
 
 
 def evaluate(run_dir, score_file, allow_fixture=False):
-    frozen = json.loads((run_dir / "selection.json").read_text(encoding="utf-8-sig"))
-    result = json.loads((run_dir / "result.json").read_text(encoding="utf-8-sig"))
-    if frozen["execution_mode"] != "live" and not allow_fixture:
-        raise ValueError("Protocol fixtures cannot be reported as scientific results")
-    if frozen["status"] != "complete" or result["status"] != "complete":
-        raise ValueError("Only completed, frozen runs can enter the main comparison")
-    if digest(frozen["answer"]) != frozen["answer_hash"]:
-        raise ValueError("Frozen answer hash does not match")
-    if frozen["selected"] != result["selected"] or frozen["answer"] != result["submission"] or frozen["input_hash"] != result["input_hash"]:
-        raise ValueError("Frozen answer and run result differ")
-    if (frozen.get("comparison_mode", "shared_backbone") != result.get("comparison_mode", "shared_backbone") or
-            frozen.get("model_request_hash") != result.get("model_request_hash")):
-        raise ValueError("Frozen model request condition and run result differ")
-    candidates = [json.loads(line) for line in (run_dir / "candidates.jsonl").read_text(encoding="utf-8-sig").splitlines()]
-    if digest(candidates) != frozen["pool_hash"]:
-        raise ValueError("Candidate pool differs from the frozen pool")
+    source = load_frozen(run_dir, allow_fixture)
+    frozen, result = source["frozen"], source["result"]
+    candidates = source["raw_candidates"]
     by_id = {c["candidate_id"]: c for c in candidates}
-    if len(by_id) != len(candidates) or by_id.get(frozen["selected"]) != frozen["answer"]:
-        raise ValueError("Invalid frozen candidate identities")
     # The first access to any external score occurs only after checking the freeze.
     scores = read_scores(score_file)
     evaluated = {}

@@ -171,41 +171,7 @@ class ModelRequests:
         return value
 
     def _validate(self, spec, method, role):
-        label = method + "." + role
-        if not isinstance(spec["model"], str) or not spec["model"].strip():
-            raise ValueError(f"Fill defaults.model in {self.path.name} ({label})")
-        if spec["api"] not in ("chat_completions", "responses"):
-            raise ValueError("api must be chat_completions or responses")
-        if not isinstance(spec["base_url"], str):
-            raise ValueError("base_url must be an HTTP(S) API root")
-        url = urlsplit(spec["base_url"])
-        if url.scheme not in ("http", "https") or not url.netloc or url.username or url.password or url.query or url.fragment:
-            raise ValueError("base_url must be an HTTP(S) root without credentials, query or fragment")
-        key_env = spec["api_key_env"]
-        if key_env is not None and (not isinstance(key_env, str) or not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", key_env)):
-            raise ValueError("api_key_env must be an environment variable NAME, or null for an unauthenticated local server")
-        cap = spec["max_completion_tokens"]
-        if type(cap) is not int or cap < 1:
-            raise ValueError("max_completion_tokens must be a positive integer")
-        timeout = spec["timeout_seconds"]
-        if isinstance(timeout, bool) or not isinstance(timeout, (float, int)) or not math.isfinite(timeout) or timeout <= 0:
-            raise ValueError("timeout_seconds must be finite and positive")
-        temperature = spec["temperature"]
-        if temperature is not None and (isinstance(temperature, bool) or not isinstance(temperature, (float, int)) or
-                                        not math.isfinite(temperature) or not 0 <= temperature <= 2):
-            raise ValueError("temperature must be null or a finite number in [0,2]")
-        if type(spec["json_mode"]) is not bool or spec["token_parameter"] not in ("max_completion_tokens", "max_tokens"):
-            raise ValueError("Invalid json_mode or token_parameter")
-        cutoff = spec["known_training_cutoff"]
-        if cutoff is not None and (not isinstance(cutoff, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", cutoff)):
-            raise ValueError("known_training_cutoff must be YYYY-MM-DD or null")
-        parsed = date.fromisoformat(cutoff) if cutoff is not None else None
-        if (self.require_cutoff and parsed is None) or (self.latest_cutoff and (parsed is None or parsed > self.latest_cutoff)):
-            raise ValueError(f"{label} does not satisfy the task's declared model training cutoff policy")
-        if spec["training_cutoff_source"] is not None and not isinstance(spec["training_cutoff_source"], str):
-            raise ValueError("training_cutoff_source must be a URL/note string or null")
-        validate_extra(spec["extra_body"])
-        validate_headers_env(spec["headers_env"])
+        validate_request_spec(spec, method + "." + role, self.path.name, self.require_cutoff, self.latest_cutoff)
 
     def for_method(self, method):
         return {role: copy.deepcopy(self.resolved[method, role]) for role in METHOD_ROLES[method]}
@@ -234,7 +200,7 @@ class RoleClient:
         role = role_name(self.method, event_role, payload)
         if role not in self.specs:
             raise ValueError(f"Role {role} is not configured for {self.method}")
-        return {"model_role": role, "request_settings": copy.deepcopy(self.specs[role])}
+        return {"model_role": role, "request_settings": public_request_spec(self.specs[role])}
 
     def call_role(self, event_role, prompt, payload):
         role = role_name(self.method, event_role, payload)
@@ -243,4 +209,51 @@ class RoleClient:
 
     def public_metadata(self):
         return {"comparison_mode": self.requests.mode, "task": self.requests.task,
-                "roles": copy.deepcopy(self.specs)}
+                "roles": {role: public_request_spec(spec) for role, spec in self.specs.items()}}
+
+
+def validate_request_spec(spec, label="standalone", config_name="request config", require_cutoff=False, latest_cutoff=None):
+    if not isinstance(spec["model"], str) or not spec["model"].strip():
+        raise ValueError(f"Fill defaults.model in {config_name} ({label})")
+    if spec["api"] not in ("chat_completions", "responses"):
+        raise ValueError("api must be chat_completions or responses")
+    if not isinstance(spec["base_url"], str):
+        raise ValueError("base_url must be an HTTP(S) API root")
+    url = urlsplit(spec["base_url"])
+    if url.scheme not in ("http", "https") or not url.netloc or url.username or url.password or url.query or url.fragment:
+        raise ValueError("base_url must be an HTTP(S) root without credentials, query or fragment")
+    key_env = spec["api_key_env"]
+    if key_env is not None and (not isinstance(key_env, str) or not re.fullmatch(r"[A-Za-z_][A-Za-z0-9_]*", key_env)):
+        raise ValueError("api_key_env must be an environment variable NAME, or null for an unauthenticated local server")
+    cap = spec["max_completion_tokens"]
+    if type(cap) is not int or cap < 1:
+        raise ValueError("max_completion_tokens must be a positive integer")
+    timeout = spec["timeout_seconds"]
+    if isinstance(timeout, bool) or not isinstance(timeout, (float, int)) or not math.isfinite(timeout) or timeout <= 0:
+        raise ValueError("timeout_seconds must be finite and positive")
+    temperature = spec["temperature"]
+    if temperature is not None and (isinstance(temperature, bool) or not isinstance(temperature, (float, int)) or
+                                    not math.isfinite(temperature) or not 0 <= temperature <= 2):
+        raise ValueError("temperature must be null or a finite number in [0,2]")
+    if type(spec["json_mode"]) is not bool or spec["token_parameter"] not in ("max_completion_tokens", "max_tokens"):
+        raise ValueError("Invalid json_mode or token_parameter")
+    cutoff = spec["known_training_cutoff"]
+    if cutoff is not None and (not isinstance(cutoff, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", cutoff)):
+        raise ValueError("known_training_cutoff must be YYYY-MM-DD or null")
+    parsed = date.fromisoformat(cutoff) if cutoff is not None else None
+    if (require_cutoff and parsed is None) or (latest_cutoff and (parsed is None or parsed > latest_cutoff)):
+        raise ValueError(f"{label} does not satisfy the task's declared model training cutoff policy")
+    if spec["training_cutoff_source"] is not None and not isinstance(spec["training_cutoff_source"], str):
+        raise ValueError("training_cutoff_source must be a URL/note string or null")
+    validate_extra(spec["extra_body"])
+    validate_headers_env(spec["headers_env"])
+
+
+def public_request_spec(spec):
+    """Log reproducible settings without the relay address or authentication wiring."""
+    import hashlib
+    result = copy.deepcopy(spec)
+    result["endpoint_sha256"] = hashlib.sha256(result.pop("base_url").encode()).hexdigest()
+    result["authentication_configured"] = bool(result.pop("api_key_env", None) or result.pop("headers_env", {}))
+    result.pop("headers_env", None)
+    return result

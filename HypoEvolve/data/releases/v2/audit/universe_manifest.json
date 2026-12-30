@@ -1,0 +1,26 @@
+{
+  "approved_names_checked": 2440,
+  "eligible_drugs": 558,
+  "pairs": 16740,
+  "min_measured_targets": 1,
+  "partially_covered_drugs": 1,
+  "dispositions": {
+    "ambiguous_or_missing_OpenTargets_identity|insufficient_measured_MOA_targets|no_current_FDA_product_match": 63,
+    "insufficient_measured_MOA_targets|oncology_indication_flag": 186,
+    "oncology_indication_flag": 539,
+    "insufficient_measured_MOA_targets|no_current_FDA_product_match": 352,
+    "no_current_FDA_product_match|oncology_indication_flag": 85,
+    "eligible_for_literature_review": 558,
+    "no_current_FDA_product_match": 274,
+    "insufficient_measured_MOA_targets": 288,
+    "insufficient_measured_MOA_targets|no_current_FDA_product_match|oncology_indication_flag": 91,
+    "ambiguous_or_missing_OpenTargets_identity|insufficient_measured_MOA_targets": 4
+  },
+  "inputs_sha256": {
+    "FDA_Approved.csv": "e645cf89a6f2f01317b9a42354ba761c13b21908c0212444f6aead0791a88186",
+    "openfda-20261224.zip": "6e3886d6ef56ab1c8dec842f6f82353958173c77d747995e9b05dc88f5edfc33",
+    "ot-derived.json": "b0013a1fd6264be4daaee34835a7e0ba93fe2bede97b69b8d9520aa4944184de",
+    "hgnc_complete_set.txt": "fc4222387a3a348f28f535ceb61155ac4924812ce980af51b7a36c9db09a2165",
+    "drug.target.interaction.tsv.gz": "1908684983a79a067a44da952e1f6fd26b0f34cc36560cd9be0f0843bbfee1e1"
+  }
+}

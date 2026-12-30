@@ -1,0 +1,26 @@
+{
+  "version": "repurposing-v2",
+  "parent_version": "repurposing-2026-12-25-v1",
+  "parent_manifest_sha256": "776e31625e629195230f9616a0d3225bef542046460a966b9d782013503eff43",
+  "cutoff": "2026-12-25",
+  "minimum_cancer_models": 8,
+  "drug_count": 60,
+  "cancers": ["BLCA", "BRCA", "CESC", "COAD", "DLBC", "ESCA", "GBM", "HNSC", "KIRC", "LAML", "LIHC", "LUAD", "LUSC", "PAAD", "SARC", "SKCM", "STAD", "UCEC", "UVM"],
+  "new_drugs": ["DC5354", "DC5410", "DC5426", "DC5515", "DC5511", "DC5733", "DC5797"],
+  "target_coverage_policy": {
+    "allow_partial": true,
+    "minimum_depmap_targets_per_pair": 1,
+    "missing_targets": "ignore_with_explicit_denominators",
+    "nonfinite_measurements": "median_of_finite_values_with_actual_model_counts",
+    "open_targets": "all_annotated_MOA_targets_with_available_associations"
+  },
+  "preferred_high_depmap": 0.1,
+  "preferred_high_ot_direct": 0.2,
+  "minimum_high_candidates_per_cancer": 1,
+  "preferred_high_candidates_per_cancer": 2,
+  "selection": "Protect reviewed additions and retained original workbook drugs. Remove redundant legacy drugs while preserving per-cancer high-candidate coverage and score ceilings; use a fixed hash for ties.",
+  "tie_seed": "hypoevolve-contrast-v2-2026-12-29",
+  "uses_external_scores_for_construction": true,
+  "generator_sees_external_scores": false,
+  "scope": "An enriched contrast set, not a representative sample of all approved drugs or cancers."
+}

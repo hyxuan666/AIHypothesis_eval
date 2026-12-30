@@ -64,6 +64,12 @@ def validate_idea(raw, task, records):
         if not isinstance(raw["targets"], list) or not raw["targets"]:
             raise ValueError("targets must be a nonempty array")
         idea["targets"] = [text(value, "target") for value in raw["targets"]]
+    for field in ("primary_target", "primary_target_status"):
+        if field in raw:
+            idea[field] = text(raw[field], field)
+    for field in ("candidate_schema_version", "protocol_warnings"):
+        if field in raw:
+            idea[field] = raw[field]
     return idea
 
 

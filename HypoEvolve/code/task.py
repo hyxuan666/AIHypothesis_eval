@@ -23,11 +23,14 @@ class HypoEvolveTask:
     name = "hypoevolve"
 
     def __init__(self, task_id, knowledge=None, task_file=None, vocabulary=None):
+        task_path = Path(task_file) if task_file else RELEASE / "tasks.jsonl"
+        adjacent_vocabulary = task_path.with_name("vocabulary.tsv")
+        vocabulary_path = Path(vocabulary) if vocabulary else adjacent_vocabulary if adjacent_vocabulary.exists() else RELEASE / "vocabulary.tsv"
         self.task = load_task("hypoevolve", task_id, task_file)
         self.evidence = retrieve(self.task, knowledge)
         self.records = self.evidence["records"]
         self.drug_ids = {}
-        with Path(vocabulary or RELEASE / "vocabulary.tsv").open(encoding="utf-8-sig", newline="") as stream:
+        with vocabulary_path.open(encoding="utf-8-sig", newline="") as stream:
             for row in csv.DictReader(stream, delimiter="\t"):
                 name, drug_id = text(row["ingredient"], "ingredient"), text(row["drug_id"], "drug_id")
                 if name in self.drug_ids or drug_id in self.drug_ids.values():
@@ -39,6 +42,8 @@ class HypoEvolveTask:
             raise ValueError("Duplicate allowed drug")
         self.input_hash = digest({"task": self.task, "evidence": self.evidence,
                                   "drug_ids": self.drug_ids})
+        self.public_source_hashes = {"tasks_sha256": hashlib.sha256(task_path.read_bytes()).hexdigest(),
+                                     "vocabulary_sha256": hashlib.sha256(vocabulary_path.read_bytes()).hexdigest()}
 
     def common_prompt(self):
         return ("Shared task guidance from HypoEvolve, arXiv:2609.15938v1, Appendix D and Section 3.1."
@@ -65,14 +70,25 @@ class HypoEvolveTask:
         return prompts.CARD_SCHEMA
 
     def normalize_response(self, role, raw):
-        """Join text-only mechanism/prediction lists without editing scientific content."""
+        """Lossless delivery normalization; never infer scientific content."""
         normalized, changes = copy.deepcopy(raw), []
+        review_fields = ("task_fit", "mechanistic_coherence", "testability", "evidence_support")
+        if role in ("reviewer", "evo:judge") and "scores" not in normalized and all(k in normalized for k in review_fields):
+            values = {k: normalized.pop(k) for k in review_fields}
+            normalized["scores"] = values
+            changes.append({"field": "scores", "rule": "nest_complete_flat_internal_scores",
+                            "original": values.copy(), "normalized": values.copy()})
         card = normalized
         if role in ("bioverge:generator", "bioverge:single"):
             card = normalized.get("hypothesis") if normalized.get("action") == "propose" else None
         elif not (role.startswith("generator:") or role == "evo:generator"):
             card = None
         if isinstance(card, dict):
+            value = card.get("CANCER TYPE")
+            if isinstance(value, str) and value.strip().casefold() == self.task["cancer"].casefold():
+                card["CANCER TYPE"] = self.task["tcga"]
+                changes.append({"field": "CANCER TYPE", "rule": "exact_public_cancer_name_to_tcga",
+                                "original": value, "normalized": card["CANCER TYPE"]})
             for field in ("MECHANISM", "PREDICTION"):
                 value = card.get(field)
                 if isinstance(value, list) and value and all(isinstance(x, str) and x.strip() for x in value):
@@ -83,6 +99,7 @@ class HypoEvolveTask:
 
     def prompt_metadata(self):
         return {"version": prompts.GUIDANCE_VERSION, "source": dict(prompts.GUIDANCE_SOURCE),
+                "public_source_hashes": dict(self.public_source_hashes),
                 "citation_contract": prompts.CITATION_CONTRACT_VERSION,
                 "shared": ["goal", "candidate_definition", "drug_vocabulary", "frozen_evidence",
                            "specificity", "target_evidence", "testability", "project_safeguards"],
@@ -210,7 +227,15 @@ class HypoEvolveTask:
             "choice": native["FINAL DRUG"], "support": raw["support"]}, self.task, self.records)
         if len({(s["source_id"], s["quote"]) for s in idea["support"]}) != len(idea["support"]):
             raise ValueError("Repeated citation in one hypothesis")
-        idea.update(summary=native["SUMMARY"], targets=targets)
+        primary = text(raw["PRIMARY_TARGET"], "PRIMARY_TARGET")
+        if primary.upper() in ("UNSPECIFIED", "MULTI_TARGET"):
+            primary = primary.upper()
+        warnings = []
+        if primary not in ("UNSPECIFIED", "MULTI_TARGET") and primary.casefold() not in {t.casefold() for t in targets}:
+            warnings.append("primary_target_not_literal_member_of_targets")
+        idea.update(summary=native["SUMMARY"], targets=targets, primary_target=primary,
+                    primary_target_status={"UNSPECIFIED": "unspecified", "MULTI_TARGET": "multi_target"}.get(primary, "specified"),
+                    candidate_schema_version=2, protocol_warnings=warnings)
         return idea
 
     def submission(self, idea):
@@ -222,6 +247,14 @@ class HypoEvolveTask:
         idea = candidate["idea"]
         return {"task_id": self.task["task_id"], "candidate_id": candidate["candidate_id"],
                 "tcga": self.task["tcga"], "drug_id": self.drug_ids[idea["choice"]],
+                "candidate_schema_version": idea.get("candidate_schema_version", 1),
+                "primary_target": idea.get("primary_target", "UNSPECIFIED"),
+                "primary_target_status": idea.get("primary_target_status", "legacy_missing_primary_target"),
+                "protocol_warnings": idea.get("protocol_warnings", []),
+                "targets": idea["targets"], "mechanism": idea["mechanism"],
+                "prediction": idea["prediction"], "rationale": idea["rationale"],
+                "parents": candidate.get("parents", []), "operator": candidate.get("operator"),
+                "lineage": {k: candidate[k] for k in ("generation", "reproduction_parents", "operators", "birth_pool", "slot") if k in candidate},
                 "claimed_targets": idea["targets"], "support": idea["support"],
                 "evidence_status": "unavailable" if not self.records else "cited" if idea["support"] else "uncited",
                 "submission": self.submission(idea)}

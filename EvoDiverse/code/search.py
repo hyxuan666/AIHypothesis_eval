@@ -168,7 +168,8 @@ class Search:
             if signature in self.seen:
                 attempt.update(status="duplicate", duplicate_of=self.seen[signature])
                 return
-            card = {"candidate_id": cid, "idea": idea, "parents": parents, "birth_pool": pool, "slot": attempt["slot"]}
+            card = {"candidate_id": cid, "idea": idea, "parents": parents, "operator": operator,
+                    "birth_pool": pool, "slot": attempt["slot"]}
             card.update(self.scorer(card, self.task, self.evidence,
                               lambda p, d: self.call("judge", self.judge, p, d)))
         except (KeyError, ValueError, TypeError, IndexError) as error:
