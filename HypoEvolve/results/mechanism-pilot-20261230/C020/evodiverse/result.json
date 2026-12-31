@@ -1,0 +1,3451 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Tezepelumab-mediated blockade of the TSLP inflammatory niche in pancreatic adenocarcinoma",
+        "idea": "Pancreatic adenocarcinoma with high tumor or stromal TSLP activity is dependent on TSLP–TSLPR signaling to maintain inflammatory NF-κB-associated tumor–microenvironment crosstalk, invasion, and survival. Tezepelumab should selectively reduce these phenotypes in TSLP-high pancreatic models, whereas TSLP-low models should show limited response.",
+        "mechanism": "Tezepelumab binds and neutralizes extracellular TSLP, preventing TSLP from activating TSLP-receptor-positive immune and stromal cells in the pancreatic tumor microenvironment. This should reduce downstream inflammatory signaling and tumor–stroma crosstalk, including NF-κB-associated cytokine production and signals that support PAAD-cell survival, invasion, and growth. The effect is expected to depend on TSLP production by the tumor or its associated stroma and on the presence of a responsive TSLP-receptor-positive compartment.",
+        "principle": "Tezepelumab binds and neutralizes extracellular TSLP, preventing TSLP from activating TSLP-receptor-positive immune and stromal cells in the pancreatic tumor microenvironment. This should reduce downstream inflammatory signaling and tumor–stroma crosstalk, including NF-κB-associated cytokine production and signals that support PAAD-cell survival, invasion, and growth. The effect is expected to depend on TSLP production by the tumor or its associated stroma and on the presence of a responsive TSLP-receptor-positive compartment.",
+        "rationale": "Tezepelumab is an approved monoclonal antibody that directly neutralizes thymic stromal lymphopoietin (TSLP), an epithelial and stromal cytokine that can organize inflammatory signaling through TSLP-receptor-bearing immune and stromal cells. The supplied pancreatic cancer literature establishes that PAAD progression is supported by tumor-associated inflammatory signaling, including NOP10/TRAF1-driven NF-κB activation and PLAU-associated PI3K/AKT/mTORC1 signaling, but it does not establish TSLP as their upstream driver. The proposed connection is therefore a testable mechanistic extension rather than an established observation: TSLP-high PAAD tumors may use a TSLP–TSLPR circuit to reinforce these pro-tumor pathways and promote invasion. The hypothesis can be tested by comparing tezepelumab with an isotype control in TSLP-high and TSLP-low PAAD organoids or tumor–stromal co-cultures, measuring phospho-NF-κB, inflammatory myeloid activation, organoid growth, invasion, and apoptosis; TSLP neutralization, TSLPR blockade, or TSLP knockdown should phenocopy one another if the mechanism is correct.",
+        "prediction": "Compared with isotype control, tezepelumab should preferentially inhibit growth and invasion in TSLP-high PAAD organoid–stromal or immune co-cultures, accompanied by reduced phospho-p65 and inflammatory cytokines; TSLP-low cultures should show substantially weaker effects. The hypothesis would be refuted if TSLP neutralization fails to reduce these phenotypes in TSLP-high models, does not alter downstream signaling, or is no more effective in TSLP-high than TSLP-low PAAD models.",
+        "choice": "tezepelumab",
+        "support": [],
+        "summary": "Tezepelumab may suppress pancreatic adenocarcinoma growth by interrupting tumor-derived thymic stromal lymphopoietin signaling that sustains pro-tumor inflammatory and stromal interactions.",
+        "targets": [
+          "TSLP",
+          "TSLPR (CRLF2/IL7R) signaling",
+          "NF-κB signaling"
+        ],
+        "primary_target": "TSLP",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed",
+      "birth_pool": "cold",
+      "slot": 1,
+      "quality": 0.5,
+      "energy": 0.5,
+      "components": {
+        "task_fit": 0.5,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0
+      },
+      "evidence_checks": [],
+      "scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 0
+      },
+      "raw_scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 0
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Tezepelumab is an allowed drug and the proposal addresses PAAD with a cancer-specific biomarker-defined context, but TSLP dependence is not established as a PAAD-specific dependency in the supplied material. The rationale mainly extrapolates from general inflammatory signaling in PAAD.",
+        "mechanistic_coherence": "Neutralizing extracellular TSLP could logically disrupt TSLP-receptor-bearing immune or stromal cells and thereby alter tumor–microenvironment signaling. However, the proposed links from TSLP to NF-κB, tumor–stroma crosstalk, and PAAD-cell survival are explicitly speculative, and the supplied PAAD studies implicate NOP10/TRAF1 and PLAU/mTORC1 rather than TSLP as the upstream driver.",
+        "testability": "The proposal gives a concrete isotype-controlled comparison of TSLP-high versus TSLP-low PAAD models, specifies phenotypic and signaling readouts, and includes phenocopy tests using TSLP-receptor blockade or TSLP knockdown plus explicit refuting observations.",
+        "evidence_support": "Records were supplied, but the idea cited no support items. Under the scoring rule, evidence support is therefore 0."
+      },
+      "strength": "The hypothesis is clearly biomarker-stratified and highly testable, with appropriate controls, mechanistic readouts, phenocopy experiments, and a stated refutation criterion.",
+      "weakness": "The central PAAD-specific premise—dependence on a TSLP–TSLPR circuit—is unsupported by the supplied records. The cited PAAD evidence concerns other inflammatory or progression pathways and does not demonstrate TSLP expression, receptor activity, pathway dependence, or selective vulnerability.",
+      "next_check": "First quantify TSLP, CRLF2, and IL7R across PAAD tumors, organoids, and stromal or immune compartments, then test whether genetic or pharmacologic TSLP-axis disruption reduces phenotypes specifically in TSLP-high, receptor-competent models and whether rescue with exogenous TSLP reverses the effect."
+    },
+    "H0002": {
+      "candidate_id": "H0002",
+      "idea": {
+        "title": "Rilzabrutinib Disrupts BTK-Dependent NF-κB Support of Pancreatic Adenocarcinoma",
+        "idea": "BTK inhibition by rilzabrutinib will reduce tumor-supportive NF-κB signaling and selectively impair growth and invasion of PAAD models whose microenvironments contain BTK-active myeloid or B-cell populations. This effect should be strongest in PAAD organoids co-cultured with BTK-active immune cells and should be attenuated by constitutive NF-κB activation or loss of the BTK-dependent immune compartment.",
+        "mechanism": "Rilzabrutinib inhibits the direct target BTK in tumor-associated B cells and myeloid cells, thereby reducing BTK-linked NF-κB activation and production of tumor-supportive inflammatory mediators. Lower paracrine NF-κB stimulation should weaken the NOP10–TRAF1-associated NF-κB program described in PAAD and reduce pancreatic cancer-cell proliferation, invasion, and organoid expansion.",
+        "principle": "Rilzabrutinib inhibits the direct target BTK in tumor-associated B cells and myeloid cells, thereby reducing BTK-linked NF-κB activation and production of tumor-supportive inflammatory mediators. Lower paracrine NF-κB stimulation should weaken the NOP10–TRAF1-associated NF-κB program described in PAAD and reduce pancreatic cancer-cell proliferation, invasion, and organoid expansion.",
+        "rationale": "The proposed mechanism is that rilzabrutinib directly inhibits BTK in tumor-associated B cells and myeloid cells, reducing downstream inflammatory signaling and paracrine support for PAAD cells. The supplied PAAD study reports that NOP10 directly binds TRAF1 to activate NF-κB signaling and promote pancreatic cancer progression, providing cancer-specific evidence that NF-κB is a functional driver in this disease rather than merely a generic cancer pathway. BTK is proposed here as an upstream immune-compartment dependency that could reinforce this NF-κB state; this connection is mechanistically plausible but remains an assumption requiring validation. Testability can be achieved by comparing BTK-high and BTK-low PAAD organoid–immune co-cultures with rilzabrutinib, measuring phospho-BTK, phospho-p65, inflammatory cytokines, organoid growth, invasion, and immune-cell composition. A distinct alternative explanation is direct, BTK-independent toxicity to PAAD epithelial cells; this would be supported if rilzabrutinib inhibits purified tumor organoids without immune cells and without suppressing BTK/NF-κB signaling, and would refute the proposed immune-mediated mechanism.",
+        "prediction": "Compared with BTK-low or immune-free PAAD organoids, BTK-high PAAD organoids co-cultured with BTK-active myeloid or B cells should show greater rilzabrutinib-dependent reductions in phospho-BTK, phospho-p65, inflammatory cytokines, invasion, and growth; constitutive RELA activation or removal of the BTK-active immune compartment should blunt these effects. The hypothesis would be refuted if rilzabrutinib has equivalent potency in immune-free and immune-containing cultures, fails to inhibit BTK/NF-κB signaling, or remains strongly active after BTK genetic loss.",
+        "choice": "rilzabrutinib",
+        "support": [
+          {
+            "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+            "claim": "This source provides PAAD-specific evidence that the NOP10–TRAF1 interaction activates NF-κB and promotes malignant phenotypes.",
+            "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+          }
+        ],
+        "summary": "Rilzabrutinib may suppress pancreatic adenocarcinoma by inhibiting BTK-dependent inflammatory NF-κB signaling in tumor-associated myeloid and B-cell compartments that sustains malignant epithelial behavior.",
+        "targets": [
+          "BTK",
+          "NF-kB signaling",
+          "TRAF1",
+          "NOP10"
+        ],
+        "primary_target": "BTK",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed",
+      "birth_pool": "hot",
+      "slot": 2,
+      "quality": 0.6875,
+      "energy": 0.3125,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+          "verdict": "entails",
+          "reason": "The source is PAAD-specific and reports that NOP10 is overexpressed, directly interacts with TRAF1, activates NF-kB signaling, and promotes proliferation, migration, and invasion in PAAD cell models. It therefore supports the stated NOP10-TRAF1-NF-kB malignant-phenotype premise. It does not, however, support the additional proposed BTK or immune-compartment mechanism."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Rilzabrutinib is on the allowed list, and the proposal is directed at PAAD rather than cancer generally by invoking a PAAD NF-kB program and an immune-compartment context. However, the proposed BTK dependency is not established as specific to PAAD, so the cancer-specific fit remains provisional.",
+        "mechanistic_coherence": "The proposed sequence from BTK inhibition in immune cells to reduced NF-kB-dependent paracrine support is biologically plausible, and the prediction includes useful causal perturbations. Nevertheless, the supplied evidence connects NOP10-TRAF1 to NF-kB in PAAD epithelial cells, not BTK to that pathway in tumor-associated B cells or myeloid cells; the key upstream connection is therefore an unvalidated assumption.",
+        "testability": "The idea makes concrete, discriminating predictions using BTK-high versus BTK-low and immune-free versus immune-containing organoids, measures pathway and phenotypic readouts, and specifies potential refuting observations including BTK-independent activity and equivalent effects in immune-free cultures.",
+        "evidence_support": "A supplied PAAD study directly supports the NOP10-TRAF1-NF-kB malignant phenotype premise, but no supplied record supports BTK involvement in PAAD, rilzabrutinib activity against BTK in the proposed compartments, or the claimed BTK-to-NOP10/TRAF1 relationship. Thus the central repurposing mechanism has only partial evidence support."
+      },
+      "strength": "The proposal is unusually falsifiable: it specifies immune-context dependence, pathway pharmacodynamic markers, comparator cultures, genetic or constitutive pathway bypasses, and observations that would refute the mechanism.",
+      "weakness": "The central target-to-disease link is speculative. The cited PAAD source establishes NOP10-TRAF1-driven NF-kB signaling but does not implicate BTK, tumor-associated B cells, or myeloid cells, nor does it establish that rilzabrutinib can suppress this PAAD program.",
+      "next_check": "First establish BTK expression and activity in PAAD tumor-associated B-cell and myeloid populations and test whether BTK perturbation, independently of rilzabrutinib, changes NF-kB activity and tumor-cell phenotypes in the proposed co-culture system. Also test whether BTK perturbation alters the NOP10-TRAF1-associated program rather than merely reducing unrelated inflammatory signals."
+    },
+    "H0003": {
+      "candidate_id": "H0003",
+      "idea": {
+        "title": "Tezepelumab blockade of TSLP-driven inflammatory dependence in pancreatic adenocarcinoma",
+        "idea": "Pancreatic adenocarcinomas with high tumor or stromal TSLP activity are selectively dependent on TSLP–TSLPR signaling to maintain inflammatory NF-κB-associated survival and invasion. Neutralization of TSLP with tezepelumab will preferentially reduce these phenotypes in TSLP-high models, while TSLP-low models will show limited response.",
+        "mechanism": "Tezepelumab binds and neutralizes extracellular TSLP, preventing TSLP engagement of the TSLPR–IL7R receptor complex on pancreatic tumor or microenvironmental cells. In TSLP-high PAAD, this should reduce downstream inflammatory signaling, including NF-κB-associated transcriptional programs, thereby decreasing tumor-cell survival, invasion, and supportive tumor–stroma communication.",
+        "principle": "Tezepelumab binds and neutralizes extracellular TSLP, preventing TSLP engagement of the TSLPR–IL7R receptor complex on pancreatic tumor or microenvironmental cells. In TSLP-high PAAD, this should reduce downstream inflammatory signaling, including NF-κB-associated transcriptional programs, thereby decreasing tumor-cell survival, invasion, and supportive tumor–stroma communication.",
+        "rationale": "Tezepelumab directly neutralizes thymic stromal lymphopoietin (TSLP), providing a mechanistically focused way to test whether an inflammatory ligand is a dependency rather than merely a biomarker. The proposed cancer-specific context is pancreatic adenocarcinoma with elevated tumor or stromal TSLP, where ligand blockade is expected to reduce TSLP receptor signaling, downstream inflammatory transcription, tumor-cell survival, invasion, and tumor–microenvironment crosstalk. The supplied PAAD literature supports the relevance of inflammatory NF-κB biology: NOP10 was reported to activate NF-κB through TRAF1 and promote pancreatic cancer progression, including proliferation, migration, and invasion. However, the supplied records do not establish TSLP dependence in PAAD, so this remains a testable mechanistic hypothesis rather than an established finding. Testing should stratify pancreatic cancer organoids or models by TSLP expression and measure pathway activity, viability, invasion, and stromal interaction after tezepelumab exposure; TSLP knockdown should phenocopy the drug effect, whereas TSLP-low models should be relatively resistant.",
+        "prediction": "Compared with vehicle and TSLP-low PAAD organoids or co-cultures, TSLP-high models treated with tezepelumab should show greater reductions in NF-κB pathway activity, proliferation or viability, invasion, and tumor–stromal inflammatory signaling; TSLP knockdown should produce a similar phenotype. The hypothesis would be refuted if TSLP-high and TSLP-low models respond equally, if tezepelumab fails to reduce TSLP-dependent pathway activity or invasion, or if genetic TSLP loss does not phenocopy treatment.",
+        "choice": "tezepelumab",
+        "support": [
+          {
+            "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+            "claim": "The supplied PAAD study identifies constitutive NF-κB activation as a progression-relevant pathway and links its activation to pancreatic cancer proliferation, migration, and invasion; this supports testing whether an upstream inflammatory ligand such as TSLP sustains a similar state.",
+            "quote": "constitutive NF-κB activation is a key driver of its progression"
+          }
+        ],
+        "summary": "Tezepelumab may suppress a TSLP-high pancreatic adenocarcinoma subset by disrupting TSLP-dependent tumor–microenvironment signaling that sustains NF-κB-associated invasion and survival.",
+        "targets": [
+          "TSLP",
+          "TSLPR–IL7R receptor complex",
+          "NF-κB signaling"
+        ],
+        "primary_target": "TSLP",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed",
+      "birth_pool": "cold",
+      "slot": 3,
+      "quality": 0.5625,
+      "energy": 0.4375,
+      "components": {
+        "task_fit": 0.5,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0.25
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+          "verdict": "partial",
+          "reason": "The source directly reports constitutive NF-kB activation as progression-relevant in PAAD and experimentally links the NOP10-TRAF1 axis to p65/p50 signaling, proliferation, migration, and invasion. It does not report TSLP expression, TSLP receptor signaling, TSLP dependence, or tezepelumab effects, so it supports the general NF-kB context but not the proposed upstream TSLP mechanism."
+        }
+      ],
+      "scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 1
+      },
+      "raw_scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 1
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Tezepelumab is an allowed drug and the proposal is explicitly framed around pancreatic adenocarcinoma, with a cancer-subset biomarker and a comparator. However, the claimed TSLP-high PAAD dependency is not established by the supplied evidence, and the rationale does not show that PAAD is selectively more dependent on TSLP signaling than other cancers.",
+        "mechanistic_coherence": "The proposed drug action—neutralization of extracellular TSLP—is coherent with blocking TSLP receptor signaling, and the TSLP-high versus TSLP-low stratification is logically aligned with the hypothesis. The causal link from TSLP blockade to NF-kB suppression and pancreatic tumor-cell or stromal phenotypes remains assumed, and it is unclear whether the relevant TSLP receptor is present and functional on the proposed tumor or microenvironmental cells.",
+        "testability": "The idea provides concrete comparisons between TSLP-high and TSLP-low PAAD models, vehicle treatment, pathway and phenotype readouts, and TSLP knockdown as a genetic phenocopy. It also states refuting observations, including equal responses across TSLP strata, failure to suppress pathway activity or invasion, and lack of phenocopy by TSLP loss.",
+        "evidence_support": "A supplied PAAD study supports the relevance of constitutive NF-kB signaling and identifies NOP10-TRAF1 as one upstream mechanism, but it does not implicate TSLP, tezepelumab, TSLP receptor signaling, or a TSLP-dependent PAAD subset. Thus, the cited evidence supports only a downstream contextual premise and provides weak support for the proposed target."
+      },
+      "strength": "The proposal is unusually falsifiable: it specifies a biomarker-defined PAAD subgroup, predicts preferential response in TSLP-high models, includes pathway and functional endpoints, and proposes TSLP knockdown as a mechanistic control.",
+      "weakness": "The central target and cancer-specific dependency are unsupported in the supplied records. NF-kB activity in PAAD does not establish that TSLP is its upstream driver or that tezepelumab will inhibit the relevant signaling in pancreatic tumor or stromal cells.",
+      "next_check": "First establish TSLP and TSLPR/IL7R expression and functional signaling in independent PAAD tumors, organoids, fibroblast or immune co-cultures, and relevant cell types. Then compare tezepelumab with TSLP genetic loss and receptor-pathway controls in TSLP-high and TSLP-low models, measuring NF-kB activity and phenotypes while testing whether exogenous TSLP rescues drug or knockdown effects."
+    },
+    "H0004": {
+      "candidate_id": "H0004",
+      "idea": {
+        "title": "Bromfenac Sensitizes CLDN18.2-Positive PAAD to Ferroptosis by Inhibiting PTGS2",
+        "idea": "In CLDN18.2-positive PAAD, bromfenac-mediated inhibition of PTGS2 will increase membrane lipid peroxidation and ferroptotic death by disrupting prostaglandin-dependent protection in cells already exhibiting reduced SLC7A11 expression. The effect should be stronger in CLDN18.2-high than CLDN18.2-low PAAD models and should be rescued by ferroptosis inhibitors or PTGS2 re-expression.",
+        "mechanism": "Bromfenac inhibits the direct enzymatic target PTGS2, reducing cyclooxygenase-dependent prostaglandin production and shifting the balance of lipid signaling toward oxidative membrane stress. In CLDN18.2-positive PAAD cells, the associated reduction in SLC7A11 reported in the supplied literature is expected to limit cystine uptake and glutathione-dependent lipid peroxide detoxification. PTGS2 inhibition therefore is proposed to push these cells beyond their antioxidant reserve, increase lipid peroxidation, and induce ferroptotic death, with greater vulnerability in CLDN18.2-high than CLDN18.2-low models.",
+        "principle": "Bromfenac inhibits the direct enzymatic target PTGS2, reducing cyclooxygenase-dependent prostaglandin production and shifting the balance of lipid signaling toward oxidative membrane stress. In CLDN18.2-positive PAAD cells, the associated reduction in SLC7A11 reported in the supplied literature is expected to limit cystine uptake and glutathione-dependent lipid peroxide detoxification. PTGS2 inhibition therefore is proposed to push these cells beyond their antioxidant reserve, increase lipid peroxidation, and induce ferroptotic death, with greater vulnerability in CLDN18.2-high than CLDN18.2-low models.",
+        "rationale": "Bromfenac is a cyclooxygenase inhibitor whose most relevant direct target in this hypothesis is PTGS2, although the proposed PAAD mechanism remains untested. The cancer-specific rationale is the reported CLDN18.2–SLC7A11–lipid-peroxidation relationship in pancreatic adenocarcinoma: CLDN18.2 knockdown reduced SLC7A11 expression, increased sensitivity to the ferroptosis inducer RSL3, and increased RSL3-induced membrane lipid peroxidation. Separately, radioresistant pancreatic cancer was reported to suppress lipid peroxidation and ferroptosis through a GSTP1/ALOX5 axis, supporting lipid-peroxidation dependence as a relevant stress vulnerability in PAAD. The new repurposing claim is that PTGS2 inhibition by bromfenac can exploit this vulnerability, particularly in CLDN18.2-high tumors, rather than acting as nonspecific cytotoxicity. This can be tested in CLDN18.2-high and CLDN18.2-low PAAD cell lines and patient-derived organoids by comparing bromfenac with vehicle, measuring viability, PTGS2 activity, SLC7A11, lipid ROS, and ferroptosis markers, and assessing rescue by ferrostatin-1 or liproxstatin-1. The proposed mechanism is distinct from an immune-cell BTK hypothesis and is falsifiable if bromfenac shows equal activity regardless of CLDN18.2 status, fails to increase lipid peroxidation, or is not rescued by ferroptosis blockade.",
+        "prediction": "Compared with vehicle and CLDN18.2-low PAAD models, bromfenac should produce greater loss of viability, increased lipid ROS and malondialdehyde, and stronger ferroptosis-associated death in CLDN18.2-high PAAD cells or organoids; ferrostatin-1 or liproxstatin-1 should rescue the phenotype, whereas PTGS2 re-expression or SLC7A11 restoration should attenuate it. The hypothesis would be refuted if bromfenac does not preferentially affect CLDN18.2-high models, fails to increase lipid peroxidation, or its cytotoxicity is not rescued by ferroptosis inhibitors.",
+        "choice": "bromfenac",
+        "support": [
+          {
+            "source_id": "PMID:42772182",
+            "claim": "In pancreatic adenocarcinoma models, CLDN18.2 loss reduced SLC7A11 and increased lipid-peroxidation-associated ferroptosis sensitivity, providing the biomarker-defined vulnerability used in this hypothesis.",
+            "quote": "CLDN18.2 targeting enhances chemotherapy sensitivity in pancreatic cancer cells and lung cancer organoids."
+          },
+          {
+            "source_id": "PMID:43239924",
+            "claim": "The source identifies lipid peroxidation and ferroptosis as experimentally relevant determinants of pancreatic cancer radioresistance and describes a GSTP1/ALOX5 regulatory axis.",
+            "quote": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology."
+          }
+        ],
+        "summary": "Bromfenac may selectively suppress CLDN18.2-positive pancreatic adenocarcinoma by weakening PTGS2-associated lipid-protective signaling and increasing ferroptotic stress in tumors with reduced SLC7A11 reserve.",
+        "targets": [
+          "PTGS2",
+          "SLC7A11",
+          "CLDN18",
+          "ferroptosis"
+        ],
+        "primary_target": "PTGS2",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed",
+      "birth_pool": "hot",
+      "slot": 4,
+      "quality": 0.6875,
+      "energy": 0.3125,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:42772182",
+          "verdict": "entails",
+          "reason": "The abstract directly reports that CLDN18.2 knockdown in pancreatic cancer cells reduced SLC7A11 mRNA, increased sensitivity to RSL3, and increased RSL3-induced membrane lipid peroxidation. This supports the cited biomarker-defined ferroptosis vulnerability, although it does not support bromfenac, PTGS2 inhibition, or greater vulnerability in CLDN18.2-high cells."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43239924",
+          "verdict": "entails",
+          "reason": "The source reports that pancreatic-cancer radioresistance involves GSTP1-mediated suppression of ALOX5-dependent lipid peroxidation and ferroptosis, and that Wumei Pill reverses this axis. This supports the premise that lipid peroxidation and ferroptosis are experimentally relevant in pancreatic cancer, but it does not implicate PTGS2 or bromfenac."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Bromfenac is an allowed drug, and the proposal attempts to exploit a PAAD-associated CLDN18.2/SLC7A11 lipid-peroxidation vulnerability rather than relying only on generic cytotoxicity. However, the central bromfenac-PTGS2 dependency is not established as specific to PAAD, and the supplied evidence does not show that bromfenac affects this biomarker-defined subgroup.",
+        "mechanistic_coherence": "The proposed sequence from PTGS2 inhibition to altered lipid signaling, lipid peroxidation, and ferroptosis is biologically plausible but largely inferential in this context. The cited CLDN18.2 study reports that CLDN18.2 loss, rather than high CLDN18.2 itself, reduces SLC7A11 and increases RSL3 sensitivity; therefore, the prediction of greater vulnerability in CLDN18.2-high models is not directly supported and may conflict with the supplied direction of effect. PTGS2 re-expression rescue is also not clearly interpretable as a specific test of the proposed mechanism without demonstrating target engagement and pathway causality.",
+        "testability": "The hypothesis provides concrete comparisons between CLDN18.2-high and CLDN18.2-low PAAD models, specifies measurable outcomes including viability, lipid ROS, malondialdehyde, and ferroptosis markers, and includes pharmacologic and genetic rescue tests. It also states observations that would refute the model.",
+        "evidence_support": "Both cited records support the PAAD ferroptosis-related premises: CLDN18.2 loss is associated with reduced SLC7A11 and increased RSL3-induced lipid peroxidation, and a separate study implicates ferroptosis and lipid metabolism in pancreatic-cancer radioresistance. Neither supplied source supports bromfenac as a PTGS2-dependent ferroptosis inducer in PAAD or establishes that CLDN18.2-high tumors are the more susceptible state."
+      },
+      "strength": "The proposal is unusually falsifiable and includes a cancer-relevant biomarker, orthogonal ferroptosis readouts, pharmacologic rescue, and genetic perturbations rather than claiming nonspecific antiproliferative activity.",
+      "weakness": "The key prediction reverses or at least does not follow from the cited CLDN18.2 evidence: the supplied study links CLDN18.2 loss to lower SLC7A11 and greater ferroptosis sensitivity, whereas the hypothesis predicts greater bromfenac sensitivity in CLDN18.2-high cells. The central PTGS2-to-ferroptosis action of bromfenac in PAAD is also unsupported by the supplied records.",
+      "next_check": "First measure CLDN18.2, SLC7A11, PTGS2 activity, and bromfenac dose-response across matched PAAD models with CLDN18.2 knockout, overexpression, and rescue. Test whether bromfenac-induced death is rescued by ferrostatin-1 or liproxstatin-1 and whether PTGS2 genetic inhibition or re-expression phenocopies or reverses the effect; analyze the results separately by CLDN18.2 status rather than prespecifying that the high-status group is more sensitive."
+    },
+    "H0006": {
+      "candidate_id": "H0006",
+      "idea": {
+        "title": "Bromfenac Exploits a CLDN18.2-Low Ferroptosis Vulnerability in Pancreatic Adenocarcinoma",
+        "idea": "Bromfenac-mediated PTGS2 inhibition will increase lipid peroxidation and ferroptotic death preferentially in CLDN18.2-low PAAD models, because CLDN18.2 loss is associated with reduced SLC7A11 and impaired antioxidant reserve. This effect should be rescued by ferroptosis inhibitors or SLC7A11 restoration and should be reduced by PTGS2 re-expression or genetic loss of PTGS2.",
+        "mechanism": "Bromfenac inhibits PTGS2, reducing cyclooxygenase-dependent prostaglandin signaling and, as proposed here, shifting membrane lipid metabolism toward oxidizable lipid accumulation. CLDN18.2-low PAAD cells are expected to have reduced SLC7A11 expression and therefore lower cystine uptake, glutathione production, and lipid-peroxide detoxification capacity. PTGS2 inhibition should consequently push these cells above their ferroptotic stress threshold, causing lipid peroxidation-dependent cell death; CLDN18.2-high or SLC7A11-restored cells should be relatively protected.",
+        "principle": "Bromfenac inhibits PTGS2, reducing cyclooxygenase-dependent prostaglandin signaling and, as proposed here, shifting membrane lipid metabolism toward oxidizable lipid accumulation. CLDN18.2-low PAAD cells are expected to have reduced SLC7A11 expression and therefore lower cystine uptake, glutathione production, and lipid-peroxide detoxification capacity. PTGS2 inhibition should consequently push these cells above their ferroptotic stress threshold, causing lipid peroxidation-dependent cell death; CLDN18.2-high or SLC7A11-restored cells should be relatively protected.",
+        "rationale": "The cancer-specific premise is that CLDN18.2 perturbation in pancreatic cancer models reduced SLC7A11, increased sensitivity to the ferroptosis inducer RSL3, and increased membrane lipid peroxidation. A separate PAAD study identified lipid peroxidation and ferroptosis as experimentally relevant determinants of radioresistance through a GSTP1/ALOX5 axis. These observations support a PAAD vulnerability involving limited lipid-peroxide control, but they do not establish bromfenac efficacy or a PTGS2-dependent mechanism. The proposed mechanism therefore makes the more conservative prediction that CLDN18.2-low, rather than CLDN18.2-high, models will be most sensitive. Test this in matched CLDN18.2 knockout, parental, and overexpression PAAD cell lines and patient-derived organoids by measuring bromfenac dose response, PTGS2 activity, lipid reactive oxygen species, malondialdehyde, glutathione, and ferroptotic morphology. Ferrostatin-1 or liproxstatin-1 rescue, SLC7A11 restoration, and PTGS2 re-expression or knockout can distinguish the proposed mechanism from nonspecific cytotoxicity.",
+        "prediction": "Compared with vehicle and matched CLDN18.2-high PAAD models, bromfenac should cause greater loss of viability, increased lipid ROS and malondialdehyde, and stronger ferroptosis-associated death in CLDN18.2-low models; ferrostatin-1 or liproxstatin-1, SLC7A11 restoration, and PTGS2 re-expression should attenuate these effects. The hypothesis would be refuted if bromfenac has equal activity across CLDN18.2-status groups, fails to increase lipid peroxidation, remains active after PTGS2 loss, or is not rescued by ferroptosis blockade.",
+        "choice": "bromfenac",
+        "support": [
+          {
+            "source_id": "PMID:42772182",
+            "claim": "This study provides the PAAD-specific biomarker premise that CLDN18.2 loss reduces SLC7A11 and increases lipid-peroxidation-associated ferroptosis sensitivity.",
+            "quote": "CLDN18.2 targeting enhances chemotherapy sensitivity in pancreatic cancer cells and lung cancer organoids."
+          },
+          {
+            "source_id": "PMID:43239924",
+            "claim": "This study supports the relevance of lipid peroxidation and ferroptosis to pancreatic cancer stress resistance and identifies a GSTP1/ALOX5 regulatory axis.",
+            "quote": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology."
+          }
+        ],
+        "summary": "Bromfenac may selectively induce ferroptotic death in CLDN18.2-low pancreatic adenocarcinoma cells by inhibiting PTGS2 in tumors with reduced SLC7A11-dependent lipid-peroxide detoxification.",
+        "targets": [
+          "PTGS2",
+          "SLC7A11",
+          "CLDN18",
+          "ferroptosis"
+        ],
+        "primary_target": "PTGS2",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0002",
+        "H0004"
+      ],
+      "operator": "recombine",
+      "birth_pool": "hot",
+      "slot": 6,
+      "quality": 0.6875,
+      "energy": 0.3125,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:42772182",
+          "verdict": "entails",
+          "reason": "The source directly reports that CLDN18.2 knockdown in pancreatic cancer cells reduced SLC7A11 mRNA, increased RSL3 sensitivity, and increased RSL3-induced membrane lipid peroxidation. It supports the stated CLDN18.2-low ferroptosis-sensitivity premise, although it does not establish bromfenac activity or prove that SLC7A11 causally mediates the effect."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43239924",
+          "verdict": "entails",
+          "reason": "The study reports in pancreatic cancer models that radioresistance involves GSTP1 upregulation, inhibition of ALOX5-mediated lipid peroxidation and ferroptosis, and that Wumei Pill reverses this phenotype through the GSTP1/ALOX5 axis. This supports the relevance of lipid peroxidation and ferroptosis to pancreatic cancer stress resistance, but it does not implicate PTGS2 or bromfenac."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Bromfenac is on the allowed list, and the proposal selects a PAAD-associated CLDN18.2-low/SLC7A11 phenotype rather than relying solely on generic cytotoxicity. However, the rationale does not establish that PTGS2 is a PAAD-specific dependency or that bromfenac would preferentially affect this cancer context.",
+        "mechanistic_coherence": "The CLDN18.2-low to reduced SLC7A11 to impaired lipid-peroxide detoxification sequence is plausible and partly supported, but the critical connection between PTGS2 inhibition by bromfenac and increased oxidizable lipid accumulation or ferroptosis is proposed without supplied evidence. PTGS2 re-expression or loss may also be difficult to interpret because the causal direction of PTGS2 in lipid metabolism and ferroptosis is not established here.",
+        "testability": "The idea provides concrete matched-model comparisons, pharmacologic ferroptosis rescue, SLC7A11 restoration, PTGS2 perturbation, biochemical readouts, and explicit refuting observations. These experiments could distinguish ferroptosis-dependent activity and CLDN18.2-status selectivity from nonspecific toxicity, although PTGS2 epistasis would need careful interpretation.",
+        "evidence_support": "The supplied records support the PAAD CLDN18.2/SLC7A11/RSL3/lipid-peroxidation premise and the general relevance of ferroptosis in pancreatic cancer radioresistance. They do not provide evidence for bromfenac efficacy, PTGS2 dependence in PAAD, or the proposed PTGS2-mediated lipid-metabolic shift."
+      },
+      "strength": "The proposal is unusually falsifiable and uses a cancer-associated biomarker state with matched genetic models, ferroptosis rescue experiments, and explicit criteria that could refute the hypothesis.",
+      "weakness": "The central drug-specific causal step is unsupported: the supplied evidence does not implicate PTGS2 as a selective dependency in PAAD or show that bromfenac induces ferroptosis through PTGS2 inhibition. The evidence therefore supports the vulnerability context more strongly than the proposed repurposing mechanism.",
+      "next_check": "First test bromfenac in PAAD models with CLDN18.2 knockdown, parental cells, and CLDN18.2 overexpression while directly measuring PTGS2 enzymatic activity and prostaglandin production. Use independent PTGS2-selective genetic and pharmacologic perturbations, PTGS2 rescue with catalytically active versus inactive constructs, and lipidomics to determine whether bromfenac produces the predicted oxidizable-lipid changes and whether those changes, rather than an off-target NSAID effect, explain ferroptosis rescue by ferrostatin-1 or liproxstatin-1."
+    },
+    "H0007": {
+      "candidate_id": "H0007",
+      "idea": {
+        "title": "Bromfenac Exploits CLDN18.2-Loss Ferroptosis Vulnerability in PAAD",
+        "idea": "CLDN18.2-low or CLDN18.2-loss PAAD cells, which have reduced SLC7A11 and increased lipid-peroxidation sensitivity, will be more vulnerable than CLDN18.2-high cells to bromfenac-mediated PTGS2 inhibition. This treatment should increase lipid peroxidation and ferroptotic death, and the effect should be attenuated by ferroptosis inhibitors or restoration of SLC7A11.",
+        "mechanism": "Bromfenac inhibits PTGS2, reducing cyclooxygenase-dependent prostaglandin signaling and potentially weakening lipid-stress adaptation. In CLDN18.2-low or CLDN18.2-loss PAAD cells, the associated reduction in SLC7A11 is expected to limit cystine uptake and glutathione-dependent detoxification of lipid peroxides. The combined PTGS2 inhibition and reduced SLC7A11 reserve should increase membrane lipid peroxidation beyond the cellular tolerance threshold, causing ferroptotic death.",
+        "principle": "Bromfenac inhibits PTGS2, reducing cyclooxygenase-dependent prostaglandin signaling and potentially weakening lipid-stress adaptation. In CLDN18.2-low or CLDN18.2-loss PAAD cells, the associated reduction in SLC7A11 is expected to limit cystine uptake and glutathione-dependent detoxification of lipid peroxides. The combined PTGS2 inhibition and reduced SLC7A11 reserve should increase membrane lipid peroxidation beyond the cellular tolerance threshold, causing ferroptotic death.",
+        "rationale": "Bromfenac is a cyclooxygenase inhibitor whose proposed direct target here is PTGS2, but the effect of bromfenac on PTGS2-dependent ferroptosis in PAAD has not been established in the supplied records. The cancer-specific vulnerability is supported by the reported PAAD finding that CLDN18.2 knockdown reduced SLC7A11, increased sensitivity to the ferroptosis inducer RSL3, and increased RSL3-induced membrane lipid peroxidation. This reverses the earlier unsupported assumption that CLDN18.2-high models should be more sensitive: the available evidence instead predicts greater vulnerability in CLDN18.2-low or CLDN18.2-loss models. A second PAAD study identifies lipid peroxidation and ferroptosis as experimentally relevant determinants of radioresistance through the GSTP1/ALOX5 axis, supporting the relevance of this stress state without proving the proposed bromfenac mechanism. The hypothesis can be tested in matched CLDN18.2-knockout, CLDN18.2-overexpressing, and control PAAD cells or organoids by comparing bromfenac with vehicle, measuring PTGS2 activity, SLC7A11, lipid reactive oxygen species, viability, and ferroptosis markers. Genetic PTGS2 loss should phenocopy or show non-additivity with bromfenac, while ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should attenuate the effect.",
+        "prediction": "Relative to vehicle-treated CLDN18.2-high PAAD models, bromfenac should cause greater loss of viability, increased lipid ROS and malondialdehyde, and stronger ferroptosis-associated death in CLDN18.2-low or CLDN18.2-knockout models; ferrostatin-1 or liproxstatin-1, and preferably SLC7A11 restoration, should rescue the phenotype. The hypothesis would be refuted if bromfenac activity is unrelated to CLDN18.2/SLC7A11 status, does not increase lipid peroxidation, is not rescued by ferroptosis blockade, or is fully additive with genetic PTGS2 loss rather than showing the predicted target-linked non-additivity.",
+        "choice": "bromfenac",
+        "support": [
+          {
+            "source_id": "PMID:42772182",
+            "claim": "The supplied PAAD study reports that CLDN18.2 knockdown reduced SLC7A11, increased RSL3 sensitivity, and increased membrane lipid peroxidation, supporting a CLDN18.2-loss-associated ferroptosis vulnerability.",
+            "quote": "CLDN18.2 targeting enhances chemotherapy sensitivity in pancreatic cancer cells and lung cancer organoids."
+          },
+          {
+            "source_id": "PMID:43239924",
+            "claim": "The supplied study identifies lipid peroxidation and ferroptosis as experimentally relevant features of pancreatic cancer radioresistance and reports a GSTP1/ALOX5 regulatory axis.",
+            "quote": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology."
+          }
+        ],
+        "summary": "Bromfenac may selectively induce ferroptotic death in CLDN18.2-low or CLDN18.2-loss pancreatic adenocarcinoma by inhibiting PTGS2 in tumors with reduced SLC7A11-mediated lipid-peroxide defense.",
+        "targets": [
+          "PTGS2",
+          "SLC7A11",
+          "CLDN18",
+          "Ferroptosis"
+        ],
+        "primary_target": "PTGS2",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0003",
+        "H0004"
+      ],
+      "operator": "refine",
+      "birth_pool": "cold",
+      "slot": 7,
+      "quality": 0.6875,
+      "energy": 0.3125,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:42772182",
+          "verdict": "entails",
+          "reason": "The full abstract reports that CLDN18.2 knockdown reduced SLC7A11 mRNA, increased sensitivity to RSL3, and increased RSL3-induced membrane lipid peroxidation. It therefore supports the cited CLDN18.2-loss-associated ferroptosis vulnerability in the tested pancreatic cancer model, although it explicitly states that causal involvement of SLC7A11 remains to be established and does not test bromfenac or PTGS2."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43239924",
+          "verdict": "entails",
+          "reason": "The abstract reports that pancreatic cancer radioresistance involved GSTP1 upregulation, inhibition of ALOX5-mediated lipid peroxidation and ferroptosis, and that Wumei Pill reversed this phenotype. This supports the relevance of lipid peroxidation and ferroptosis to a pancreatic cancer stress phenotype and the stated GSTP1/ALOX5 axis, but it does not implicate bromfenac, PTGS2, CLDN18.2, or SLC7A11."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Bromfenac is an allowed drug and the proposal is directed at a PAAD-associated, CLDN18.2/SLC7A11-defined vulnerability rather than generic cytotoxicity. However, the cancer-selective rationale depends on an unestablished link between bromfenac-mediated PTGS2 inhibition and ferroptosis in PAAD, so the fit is promising but not fully supported.",
+        "mechanistic_coherence": "The CLDN18.2-loss to reduced SLC7A11 to increased lipid-peroxidation sensitivity sequence is coherent and supported in part by the supplied study. The additional step that PTGS2 inhibition by bromfenac weakens lipid-stress adaptation and produces synergistic ferroptosis is speculative; no supplied record establishes bromfenac activity against PTGS2-dependent ferroptosis or demonstrates that PTGS2 is a relevant PAAD dependency.",
+        "testability": "The proposal gives concrete genotype-defined comparisons, vehicle controls, pharmacodynamic measurements, ferroptosis-rescue experiments, SLC7A11 restoration, and a genetic PTGS2 non-additivity test. It also specifies observations that would refute the hypothesis, allowing the proposed mechanism to be distinguished from nonspecific toxicity or an unrelated bromfenac effect.",
+        "evidence_support": "The supplied records support the CLDN18.2-loss/SLC7A11/lipid-peroxidation premise and the general relevance of ferroptosis in pancreatic cancer, but they do not support the central bromfenac-PTGS2 mechanism, PTGS2 involvement in PAAD, or the proposed interaction between PTGS2 inhibition and CLDN18.2 loss."
+      },
+      "strength": "The strongest feature is the cancer-specific, biomarker-stratified prediction: CLDN18.2-low or knockout PAAD models should be more sensitive than CLDN18.2-high controls, with rescue by ferroptosis inhibitors or SLC7A11 restoration. The proposed experiments include useful target-engagement and genetic epistasis tests.",
+      "weakness": "The central drug-to-mechanism connection is unsupported in the supplied evidence. Bromfenac is proposed to act through PTGS2, but no record shows that PTGS2 inhibition induces ferroptosis, compromises SLC7A11-dependent defense, or selectively kills CLDN18.2-loss PAAD cells. The cited CLDN18.2 study used genetic knockdown and RSL3 rather than bromfenac, so it supports the vulnerability context but not the drug repurposing claim.",
+      "next_check": "First establish bromfenac target engagement and its relationship to PTGS2 in PAAD using enzymatic or prostaglandin measurements, PTGS2 knockout and rescue, and a pharmacologically distinct PTGS2 inhibitor. In matched CLDN18.2-manipulated PAAD models, determine whether bromfenac selectively increases lipid ROS and ferroptotic death, whether ferrostatin-1/liproxstatin-1 and SLC7A11 restoration rescue the effect, and whether PTGS2 loss is non-additive with bromfenac. Include apoptosis and general membrane-toxicity controls to exclude nonspecific killing."
+    },
+    "H0009": {
+      "candidate_id": "H0009",
+      "idea": {
+        "title": "Bromfenac Tests a CLDN18.2-Loss Ferroptosis Vulnerability in PAAD",
+        "idea": "CLDN18.2-low or CLDN18.2-loss PAAD cells with reduced SLC7A11 will be more sensitive than CLDN18.2-high cells to bromfenac-mediated PTGS2 inhibition, if PTGS2-dependent prostaglandin signaling contributes to their residual lipid-stress adaptation. Bromfenac should therefore increase lipid peroxidation and ferroptotic death preferentially in the CLDN18.2-low state, with rescue by ferroptosis blockade or restoration of SLC7A11.",
+        "mechanism": "Bromfenac is hypothesized to inhibit PTGS2 and reduce prostaglandin-dependent adaptation to membrane lipid stress. In CLDN18.2-low or CLDN18.2-loss PAAD cells, CLDN18.2 deficiency is expected to reduce SLC7A11, limiting cystine uptake and glutathione-supported detoxification of lipid peroxides. The combined loss of SLC7A11 reserve and PTGS2-dependent adaptation should raise lipid ROS above the ferroptotic threshold, causing selective ferroptotic death.",
+        "principle": "Bromfenac is hypothesized to inhibit PTGS2 and reduce prostaglandin-dependent adaptation to membrane lipid stress. In CLDN18.2-low or CLDN18.2-loss PAAD cells, CLDN18.2 deficiency is expected to reduce SLC7A11, limiting cystine uptake and glutathione-supported detoxification of lipid peroxides. The combined loss of SLC7A11 reserve and PTGS2-dependent adaptation should raise lipid ROS above the ferroptotic threshold, causing selective ferroptotic death.",
+        "rationale": "Bromfenac is proposed here as a PTGS2 inhibitor, but the supplied records do not establish that bromfenac engages PTGS2 in PAAD or that PTGS2 inhibition causes ferroptosis; this drug-to-mechanism link is the key assumption to test rather than an established observation. The PAAD-specific vulnerability is supported by the finding that CLDN18.2 knockdown reduced SLC7A11, increased sensitivity to the ferroptosis inducer RSL3, and increased membrane lipid peroxidation. A separate PAAD study identifies lipid peroxidation and ferroptosis as experimentally relevant determinants of radioresistance through the GSTP1/ALOX5 axis, supporting the relevance of ferroptotic stress in this cancer without proving the bromfenac mechanism. Test the hypothesis in matched CLDN18.2-knockout, CLDN18.2-overexpressing, and control PAAD cells or organoids, using vehicle, bromfenac, and a pharmacologically distinct PTGS2 inhibitor while measuring prostaglandin production, PTGS2 target engagement, lipid ROS, viability, and ferroptosis markers. PTGS2 genetic loss should phenocopy or be non-additive with bromfenac, whereas ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should rescue the phenotype.",
+        "prediction": "Compared with vehicle and CLDN18.2-high controls, bromfenac should produce greater PTGS2 pathway inhibition, lipid ROS accumulation, loss of viability, and ferroptosis-associated death in CLDN18.2-low or CLDN18.2-knockout PAAD models; ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should preferentially rescue these models. The hypothesis would be refuted if bromfenac shows no PTGS2 target engagement, has equal activity irrespective of CLDN18.2/SLC7A11 status, fails to increase lipid peroxidation, is not rescued by ferroptosis blockade or SLC7A11 restoration, or remains fully additive with PTGS2 genetic loss.",
+        "choice": "bromfenac",
+        "support": [
+          {
+            "source_id": "PMID:42772182",
+            "claim": "This PAAD study supports the proposed lineage-state vulnerability by reporting that CLDN18.2 knockdown reduced SLC7A11, increased RSL3 sensitivity, and increased membrane lipid peroxidation.",
+            "quote": "CLDN18.2 targeting enhances chemotherapy sensitivity in pancreatic cancer cells and lung cancer organoids."
+          },
+          {
+            "source_id": "PMID:43239924",
+            "claim": "This study supports the relevance of lipid peroxidation and ferroptosis to pancreatic cancer stress resistance, while not establishing bromfenac or PTGS2 as the causal intervention.",
+            "quote": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology."
+          }
+        ],
+        "summary": "Bromfenac may preferentially trigger ferroptotic death in CLDN18.2-low or CLDN18.2-loss pancreatic adenocarcinoma models whose reduced SLC7A11 expression limits lipid-peroxide detoxification.",
+        "targets": [
+          "PTGS2",
+          "CLDN18",
+          "SLC7A11",
+          "Ferroptosis"
+        ],
+        "primary_target": "PTGS2",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0007",
+        "H0001"
+      ],
+      "operator": "refine",
+      "birth_pool": "cold",
+      "slot": 9,
+      "quality": 0.75,
+      "energy": 0.25,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.75,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:42772182",
+          "verdict": "entails",
+          "reason": "The abstract directly reports that CLDN18.2 knockdown reduced SLC7A11 mRNA, increased RSL3 sensitivity, and increased RSL3-induced membrane lipid peroxidation. It also limits the interpretation by stating that causal involvement in sensitization remains to be established."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43239924",
+          "verdict": "partial",
+          "reason": "The study experimentally links pancreatic-cancer radioresistance to GSTP1-mediated suppression of ALOX5-dependent lipid peroxidation and ferroptosis, and reports ferroptosis activation by Wumei Pill. This supports relevance of ferroptotic stress in a pancreatic-cancer resistance context, but it does not establish the broader residual lipid-stress adaptation proposed here, nor bromfenac, PTGS2, or the CLDN18.2/SLC7A11 mechanism."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Bromfenac is an allowed drug, and the proposal addresses a PAAD-associated CLDN18.2-low/CLDN18.2-loss state rather than generic tumor toxicity. However, the central bromfenac-PTGS2 intervention is not supported by the supplied records, so the cancer-specific repurposing rationale remains provisional.",
+        "mechanistic_coherence": "The proposed causal chain from CLDN18.2 loss to reduced SLC7A11, impaired lipid-peroxide detoxification, and ferroptotic sensitivity is coherent and linked to a PAAD model. The PTGS2/prostaglandin adaptation step is an unestablished assumption, and no supplied evidence demonstrates that bromfenac engages PTGS2 in PAAD or that PTGS2 inhibition produces the predicted ferroptotic interaction.",
+        "testability": "The proposal gives concrete matched genetic models, vehicle and pharmacologic comparators, target-engagement and lipid-ROS measurements, ferroptosis rescue experiments, PTGS2 genetic epistasis, and explicit refuting observations. These experiments can distinguish the proposed CLDN18.2-SLC7A11/PTGS2 mechanism from nonspecific cytotoxicity.",
+        "evidence_support": "The supplied records support the CLDN18.2-SLC7A11-ferroptosis vulnerability and the relevance of ferroptosis to pancreatic-cancer radioresistance, but they do not support bromfenac as a PTGS2 inhibitor in PAAD, PTGS2 dependence, or the proposed drug-to-ferroptosis mechanism."
+      },
+      "strength": "The idea is unusually falsifiable and includes appropriate genetic, pharmacologic, biochemical, and rescue tests. Its strongest supported component is the PAAD-specific CLDN18.2/SLC7A11/lipid-peroxidation vulnerability.",
+      "weakness": "The decisive repurposing link—bromfenac-mediated PTGS2 inhibition causing selective ferroptosis in CLDN18.2-low PAAD—is not established by the supplied evidence. The proposal could therefore yield an effect caused by an unrelated bromfenac activity or nonspecific toxicity.",
+      "next_check": "First verify bromfenac PTGS2 target engagement and prostaglandin suppression at clinically relevant, non-cytotoxic concentrations in PAAD models. Then test whether pharmacologic or genetic PTGS2 loss is phenocopied by bromfenac and whether the effect is dependent on CLDN18.2/SLC7A11 status, using matched isogenic models and ferroptosis-specific rescue."
+    },
+    "H0010": {
+      "candidate_id": "H0010",
+      "idea": {
+        "title": "Rilzabrutinib Tests a BTK-Dependent NF-κB Relay in NOP10-High PAAD",
+        "idea": "NOP10-high PAAD cells may depend on BTK activity to amplify the TRAF1–NF-κB program that supports proliferation, migration, and invasion, making them more sensitive to rilzabrutinib than NOP10-low cells. This proposed dependency should be lost after BTK depletion or TRAF1/NOP10 pathway disruption and should be testable by genetic rescue and pathway readouts.",
+        "mechanism": "Rilzabrutinib is proposed to inhibit direct target BTK, reducing a putative BTK-dependent amplification step in the NOP10–TRAF1 signaling complex. In NOP10-high PAAD cells, this should reduce TRAF1-associated NF-κB activation, decrease p65 nuclear signaling and NF-κB target expression, and thereby suppress proliferation, migration, and invasion. NOP10-low cells or cells in which NF-κB is activated independently of BTK should be less responsive, whereas constitutive NF-κB activation or BTK re-expression should restore the malignant phenotype.",
+        "principle": "Rilzabrutinib is proposed to inhibit direct target BTK, reducing a putative BTK-dependent amplification step in the NOP10–TRAF1 signaling complex. In NOP10-high PAAD cells, this should reduce TRAF1-associated NF-κB activation, decrease p65 nuclear signaling and NF-κB target expression, and thereby suppress proliferation, migration, and invasion. NOP10-low cells or cells in which NF-κB is activated independently of BTK should be less responsive, whereas constitutive NF-κB activation or BTK re-expression should restore the malignant phenotype.",
+        "rationale": "The supplied PAAD study reports that NOP10 is overexpressed, promotes malignant phenotypes, directly interacts with TRAF1, and activates NF-κB signaling; NOP10 knockdown reduced proliferation, migration, and invasion, while TRAF1 restoration rescued these effects. These observations identify a cancer-relevant NOP10–TRAF1–NF-κB dependency, but they do not establish BTK involvement. Rilzabrutinib is therefore proposed as a pharmacologic test of the additional, explicitly unproven assumption that BTK provides an essential signaling relay or amplification step in this PAAD program. In NOP10-high and NOP10-low PAAD cell lines and patient-derived organoids, measure BTK abundance and activity, phospho-p65, IκBα turnover, TRAF1-dependent transcription, proliferation, migration, and invasion after rilzabrutinib treatment. BTK knockout, kinase-dead BTK rescue, and constitutively active NF-κB rescue can distinguish BTK-dependent pathway suppression from nonspecific toxicity. The mechanism would be particularly relevant to PAAD if drug sensitivity tracks with NOP10/TRAF1 activity rather than simply with general growth rate.",
+        "prediction": "Compared with vehicle and NOP10-low matched PAAD models, rilzabrutinib should preferentially reduce viability, colony formation, migration, and invasion in NOP10-high/TRAF1-high models while lowering BTK activity, nuclear p65, and NF-κB transcriptional output; BTK knockout should phenocopy the drug, and constitutively active NF-κB or rilzabrutinib-resistant BTK should attenuate the response. The hypothesis would be refuted if rilzabrutinib has equal effects regardless of NOP10/TRAF1 status, fails to inhibit the NF-κB readouts, or remains fully active after BTK loss.",
+        "choice": "rilzabrutinib",
+        "support": [
+          {
+            "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+            "claim": "This source provides the PAAD-specific premise that NOP10 directly regulates TRAF1 and promotes malignant phenotypes through NF-κB signaling; it does not establish BTK involvement or rilzabrutinib efficacy.",
+            "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+          },
+          {
+            "source_id": "PMID:43141131",
+            "claim": "This source supports the broader relevance of immune and metabolic signaling features in pancreatic carcinoma, but it does not establish the proposed BTK dependency.",
+            "quote": "Identification of tumour-infiltrating regulatory T-cell (Treg)-related glucose metabolism genes in pancreatic carcinoma and construction of a novel machine learning-based survival predictive signature."
+          }
+        ],
+        "summary": "Rilzabrutinib may selectively inhibit NOP10-high pancreatic adenocarcinoma by disrupting a proposed BTK-amplified TRAF1/NF-κB signaling relay.",
+        "targets": [
+          "BTK",
+          "TRAF1",
+          "NFKB1",
+          "NOP10"
+        ],
+        "primary_target": "BTK",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0004",
+        "H0006"
+      ],
+      "operator": "recombine",
+      "birth_pool": "hot",
+      "slot": 10,
+      "quality": 0.625,
+      "energy": 0.375,
+      "components": {
+        "task_fit": 0.5,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+          "verdict": "entails",
+          "reason": "The source directly reports that NOP10 is overexpressed in PAAD, interacts with and positively regulates TRAF1, activates NF-kB signaling, and promotes proliferation, migration, and invasion. It also reports rescue by TRAF1 restoration, matching the cited PAAD-specific premise. The source does not establish BTK involvement or rilzabrutinib activity, but the claim explicitly acknowledges those limitations."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43141131",
+          "verdict": "entails",
+          "reason": "The source supports the limited claim that immune and metabolic signaling features are relevant in pancreatic carcinoma, including Treg-associated glucose-metabolism genes and functional effects of PSAP. It does not support the proposed BTK dependency, the NOP10-TRAF1 relationship, or rilzabrutinib efficacy, as stated in the cited claim."
+        }
+      ],
+      "scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "The proposal selects an allowed drug and focuses on a PAAD-specific NOP10-TRAF1-NF-kB program, but the drug's proposed target, BTK, is not implicated in PAAD or linked to the NOP10-TRAF1 complex by the supplied evidence. Thus, the cancer-specific rationale rests on an unestablished bridge between a PAAD dependency and rilzabrutinib.",
+        "mechanistic_coherence": "The proposed causal sequence from BTK inhibition to reduced NF-kB signaling and malignant phenotypes is biologically testable and internally structured, but BTK involvement is explicitly speculative. The cited NOP10-TRAF1 findings do not show that BTK is an essential relay, and BTK re-expression would not necessarily rescue cells from an inhibitor unless drug-resistant or otherwise pharmacologically appropriate BTK were used.",
+        "testability": "The idea provides concrete comparisons and falsification criteria, including NOP10-high versus NOP10-low models, BTK knockout, kinase-dead or resistant BTK rescue, constitutive NF-kB rescue, pathway readouts, and the prediction that drug activity should be lost after BTK depletion. These experiments can distinguish BTK-dependent pathway suppression from nonspecific toxicity.",
+        "evidence_support": "The PAAD-specific source supports NOP10 overexpression, TRAF1 interaction, NF-kB activation, and malignant phenotypes, but it does not support BTK involvement or rilzabrutinib efficacy. The second cited source concerns Treg-related glucose-metabolism signatures and PSAP in pancreatic carcinoma and provides no support for the proposed BTK-NOP10-TRAF1 mechanism."
+      },
+      "strength": "The proposal is unusually explicit that BTK involvement is an unproven assumption and supplies a strong, falsifiable experimental framework with biomarker-defined models, genetic perturbations, pathway measurements, and refuting observations.",
+      "weakness": "The central pharmacologic link is unsupported: the supplied PAAD evidence establishes a NOP10-TRAF1-NF-kB axis but does not establish BTK as its dependency or show that rilzabrutinib can inhibit this pathway in PAAD.",
+      "next_check": "First demonstrate BTK expression, kinase activity, physical or functional association with the NOP10-TRAF1 complex, and BTK-dependent NF-kB signaling in NOP10-high PAAD models; then test whether pharmacologic and genetic BTK inhibition produce concordant, NOP10/TRAF1-selective effects using an on-target resistant BTK rescue."
+    },
+    "H0011": {
+      "candidate_id": "H0011",
+      "idea": {
+        "title": "Bromfenac Tests a CLDN18.2–SLC7A11 Ferroptosis Vulnerability in PAAD",
+        "idea": "Bromfenac-mediated PTGS2 inhibition will selectively increase lipid peroxidation and ferroptotic death in CLDN18.2-low or CLDN18.2-loss PAAD cells, because this state is associated with reduced SLC7A11 and diminished capacity to detoxify lipid peroxides. The effect should depend on PTGS2 engagement and be rescued by ferroptosis blockade or restoration of SLC7A11.",
+        "mechanism": "Bromfenac is hypothesized to inhibit the direct drug target PTGS2, lowering prostaglandin-mediated adaptation to membrane lipid stress. In CLDN18.2-low or CLDN18.2-loss PAAD cells, reduced CLDN18.2-associated SLC7A11 expression is expected to limit cystine uptake and glutathione-supported detoxification of lipid peroxides. Combining this reduced antioxidant reserve with PTGS2 inhibition should increase lipid ROS beyond the ferroptotic threshold, producing selective ferroptotic death.",
+        "principle": "Bromfenac is hypothesized to inhibit the direct drug target PTGS2, lowering prostaglandin-mediated adaptation to membrane lipid stress. In CLDN18.2-low or CLDN18.2-loss PAAD cells, reduced CLDN18.2-associated SLC7A11 expression is expected to limit cystine uptake and glutathione-supported detoxification of lipid peroxides. Combining this reduced antioxidant reserve with PTGS2 inhibition should increase lipid ROS beyond the ferroptotic threshold, producing selective ferroptotic death.",
+        "rationale": "The PAAD-specific component is a CLDN18.2-associated ferroptosis vulnerability rather than generic cytotoxicity: the supplied study reports that CLDN18.2 knockdown reduced SLC7A11, increased sensitivity to the ferroptosis inducer RSL3, and increased membrane lipid peroxidation. A separate pancreatic cancer study identifies lipid peroxidation and ferroptosis as experimentally relevant determinants of stress resistance through the GSTP1/ALOX5 axis. Bromfenac is proposed here as a PTGS2-directed intervention, but the supplied records do not establish bromfenac target engagement, prostaglandin suppression, or a causal PTGS2–ferroptosis link in PAAD; these are explicit assumptions to test. In matched CLDN18.2-knockout, CLDN18.2-restored, and control PAAD cells or organoids, measure bromfenac-dependent PTGS2 activity or prostaglandin production, lipid ROS, viability, and ferroptosis markers. Compare bromfenac with a pharmacologically distinct PTGS2 inhibitor and PTGS2 genetic loss; phenocopy or non-additivity would support PTGS2 dependence, while ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should test ferroptotic causality.",
+        "prediction": "Relative to vehicle-treated CLDN18.2-high controls, bromfenac should cause greater PTGS2 pathway inhibition, lipid ROS accumulation, viability loss, and ferroptosis-associated death in CLDN18.2-low or CLDN18.2-knockout PAAD models; ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should preferentially rescue them. The hypothesis would be refuted if bromfenac fails to suppress PTGS2 activity at non-cytotoxic concentrations, shows equal activity regardless of CLDN18.2/SLC7A11 status, is not rescued by ferroptosis blockade or SLC7A11 restoration, or remains fully additive with PTGS2 genetic loss.",
+        "choice": "bromfenac",
+        "support": [
+          {
+            "source_id": "PMID:42772182",
+            "claim": "This study supports the proposed PAAD lineage-state vulnerability by linking CLDN18.2 loss to reduced SLC7A11, increased ferroptosis-inducer sensitivity, and increased membrane lipid peroxidation; it does not establish bromfenac as the intervention.",
+            "quote": "CLDN18.2 targeting enhances chemotherapy sensitivity in pancreatic cancer cells and lung cancer organoids."
+          },
+          {
+            "source_id": "PMID:43239924",
+            "claim": "This pancreatic cancer study supports the relevance of lipid peroxidation and ferroptosis to tumor stress resistance, but it does not establish bromfenac or PTGS2 as the causal mechanism.",
+            "quote": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology."
+          }
+        ],
+        "summary": "Bromfenac may preferentially induce ferroptotic death in CLDN18.2-low or CLDN18.2-loss pancreatic adenocarcinoma models with impaired SLC7A11-dependent lipid-peroxide detoxification.",
+        "targets": [
+          "PTGS2",
+          "CLDN18",
+          "SLC7A11",
+          "Ferroptosis"
+        ],
+        "primary_target": "PTGS2",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0009",
+        "H0001"
+      ],
+      "operator": "refine",
+      "birth_pool": "cold",
+      "slot": 11,
+      "quality": 0.6875,
+      "energy": 0.3125,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:42772182",
+          "verdict": "partial",
+          "reason": "The source reports that CLDN18.2 knockdown in a pancreatic cancer cell model reduced SLC7A11 mRNA, increased sensitivity to RSL3, and increased RSL3-induced membrane lipid peroxidation. It explicitly states that causal involvement of SLC7A11 remains unestablished and does not address bromfenac or PTGS2, so it supports the proposed PAAD state vulnerability but not the intervention or full causal mechanism."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43239924",
+          "verdict": "partial",
+          "reason": "The source provides experimental pancreatic-cancer evidence that GSTP1-mediated suppression of ALOX5 lipid peroxidation contributes to radioresistance and that Wumei Pill can reactivate ferroptosis. This supports the general relevance of lipid peroxidation and ferroptosis to pancreatic-cancer stress resistance, but it does not implicate PTGS2, bromfenac, CLDN18.2, or SLC7A11."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Bromfenac is an allowed drug and the proposal is directed at a PAAD-associated CLDN18.2/SLC7A11 ferroptosis state rather than generic tumor killing. However, the proposed PTGS2 intervention is not shown to be selectively relevant to PAAD, and the evidence does not establish that CLDN18.2-low or CLDN18.2-loss tumors constitute a clinically or biologically defined PAAD dependency.",
+        "mechanistic_coherence": "The proposed sequence from reduced SLC7A11 and lipid-peroxide detoxification to ferroptotic sensitization is internally plausible and aligns with the cited observations. The central causal bridge—PTGS2 inhibition by bromfenac lowering prostaglandin-mediated adaptation and thereby triggering ferroptosis in the CLDN18.2 state—is unsupported by the supplied records, so the drug action, target engagement, and cancer dependency remain major assumptions.",
+        "testability": "The proposal gives concrete matched CLDN18.2-knockout, restored, and control models; measures PTGS2 activity, prostaglandins, lipid ROS, viability, and ferroptosis markers; includes pharmacologic and genetic PTGS2 comparators; and specifies ferroptosis-blockade and SLC7A11-rescue predictions. It also states observations that would refute the hypothesis.",
+        "evidence_support": "The supplied records support the CLDN18.2/SLC7A11/RSL3 association and the relevance of lipid peroxidation and ferroptosis in pancreatic cancer, but neither record supports bromfenac, PTGS2 inhibition, or a PTGS2–ferroptosis causal link in PAAD. The cited premises are therefore only partially supported."
+      },
+      "strength": "The hypothesis is unusually explicit about its biomarker-defined context, causal assumptions, controls, rescue experiments, and refuting observations. It distinguishes the established CLDN18.2-associated ferroptosis observations from the unestablished bromfenac mechanism.",
+      "weakness": "The intervention is not connected by supplied evidence to the proposed dependency: bromfenac target engagement, effective PTGS2 inhibition in PAAD models, and a PTGS2-dependent ferroptosis mechanism are all unverified. The cited CLDN18.2 study also reports reduced SLC7A11 and increased RSL3 sensitivity without establishing that SLC7A11 causally mediates the phenotype.",
+      "next_check": "First establish bromfenac exposure-response and direct PTGS2 engagement in PAAD cells at clinically plausible, non-cytotoxic concentrations, including prostaglandin suppression. Then test whether bromfenac sensitivity tracks with CLDN18.2/SLC7A11 status across isogenic models and whether PTGS2 genetic loss or an independent PTGS2 inhibitor phenocopies bromfenac without residual additive effects; require ferrostatin-1/liproxstatin-1 and SLC7A11 rescue together with biochemical ferroptosis measurements."
+    },
+    "H0012": {
+      "candidate_id": "H0012",
+      "idea": {
+        "title": "Umeclidinium blockade of muscarinic M3 signaling in pancreatic adenocarcinoma",
+        "idea": "A subset of pancreatic adenocarcinomas with high CHRM3 expression is dependent on acetylcholine–CHRM3 signaling to maintain Gq/PLCβ/PKC-driven ERK and YAP activity, proliferation, and invasion. Umeclidinium will preferentially inhibit these CHRM3-high models, and the effect will be lost after CHRM3 depletion or rescued by constitutively active downstream signaling.",
+        "mechanism": "Umeclidinium antagonizes CHRM3 at the tumor-cell surface, preventing acetylcholine-induced G-protein signaling and reducing PLCβ-dependent calcium/PKC activation. This should diminish ERK and YAP pathway activity that may connect neural cholinergic input to PAAD proliferation, survival, migration, and invasion. The proposed dependency is restricted to CHRM3-expressing PAAD cells and is expected to be strongest when endogenous cholinergic stimulation or CHRM3 pathway activity is high.",
+        "principle": "Umeclidinium antagonizes CHRM3 at the tumor-cell surface, preventing acetylcholine-induced G-protein signaling and reducing PLCβ-dependent calcium/PKC activation. This should diminish ERK and YAP pathway activity that may connect neural cholinergic input to PAAD proliferation, survival, migration, and invasion. The proposed dependency is restricted to CHRM3-expressing PAAD cells and is expected to be strongest when endogenous cholinergic stimulation or CHRM3 pathway activity is high.",
+        "rationale": "Umeclidinium is a long-acting muscarinic receptor antagonist whose most relevant direct target in this hypothesis is the M3 muscarinic acetylcholine receptor, encoded by CHRM3. Pancreatic adenocarcinoma is characterized by substantial neural and stromal interaction, providing a biologically plausible context in which local cholinergic input could support tumor-cell signaling rather than merely produce a generic cytotoxic response. CHRM3 activation can couple through G proteins to PLCβ, intracellular calcium, PKC, and downstream ERK/YAP programs; therefore, pharmacologic CHRM3 blockade could interrupt a lineage-contextual neuroepithelial growth circuit. The supplied records establish that PAAD progression can depend on defined signaling programs and that organoid models can discriminate treatment sensitivity, but they do not directly establish CHRM3 dependence or umeclidinium activity in PAAD. This proposal is consequently testable rather than presented as an established therapeutic effect: profile CHRM3 and pathway activity in PAAD cell lines and patient-derived organoids, compare umeclidinium sensitivity in CHRM3-high versus CHRM3-low models, measure phospho-ERK, nuclear YAP, calcium responses, proliferation, and invasion, and perform CHRM3 knockout and rescue experiments. A selective response confined to CHRM3-high PAAD models, loss of response after CHRM3 knockout, and rescue by CHRM3 re-expression or constitutively active downstream signaling would support the mechanism; absence of CHRM3-expression dependence or persistence of drug activity after CHRM3 loss would refute it.",
+        "prediction": "Compared with CHRM3-low PAAD cell lines and organoids, CHRM3-high PAAD models should show greater umeclidinium-induced reductions in phospho-ERK, nuclear YAP, proliferation, and invasion, with a larger effect under cholinergic stimulation; CHRM3 knockout should phenocopy and eliminate additional umeclidinium sensitivity, whereas CHRM3 re-expression or constitutively active downstream ERK/YAP signaling should rescue growth. The hypothesis would be refuted if umeclidinium sensitivity is unrelated to CHRM3 abundance or pathway activity, remains unchanged after CHRM3 depletion, or is equally strong in CHRM3-low PAAD and unrelated tumor models.",
+        "choice": "umeclidinium",
+        "support": [],
+        "summary": "Umeclidinium may suppress a neural cholinergic growth dependency in pancreatic adenocarcinoma by antagonizing CHRM3 and disrupting downstream mitogenic signaling.",
+        "targets": [
+          "CHRM3",
+          "PLCβ-dependent G-protein signaling",
+          "ERK/MAPK pathway",
+          "YAP/TAZ transcriptional pathway"
+        ],
+        "primary_target": "CHRM3",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "restart",
+      "birth_pool": "hot",
+      "slot": 12,
+      "quality": 0.5625,
+      "energy": 0.4375,
+      "components": {
+        "task_fit": 0.5,
+        "mechanistic_coherence": 0.75,
+        "testability": 1.0,
+        "evidence_support": 0
+      },
+      "evidence_checks": [],
+      "scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 0
+      },
+      "raw_scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": null
+      },
+      "protocol_adjustments": [
+        {
+          "criterion": "evidence_support",
+          "original": null,
+          "normalized": 0,
+          "rule": "uncited_idea"
+        }
+      ],
+      "reasons": {
+        "task_fit": "Umeclidinium is an allowed drug and the proposal is explicitly directed at pancreatic adenocarcinoma, with a potentially subtype-specific CHRM3-high dependency. However, the supplied material does not establish that CHRM3 is a PAAD-specific dependency, is commonly active in PAAD, or is selectively actionable with umeclidinium.",
+        "mechanistic_coherence": "The proposed causal chain from CHRM3 antagonism through Gq/PLCβ, calcium/PKC, ERK, and YAP to proliferation and invasion is biologically coherent, and the CHRM3-high stratification is consistent with the stated mechanism. Important assumptions remain unverified, including tumor-cell CHRM3 expression and dependence, sufficient umeclidinium exposure at the tumor receptor, and whether downstream ERK/YAP activity is actually CHRM3-driven rather than maintained by other PAAD pathways.",
+        "testability": "The idea provides concrete comparisons between CHRM3-high and CHRM3-low PAAD models, pathway and phenotypic readouts, CHRM3 knockout, re-expression, downstream rescue, cholinergic stimulation, and explicit refuting observations. These experiments can distinguish CHRM3-mediated activity from nonspecific drug effects, although an unrelated tumor comparator and a pharmacologically matched inactive or alternative muscarinic control would strengthen the design.",
+        "evidence_support": "No support items were cited, so the supplied records provide no direct evidence supporting CHRM3 involvement in PAAD or umeclidinium activity in PAAD."
+      },
+      "strength": "The proposal has an unusually clear and falsifiable genetic-epistasis framework: CHRM3 dependence should predict preferential sensitivity, CHRM3 loss should eliminate additional drug activity, and downstream constitutive signaling should rescue the phenotype.",
+      "weakness": "The central cancer-specific premise is unsupported in the supplied evidence. None of the records directly implicates CHRM3 or cholinergic M3 signaling in pancreatic adenocarcinoma, and the proposal does not establish that umeclidinium can achieve relevant tumor-cell CHRM3 blockade or that its effects would not reflect off-target or nonspecific toxicity.",
+      "next_check": "First quantify CHRM3 RNA and protein, receptor-surface abundance, acetylcholine-induced calcium/PLCβ signaling, and basal ERK/YAP activity across a genetically diverse PAAD panel and patient-derived organoids. Then compare umeclidinium with CHRM3 knockout and an independent CHRM3 antagonist, include CHRM3-low PAAD and non-PAAD controls, and test whether drug concentrations producing effects are pharmacologically achievable and whether CHRM3 re-expression or downstream rescue restores growth."
+    }
+  },
+  "selected": "H0009",
+  "selection_rule": "highest quality in the complete EvoDiverse archive",
+  "valid_candidates": 10,
+  "distinct_choices": 4,
+  "submission": {
+    "task_id": "C020",
+    "candidate_id": "H0009",
+    "tcga": "PAAD",
+    "drug_id": "DC401",
+    "candidate_schema_version": 2,
+    "primary_target": "PTGS2",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "PTGS2",
+      "CLDN18",
+      "SLC7A11",
+      "Ferroptosis"
+    ],
+    "mechanism": "Bromfenac is hypothesized to inhibit PTGS2 and reduce prostaglandin-dependent adaptation to membrane lipid stress. In CLDN18.2-low or CLDN18.2-loss PAAD cells, CLDN18.2 deficiency is expected to reduce SLC7A11, limiting cystine uptake and glutathione-supported detoxification of lipid peroxides. The combined loss of SLC7A11 reserve and PTGS2-dependent adaptation should raise lipid ROS above the ferroptotic threshold, causing selective ferroptotic death.",
+    "prediction": "Compared with vehicle and CLDN18.2-high controls, bromfenac should produce greater PTGS2 pathway inhibition, lipid ROS accumulation, loss of viability, and ferroptosis-associated death in CLDN18.2-low or CLDN18.2-knockout PAAD models; ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should preferentially rescue these models. The hypothesis would be refuted if bromfenac shows no PTGS2 target engagement, has equal activity irrespective of CLDN18.2/SLC7A11 status, fails to increase lipid peroxidation, is not rescued by ferroptosis blockade or SLC7A11 restoration, or remains fully additive with PTGS2 genetic loss.",
+    "rationale": "Bromfenac is proposed here as a PTGS2 inhibitor, but the supplied records do not establish that bromfenac engages PTGS2 in PAAD or that PTGS2 inhibition causes ferroptosis; this drug-to-mechanism link is the key assumption to test rather than an established observation. The PAAD-specific vulnerability is supported by the finding that CLDN18.2 knockdown reduced SLC7A11, increased sensitivity to the ferroptosis inducer RSL3, and increased membrane lipid peroxidation. A separate PAAD study identifies lipid peroxidation and ferroptosis as experimentally relevant determinants of radioresistance through the GSTP1/ALOX5 axis, supporting the relevance of ferroptotic stress in this cancer without proving the bromfenac mechanism. Test the hypothesis in matched CLDN18.2-knockout, CLDN18.2-overexpressing, and control PAAD cells or organoids, using vehicle, bromfenac, and a pharmacologically distinct PTGS2 inhibitor while measuring prostaglandin production, PTGS2 target engagement, lipid ROS, viability, and ferroptosis markers. PTGS2 genetic loss should phenocopy or be non-additive with bromfenac, whereas ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should rescue the phenotype.",
+    "parents": [
+      "H0007",
+      "H0001"
+    ],
+    "operator": "refine",
+    "lineage": {
+      "birth_pool": "cold",
+      "slot": 9
+    },
+    "claimed_targets": [
+      "PTGS2",
+      "CLDN18",
+      "SLC7A11",
+      "Ferroptosis"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:42772182",
+        "claim": "This PAAD study supports the proposed lineage-state vulnerability by reporting that CLDN18.2 knockdown reduced SLC7A11, increased RSL3 sensitivity, and increased membrane lipid peroxidation.",
+        "quote": "CLDN18.2 targeting enhances chemotherapy sensitivity in pancreatic cancer cells and lung cancer organoids."
+      },
+      {
+        "source_id": "PMID:43239924",
+        "claim": "This study supports the relevance of lipid peroxidation and ferroptosis to pancreatic cancer stress resistance, while not establishing bromfenac or PTGS2 as the causal intervention.",
+        "quote": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Bromfenac Tests a CLDN18.2-Loss Ferroptosis Vulnerability in PAAD",
+      "SUMMARY": "Bromfenac may preferentially trigger ferroptotic death in CLDN18.2-low or CLDN18.2-loss pancreatic adenocarcinoma models whose reduced SLC7A11 expression limits lipid-peroxide detoxification.",
+      "HYPOTHESIS": "CLDN18.2-low or CLDN18.2-loss PAAD cells with reduced SLC7A11 will be more sensitive than CLDN18.2-high cells to bromfenac-mediated PTGS2 inhibition, if PTGS2-dependent prostaglandin signaling contributes to their residual lipid-stress adaptation. Bromfenac should therefore increase lipid peroxidation and ferroptotic death preferentially in the CLDN18.2-low state, with rescue by ferroptosis blockade or restoration of SLC7A11.",
+      "RATIONALE": "Bromfenac is proposed here as a PTGS2 inhibitor, but the supplied records do not establish that bromfenac engages PTGS2 in PAAD or that PTGS2 inhibition causes ferroptosis; this drug-to-mechanism link is the key assumption to test rather than an established observation. The PAAD-specific vulnerability is supported by the finding that CLDN18.2 knockdown reduced SLC7A11, increased sensitivity to the ferroptosis inducer RSL3, and increased membrane lipid peroxidation. A separate PAAD study identifies lipid peroxidation and ferroptosis as experimentally relevant determinants of radioresistance through the GSTP1/ALOX5 axis, supporting the relevance of ferroptotic stress in this cancer without proving the bromfenac mechanism. Test the hypothesis in matched CLDN18.2-knockout, CLDN18.2-overexpressing, and control PAAD cells or organoids, using vehicle, bromfenac, and a pharmacologically distinct PTGS2 inhibitor while measuring prostaglandin production, PTGS2 target engagement, lipid ROS, viability, and ferroptosis markers. PTGS2 genetic loss should phenocopy or be non-additive with bromfenac, whereas ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should rescue the phenotype.",
+      "FINAL DRUG": "bromfenac",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 8906,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1249,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 10155,
+        "attribution": {
+          "items": {
+            "msg_064aee56c8270423016b34bf956bb087d09ae448a0234715de": {
+              "input_tokens": 7439,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7439,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_064aee56c8270423016b34bf9f7c8c87d0b5902f4143d2a1a9": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 733,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 733
+                }
+              ]
+            },
+            "rs_064aee56c8270423016b34bf961ba087d0acd44115b1f45aff": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1465,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8906,
+        "completion_tokens": 1249
+      },
+      "status": "responded",
+      "prompt_hash": "826661c36fd74c06985c6e0e24cbb7eabf70fe9df071540ce742db84ce6cf856",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 24.312000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9736,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 634,
+        "output_tokens_details": {
+          "reasoning_tokens": 128
+        },
+        "total_tokens": 10370,
+        "attribution": {
+          "items": {
+            "msg_0373e0eac914ef01016b34bfadc4ac87d085b36db7d48f4cd2": {
+              "input_tokens": 8248,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8248,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0373e0eac914ef01016b34bfb09d3487d0ab1c76ff669bf40d": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 506,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 506
+                }
+              ]
+            },
+            "rs_0373e0eac914ef01016b34bfae387087d089bae20782748308": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 128
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9736,
+        "completion_tokens": 634
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 13.547000000020489,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 3,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 8909,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1730,
+        "output_tokens_details": {
+          "reasoning_tokens": 906
+        },
+        "total_tokens": 10639,
+        "attribution": {
+          "items": {
+            "msg_006103224de17460016b34bfbb704487d0a8b80ebc11aae663": {
+              "input_tokens": 7439,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7439,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_006103224de17460016b34bfcc8f2087d0b2f51f4f4e75cd2c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 824,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 824
+                }
+              ]
+            },
+            "rs_006103224de17460016b34bfbc249887d0b4f012065ac9bfe7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_006103224de17460016b34bfc5777087d0ae6f29d292c2f2e3": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 390
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1468,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8909,
+        "completion_tokens": 1730
+      },
+      "status": "responded",
+      "prompt_hash": "b60a7a3774c950147987d73e52156f2cdf9b1f12986d73f4889b42b111b2e5a9",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 33.171999999991385,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 4,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9793,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 891,
+        "output_tokens_details": {
+          "reasoning_tokens": 184
+        },
+        "total_tokens": 10684,
+        "attribution": {
+          "items": {
+            "msg_0d6149d459b45501016b34bfdc73f887d091b48367e7fa47ab": {
+              "input_tokens": 8305,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8305,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0d6149d459b45501016b34bfe0793487d0b414f803de08d5d0": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 707,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 707
+                }
+              ]
+            },
+            "rs_0d6149d459b45501016b34bfdd16d887d0acd42052f8766c6f": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 184
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9793,
+        "completion_tokens": 891
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 17.828000000008615,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 5,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 8986,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1299,
+        "output_tokens_details": {
+          "reasoning_tokens": 511
+        },
+        "total_tokens": 10285,
+        "attribution": {
+          "items": {
+            "msg_0ea681ba44e60a2b016b34bfee841887d0b34b5b690f6ff544": {
+              "input_tokens": 7519,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7519,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0ea681ba44e60a2b016b34bff84d5087d0b87b116c20fec90a": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 788,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 788
+                }
+              ]
+            },
+            "rs_0ea681ba44e60a2b016b34bfef038087d0abc6408575c0bb0e": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 511
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1465,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8986,
+        "completion_tokens": 1299
+      },
+      "status": "responded",
+      "prompt_hash": "826661c36fd74c06985c6e0e24cbb7eabf70fe9df071540ce742db84ce6cf856",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 25.265999999974156,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 6,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9751,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 889,
+        "output_tokens_details": {
+          "reasoning_tokens": 125
+        },
+        "total_tokens": 10640,
+        "attribution": {
+          "items": {
+            "msg_09a30d70b5799420016b34c007773087d08d5b9ffd80ef51f4": {
+              "input_tokens": 8263,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8263,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_09a30d70b5799420016b34c00a434487d08941a9932fbdfe2c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 764,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 764
+                }
+              ]
+            },
+            "rs_09a30d70b5799420016b34c007ec5c87d086ef59babafd0aba": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 125
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9751,
+        "completion_tokens": 889
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 17.51500000001397,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 7,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 8998,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1862,
+        "output_tokens_details": {
+          "reasoning_tokens": 813
+        },
+        "total_tokens": 10860,
+        "attribution": {
+          "items": {
+            "msg_04b47f331575a77c016b34c018fb0c87d0a7e0941cf5dac90e": {
+              "input_tokens": 7528,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7528,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_04b47f331575a77c016b34c028316887d0b240ed80921a4d09": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 1049,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 1049
+                }
+              ]
+            },
+            "rs_04b47f331575a77c016b34c0197cbc87d0aa34be6d44b9fd8b": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_04b47f331575a77c016b34c022cb4087d0bd363d255d74d325": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 297
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1468,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8998,
+        "completion_tokens": 1862
+      },
+      "status": "responded",
+      "prompt_hash": "b60a7a3774c950147987d73e52156f2cdf9b1f12986d73f4889b42b111b2e5a9",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 35.10999999998603,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 8,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 10053,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1183,
+        "output_tokens_details": {
+          "reasoning_tokens": 216
+        },
+        "total_tokens": 11236,
+        "attribution": {
+          "items": {
+            "msg_0bf6b29ac8a05b1c016b34c03c38f887d08e7f4b11e3be1a04": {
+              "input_tokens": 8565,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8565,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0bf6b29ac8a05b1c016b34c040cd8887d0b022ea7783cfd825": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 967,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 967
+                }
+              ]
+            },
+            "rs_0bf6b29ac8a05b1c016b34c03c9a7887d0ad2dbfeded07a72e": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 216
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10053,
+        "completion_tokens": 1183
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 22.89000000001397,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 9,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 10932,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1275,
+        "output_tokens_details": {
+          "reasoning_tokens": 434
+        },
+        "total_tokens": 12207,
+        "attribution": {
+          "items": {
+            "msg_09ab1697c4dada05016b34c05329f087d0a936138526d6957c": {
+              "input_tokens": 9390,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9390,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_09ab1697c4dada05016b34c05b86cc87d0931a094f157e9e62": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 841,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 841
+                }
+              ]
+            },
+            "rs_09ab1697c4dada05016b34c053a49c87d093ea9a6802a6dbd7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 434
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1540,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10932,
+        "completion_tokens": 1275
+      },
+      "status": "responded",
+      "prompt_hash": "52c4848efac21a721d6d5ff0f2f5a9ba20f8c76e16e02761ffc3648d289cfb8e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 24.703999999997905,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 10,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9826,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 828,
+        "output_tokens_details": {
+          "reasoning_tokens": 120
+        },
+        "total_tokens": 10654,
+        "attribution": {
+          "items": {
+            "msg_0254e4fe37ff9b8f016b34c06bb67087d0b3b3233719c701ab": {
+              "input_tokens": 8338,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8338,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0254e4fe37ff9b8f016b34c06e617c87d0b13e05944df43ddc": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 708,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 708
+                }
+              ]
+            },
+            "rs_0254e4fe37ff9b8f016b34c06c218487d08f172630e801006d": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 120
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9826,
+        "completion_tokens": 828
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 16.421000000002095,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 11,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 11603,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1316,
+        "output_tokens_details": {
+          "reasoning_tokens": 362
+        },
+        "total_tokens": 12919,
+        "attribution": {
+          "items": {
+            "msg_068f5f28fd24d6dd016b34c07c4c3887d0b1d0c340cc791cbc": {
+              "input_tokens": 10008,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 10008,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_068f5f28fd24d6dd016b34c083846887d0a9415528091bd36b": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 954,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 954
+                }
+              ]
+            },
+            "rs_068f5f28fd24d6dd016b34c07cf6b487d0959ccca704debfd1": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 362
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1593,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 11603,
+        "completion_tokens": 1316
+      },
+      "status": "responded",
+      "prompt_hash": "c030befc20072e8d9a9c5e71f55171513ec8d3464396df19e59354c8556acd26",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 25.562999999994645,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 12,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9953,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1174,
+        "output_tokens_details": {
+          "reasoning_tokens": 287
+        },
+        "total_tokens": 11127,
+        "attribution": {
+          "items": {
+            "msg_05629a4574d99ab0016b34c095fa8487d0a5858550781a45b1": {
+              "input_tokens": 8465,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8465,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_05629a4574d99ab0016b34c09bfe6c87d09b544b80e0628e20": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 887,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 887
+                }
+              ]
+            },
+            "rs_05629a4574d99ab0016b34c096bccc87d08baa9e632fccf9c5": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 287
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9953,
+        "completion_tokens": 1174
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 23.90600000001723,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 13,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 11322,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1372,
+        "output_tokens_details": {
+          "reasoning_tokens": 333
+        },
+        "total_tokens": 12694,
+        "attribution": {
+          "items": {
+            "msg_033d5f6d3b3e4178016b34c0add0e087d0b5e1db50df6f7d07": {
+              "input_tokens": 9780,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9780,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_033d5f6d3b3e4178016b34c0b4778c87d09a3d01e731d604ac": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 1039,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 1039
+                }
+              ]
+            },
+            "rs_033d5f6d3b3e4178016b34c0ae61f087d08d8a8108edc1e7a7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 333
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1540,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 11322,
+        "completion_tokens": 1372
+      },
+      "status": "responded",
+      "prompt_hash": "52c4848efac21a721d6d5ff0f2f5a9ba20f8c76e16e02761ffc3648d289cfb8e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 26.59399999998277,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 14,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 10024,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1231,
+        "output_tokens_details": {
+          "reasoning_tokens": 235
+        },
+        "total_tokens": 11255,
+        "attribution": {
+          "items": {
+            "msg_0b53df15113c51e2016b34c0c840f487d08a19afb377bc57a2": {
+              "input_tokens": 8536,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8536,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0b53df15113c51e2016b34c0cd06f887d09d63113ca3335bd2": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 996,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 996
+                }
+              ]
+            },
+            "rs_0b53df15113c51e2016b34c0c8b52c87d0ba8697fba3e580c7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 235
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10024,
+        "completion_tokens": 1231
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 23.796999999991385,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 15,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 11402,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1513,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 12915,
+        "attribution": {
+          "items": {
+            "msg_0dce6a5cf50af1f3016b34c0e04bd487d0a9313e1be0ae0003": {
+              "input_tokens": 9807,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9807,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0dce6a5cf50af1f3016b34c0ea13d887d09f2424c3cf83ef63": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 997,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 997
+                }
+              ]
+            },
+            "rs_0dce6a5cf50af1f3016b34c0e0b30487d0bd4d7a148b4fdf5b": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1593,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 11402,
+        "completion_tokens": 1513
+      },
+      "status": "responded",
+      "prompt_hash": "c030befc20072e8d9a9c5e71f55171513ec8d3464396df19e59354c8556acd26",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 29.078000000008615,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 16,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9971,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1134,
+        "output_tokens_details": {
+          "reasoning_tokens": 327
+        },
+        "total_tokens": 11105,
+        "attribution": {
+          "items": {
+            "msg_0ba701f678516aa5016b34c0fd2a6087d099d0f5450ad2b4fd": {
+              "input_tokens": 8483,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8483,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0ba701f678516aa5016b34c1037e1487d0b3e346dd4b40a9f0": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 807,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 807
+                }
+              ]
+            },
+            "rs_0ba701f678516aa5016b34c0fd845087d09ee69eceecae1619": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 327
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9971,
+        "completion_tokens": 1134
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 22.187000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 17,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 11288,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1334,
+        "output_tokens_details": {
+          "reasoning_tokens": 310
+        },
+        "total_tokens": 12622,
+        "attribution": {
+          "items": {
+            "msg_096c48c91ff7a9ba016b34c11362ac87d0b18225e7073c4fca": {
+              "input_tokens": 9746,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9746,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_096c48c91ff7a9ba016b34c1196ad887d0bb502855a53ce72b": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 1024,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 1024
+                }
+              ]
+            },
+            "rs_096c48c91ff7a9ba016b34c113c3e887d0913ebac97097b440": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 310
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1540,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 11288,
+        "completion_tokens": 1334
+      },
+      "status": "responded",
+      "prompt_hash": "52c4848efac21a721d6d5ff0f2f5a9ba20f8c76e16e02761ffc3648d289cfb8e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 25.60999999998603,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 18,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 10011,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1065,
+        "output_tokens_details": {
+          "reasoning_tokens": 239
+        },
+        "total_tokens": 11076,
+        "attribution": {
+          "items": {
+            "msg_03c17d4d123f87a9016b34c12cd4fc87d088198be77e587450": {
+              "input_tokens": 8523,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8523,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_03c17d4d123f87a9016b34c131a94487d0a046c0ebe54adf5a": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 826,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 826
+                }
+              ]
+            },
+            "rs_03c17d4d123f87a9016b34c12d44fc87d09a322773753ddc81": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 239
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10011,
+        "completion_tokens": 1065
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 20.76500000001397,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 19,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 11802,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 2206,
+        "output_tokens_details": {
+          "reasoning_tokens": 1235
+        },
+        "total_tokens": 14008,
+        "attribution": {
+          "items": {
+            "msg_0085f99aa617ca1f016b34c141e2f087d0bd680bd3ef0f04f7": {
+              "input_tokens": 10207,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 10207,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0085f99aa617ca1f016b34c15897f087d093729bdc80678acb": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 971,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 971
+                }
+              ]
+            },
+            "rs_0085f99aa617ca1f016b34c1424a6c87d0b6d7b9fdad2165e7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0085f99aa617ca1f016b34c14b98c487d09d0acba9507dd126": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 518
+            },
+            "rs_0085f99aa617ca1f016b34c154ebdc87d0a38eab0e1cab9457": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 201
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1593,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 11802,
+        "completion_tokens": 2206
+      },
+      "status": "responded",
+      "prompt_hash": "c030befc20072e8d9a9c5e71f55171513ec8d3464396df19e59354c8556acd26",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 41.469000000011874,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 20,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9971,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1232,
+        "output_tokens_details": {
+          "reasoning_tokens": 394
+        },
+        "total_tokens": 11203,
+        "attribution": {
+          "items": {
+            "msg_0bd7ee98beaa4a71016b34c16b48f087d0b10fbe368a5ea871": {
+              "input_tokens": 8483,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8483,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0bd7ee98beaa4a71016b34c172da9887d0a88745054186d4e6": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 838,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 838
+                }
+              ]
+            },
+            "rs_0bd7ee98beaa4a71016b34c16babfc87d0bdeb2988bb529c52": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 394
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9971,
+        "completion_tokens": 1232
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 23.92200000002049,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 21,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 11186,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1268,
+        "output_tokens_details": {
+          "reasoning_tokens": 258
+        },
+        "total_tokens": 12454,
+        "attribution": {
+          "items": {
+            "msg_050e3637dc7bc3e1016b34c183270487d08fdd3b449eb5f1be": {
+              "input_tokens": 9644,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9644,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_050e3637dc7bc3e1016b34c188455887d0a207f27e2807ffce": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 1010,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 1010
+                }
+              ]
+            },
+            "rs_050e3637dc7bc3e1016b34c183895887d0af31bbb3cec9f0b7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 258
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1540,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 11186,
+        "completion_tokens": 1268
+      },
+      "status": "responded",
+      "prompt_hash": "52c4848efac21a721d6d5ff0f2f5a9ba20f8c76e16e02761ffc3648d289cfb8e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 24.421999999991385,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 22,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9995,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1138,
+        "output_tokens_details": {
+          "reasoning_tokens": 195
+        },
+        "total_tokens": 11133,
+        "attribution": {
+          "items": {
+            "msg_0ad4ce12402c3c48016b34c19ba9ac87d0bb0a911e1ecb3ab2": {
+              "input_tokens": 8507,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8507,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0ad4ce12402c3c48016b34c19fd2a487d08ba4d3cc28322c53": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 943,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 943
+                }
+              ]
+            },
+            "rs_0ad4ce12402c3c48016b34c19c391487d09179f4f765b9a298": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 195
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9995,
+        "completion_tokens": 1138
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 22.39000000001397,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 23,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 9110,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1340,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 10450,
+        "attribution": {
+          "items": {
+            "msg_040b52889eed429f016b34c1b1dedc87d0826d4f62bc1497e7": {
+              "input_tokens": 7612,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7612,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_040b52889eed429f016b34c1bbdc1487d0b990eb0db86c20de": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 824,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 824
+                }
+              ]
+            },
+            "rs_040b52889eed429f016b34c1b27b3087d0ac86a0e882b2da3a": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1496,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9110,
+        "completion_tokens": 1340
+      },
+      "status": "responded",
+      "prompt_hash": "d1bf0833a62fbfa613e122cc2708cbc13f686f01448b5d1f81035e29996ee176",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 25.85999999998603,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 24,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 9817,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 743,
+        "output_tokens_details": {
+          "reasoning_tokens": 130
+        },
+        "total_tokens": 10560,
+        "attribution": {
+          "items": {
+            "msg_0487495bf1190b45016b34c1cbbd8c87d0b622483aff88a4d3": {
+              "input_tokens": 8329,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8329,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0487495bf1190b45016b34c1cec15c87d09617660f653b85f3": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 613,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 613
+                }
+              ]
+            },
+            "rs_0487495bf1190b45016b34c1cc534887d08aaf0f831db6ddce": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 130
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1486,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9817,
+        "completion_tokens": 743
+      },
+      "status": "responded",
+      "prompt_hash": "73d6962a9819c87b61dd69838f16e28695f125ae5248e95147d8eced33d7646b",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 15.280999999988126,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 243345,
+    "completion_tokens": 29906,
+    "total_tokens": 273251
+  },
+  "budget": {
+    "max_calls": 40,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "evodiverse",
+  "method_label": "EvoDiverse-inspired/card-search-controlled-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "review": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "task_id": "C020",
+  "method_details": {
+    "config": {
+      "slots": 12,
+      "capacity": 2,
+      "beta_cold": 6,
+      "beta_hot": 1,
+      "swap_every": 1,
+      "swap_pairs": 1,
+      "swap_window": 2,
+      "target_rate": 0.3,
+      "rate_tolerance": 0.1,
+      "restart_every": 4,
+      "xi": 1,
+      "mode": "mh",
+      "adaptive": true,
+      "seed": 42
+    },
+    "final_pools": {
+      "cold": [
+        "H0006",
+        "H0011"
+      ],
+      "hot": [
+        "H0012",
+        "H0009"
+      ]
+    },
+    "swaps": [
+      {
+        "epoch": 3,
+        "cold": "H0001",
+        "hot": "H0004",
+        "xi": 1,
+        "mh_probability": 1.0,
+        "threshold": 1.0,
+        "draw": 0.6962243226370528,
+        "accepted": true
+      },
+      {
+        "epoch": 4,
+        "cold": "H0004",
+        "hot": "H0001",
+        "xi": 1,
+        "mh_probability": 0.391605626676799,
+        "threshold": 0.391605626676799,
+        "draw": 0.3698771720502284,
+        "accepted": true
+      },
+      {
+        "epoch": 5,
+        "cold": "H0009",
+        "hot": "H0010",
+        "xi": 1.1,
+        "mh_probability": 0.5028315779709409,
+        "threshold": 0.5028315779709409,
+        "draw": 0.5988079495599287,
+        "accepted": false
+      },
+      {
+        "epoch": 6,
+        "cold": "H0009",
+        "hot": "H0006",
+        "xi": 1.2100000000000002,
+        "mh_probability": 0.6851448522064273,
+        "threshold": 0.6851448522064273,
+        "draw": 0.5766202090112468,
+        "accepted": true
+      }
+    ],
+    "attempts": [
+      {
+        "slot": 1,
+        "epoch": 1,
+        "pool": "cold",
+        "operator": "seed",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0001",
+        "quality": 0.5
+      },
+      {
+        "slot": 2,
+        "epoch": 1,
+        "pool": "hot",
+        "operator": "seed",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0002",
+        "quality": 0.6875
+      },
+      {
+        "slot": 3,
+        "epoch": 2,
+        "pool": "cold",
+        "operator": "seed",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0003",
+        "quality": 0.5625
+      },
+      {
+        "slot": 4,
+        "epoch": 2,
+        "pool": "hot",
+        "operator": "seed",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0004",
+        "quality": 0.6875
+      },
+      {
+        "slot": 5,
+        "epoch": 3,
+        "pool": "cold",
+        "operator": "refine",
+        "parents": [
+          "H0003",
+          "H0001"
+        ],
+        "status": "invalid",
+        "error": "'scores'"
+      },
+      {
+        "slot": 6,
+        "epoch": 3,
+        "pool": "hot",
+        "operator": "recombine",
+        "parents": [
+          "H0002",
+          "H0004"
+        ],
+        "status": "scored",
+        "candidate_id": "H0006",
+        "quality": 0.6875
+      },
+      {
+        "slot": 7,
+        "epoch": 4,
+        "pool": "cold",
+        "operator": "refine",
+        "parents": [
+          "H0003",
+          "H0004"
+        ],
+        "status": "scored",
+        "candidate_id": "H0007",
+        "quality": 0.6875
+      },
+      {
+        "slot": 8,
+        "epoch": 4,
+        "pool": "hot",
+        "operator": "recombine",
+        "parents": [
+          "H0006",
+          "H0001"
+        ],
+        "status": "invalid",
+        "error": "'scores'"
+      },
+      {
+        "slot": 9,
+        "epoch": 5,
+        "pool": "cold",
+        "operator": "refine",
+        "parents": [
+          "H0007",
+          "H0001"
+        ],
+        "status": "scored",
+        "candidate_id": "H0009",
+        "quality": 0.75
+      },
+      {
+        "slot": 10,
+        "epoch": 5,
+        "pool": "hot",
+        "operator": "recombine",
+        "parents": [
+          "H0004",
+          "H0006"
+        ],
+        "status": "scored",
+        "candidate_id": "H0010",
+        "quality": 0.625
+      },
+      {
+        "slot": 11,
+        "epoch": 6,
+        "pool": "cold",
+        "operator": "refine",
+        "parents": [
+          "H0009",
+          "H0001"
+        ],
+        "status": "scored",
+        "candidate_id": "H0011",
+        "quality": 0.6875
+      },
+      {
+        "slot": 12,
+        "epoch": 6,
+        "pool": "hot",
+        "operator": "restart",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0012",
+        "quality": 0.5625
+      }
+    ],
+    "shortlist": [
+      "H0009",
+      "H0002",
+      "H0004",
+      "H0006",
+      "H0007"
+    ],
+    "xi_final": 1.3310000000000004
+  },
+  "elapsed_seconds": 581.625,
+  "usage_summary": {
+    "prompt_tokens": 243345,
+    "completion_tokens": 29906,
+    "total_tokens": 273251,
+    "api_calls": 24,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "generation": {
+        "api_calls": 12,
+        "prompt_tokens": 124444,
+        "completion_tokens": 17764,
+        "total_tokens": 142208
+      },
+      "review": {
+        "api_calls": 12,
+        "prompt_tokens": 118901,
+        "completion_tokens": 12142,
+        "total_tokens": 131043
+      }
+    },
+    "elapsed_seconds": 581.625,
+    "successful_candidates": 10,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

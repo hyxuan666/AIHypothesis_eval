@@ -1,0 +1,16 @@
+{
+  "policy": "deterministic_structure_only_repair_from_original_response",
+  "source_call_id": 10,
+  "model_repair_call_id": 11,
+  "reason": "Model format repair preserved all numeric scores but paraphrased reasons; final judgment uses untouched scientific content from the original nested response.",
+  "scores_unchanged": true,
+  "additional_api_calls": 0,
+  "normalization_rules": [
+    "unwrap_nested_score_dimensions_and_metadata"
+  ],
+  "validator_source_sha256": "faa75db5ed8558cc1f0ebf4537ddea2f3d4413a367385d9970a35e98894d4e96",
+  "candidate_id": "H0012",
+  "final_scientific_content_hash": "188d8cf43c143283fc5be100e1ddb46a389f707ebfb9bd78b73595f9cf36fbee",
+  "blind_key_rows_updated": 0,
+  "initial_judgments_backup": "HypoEvolve/results/mechanism-pilot-20261230/audit/llm_judgments_before_structure_audit.jsonl"
+}

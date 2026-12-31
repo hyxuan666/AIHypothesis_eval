@@ -1,0 +1,26 @@
+{
+  "search_model": "gpt-5.6-luna",
+  "evaluator_model": "gpt-6-sol",
+  "old_frozen_candidates": 81,
+  "new_expected_candidates": 50,
+  "new_max_candidates": 58,
+  "new_runs": 10,
+  "search_expected_calls": 126,
+  "search_algorithm_upper_calls": 150,
+  "search_hard_call_cap": 400,
+  "search_estimated_tokens": 1201665,
+  "search_estimated_token_range": [
+    841166,
+    1802498
+  ],
+  "posthoc_expected_calls": 131,
+  "posthoc_hard_call_cap": 278,
+  "posthoc_estimated_token_range": [
+    1382857,
+    3622118
+  ],
+  "per_search_completion_cap": 8192,
+  "per_evaluation_completion_cap": 4096,
+  "usd": "unavailable",
+  "note": "Token ranges are estimates. Call and per-request output caps do not cap total input+output tokens. No prices supplied. No PubMed requests."
+}

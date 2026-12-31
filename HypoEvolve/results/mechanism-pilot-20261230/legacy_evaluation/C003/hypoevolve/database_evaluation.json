@@ -1,0 +1,78 @@
+{
+  "task_id": "C003",
+  "method": "hypoevolve",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "execution_mode": "live",
+  "selected": "H0004",
+  "answer_hash": "d0f05b0fb3553830815eb0b6ac3d20069cad9d905741b610d4f32fae3c7da297",
+  "score_file_hash": "1024e57c4a105fca07f1a3ba8e74e77a7c2ec227f9410e2a30e0bde80e5f3cc6",
+  "metrics": {
+    "depmap_selectivity": {
+      "selected": 0.00380580872297287,
+      "pool_best": 0.00380580872297287,
+      "selection_loss": 0.0,
+      "scorable_candidates": 7,
+      "valid_candidates": 7,
+      "random_mean_among_scorable": -0.009074308510337557,
+      "random_expectation": -0.009074308510337557
+    },
+    "ot_direct": {
+      "selected": 0.05469574742336413,
+      "pool_best": 0.05469574742336413,
+      "selection_loss": 0.0,
+      "scorable_candidates": 5,
+      "valid_candidates": 7,
+      "random_mean_among_scorable": 0.036316527212276864,
+      "random_expectation": null
+    },
+    "ot_indirect": {
+      "selected": 0.09594622228143271,
+      "pool_best": 0.18723259737869588,
+      "selection_loss": 0.09128637509726317,
+      "scorable_candidates": 5,
+      "valid_candidates": 7,
+      "random_mean_among_scorable": 0.09673721210203161,
+      "random_expectation": null
+    }
+  },
+  "candidate_scores": {
+    "H0001": {
+      "depmap_selectivity": -0.0387292318046093,
+      "ot_direct": null,
+      "ot_indirect": null
+    },
+    "H0002": {
+      "depmap_selectivity": 0.00380580872297287,
+      "ot_direct": 0.05469574742336413,
+      "ot_indirect": 0.09594622228143271
+    },
+    "H0003": {
+      "depmap_selectivity": -0.00519074872136116,
+      "ot_direct": null,
+      "ot_indirect": null
+    },
+    "H0004": {
+      "depmap_selectivity": 0.00380580872297287,
+      "ot_direct": 0.05469574742336413,
+      "ot_indirect": 0.09594622228143271
+    },
+    "H0005": {
+      "depmap_selectivity": 0.00380580872297287,
+      "ot_direct": 0.05469574742336413,
+      "ot_indirect": 0.09594622228143271
+    },
+    "H0006": {
+      "depmap_selectivity": -0.01474430039525032,
+      "ot_direct": 0.008880597504127868,
+      "ot_indirect": 0.18723259737869588
+    },
+    "H0007": {
+      "depmap_selectivity": -0.01627330482006073,
+      "ot_direct": 0.008614796287164042,
+      "ot_indirect": 0.008614796287164042
+    }
+  },
+  "same_pool_direct": null,
+  "score_direction": "higher is better for all three frozen metrics; missing is null"
+}

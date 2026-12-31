@@ -1,0 +1,285 @@
+{
+  "archive": {},
+  "selected": null,
+  "selection_rule": null,
+  "valid_candidates": 0,
+  "distinct_choices": 0,
+  "submission": null,
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "moose:screen",
+      "usage": {
+        "input_tokens": 10927,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 353,
+        "output_tokens_details": {
+          "reasoning_tokens": 207
+        },
+        "total_tokens": 11280,
+        "attribution": {
+          "items": {
+            "msg_014a37cde780f077016b3396e09f3887d09ea30133ae889221": {
+              "input_tokens": 9774,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9774,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_014a37cde780f077016b3396e4f1e887d0b168deec96d6f012": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 146,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 146
+                }
+              ]
+            },
+            "rs_014a37cde780f077016b3396e11c6087d09098255f58829617": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 207
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1151,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10927,
+        "completion_tokens": 353
+      },
+      "status": "responded",
+      "prompt_hash": "1822b4b75296dcaac5fdea0e28b18bee466e67cfbc09bbb5ab27a4e0c11e6f4e",
+      "model_role": "screening",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 8.718999999997322,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "moose:screen",
+      "usage": {
+        "input_tokens": 10881,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 206,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 11087,
+        "attribution": {
+          "items": {
+            "msg_049f8205e7f89782016b3396e969e487d0824c7d0cb3c97571": {
+              "input_tokens": 9728,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9728,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_049f8205e7f89782016b3396e9f5a087d0b290f789878cc274": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 206,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 206
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1151,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10881,
+        "completion_tokens": 206
+      },
+      "status": "responded",
+      "prompt_hash": "1822b4b75296dcaac5fdea0e28b18bee466e67cfbc09bbb5ab27a4e0c11e6f4e",
+      "model_role": "screening",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 5.827999999994063,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 21808,
+    "completion_tokens": 559,
+    "total_tokens": 22367
+  },
+  "budget": {
+    "max_calls": 128,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "moose_chem",
+  "method_label": "MOOSE-Chem/frozen-evidence-adaptation-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "screening": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "generation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "feedback": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "evaluation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "failed",
+  "error": "ValueError: Invalid inspiration screening selection",
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "task_id": "C020",
+  "method_details": null,
+  "elapsed_seconds": 14.546999999991385
+}

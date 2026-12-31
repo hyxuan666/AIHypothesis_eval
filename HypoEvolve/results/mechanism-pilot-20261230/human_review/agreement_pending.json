@@ -1,0 +1,91 @@
+{
+  "status": "awaiting_human_scores",
+  "interpretation": "exploratory; no population-level validation claim",
+  "raters": [],
+  "dimensions": {
+    "drug_target_grounding": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    },
+    "target_pathway_coherence": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    },
+    "pathway_cancer_relevance": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    },
+    "causal_reasoning_discipline": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    },
+    "testability_falsifiability": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    },
+    "evidence_support": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    },
+    "conditional_scientific_value": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    },
+    "experimental_feasibility": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    },
+    "mechanism_quality_mean": {
+      "llm_vs_human_mean": {
+        "n": 0,
+        "spearman": null,
+        "mae": null,
+        "quadratic_weighted_kappa": null
+      },
+      "inter_rater": {}
+    }
+  },
+  "large_disagreements": [],
+  "merged_ratings": {},
+  "kappa_note": "Quadratic weights on the common 0–5 scale; half-point human averages are retained, not rounded. Undefined constant-score statistics are null."
+}

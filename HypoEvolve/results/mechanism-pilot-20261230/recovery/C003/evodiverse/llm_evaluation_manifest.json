@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "prompt_version": "hypoevolve-posthoc-mechanism-v1",
+  "prompt_hash": "faeb1b5696d7b7f9a3938601258d582dd7e38dc954702d3e0c7f2f8909d4859c",
+  "request_hash": "14d61cf2f535ff85ca063ccd0afed0b988d628fb4b1f62d73e5fe9e7afcc0678",
+  "request_settings": {
+    "api": "responses",
+    "model": "gpt-6-sol",
+    "known_training_cutoff": null,
+    "training_cutoff_source": null,
+    "temperature": 0,
+    "max_completion_tokens": 4096,
+    "token_parameter": "max_completion_tokens",
+    "json_mode": true,
+    "timeout_seconds": 180,
+    "extra_body": {},
+    "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+    "authentication_configured": true
+  },
+  "source": {
+    "files": {
+      "inputs.json": "3e76723e94f132a02945085e7329b350b09a3ae3fae501fec4bb46c8a40f8093",
+      "candidates.jsonl": "94329352281899a1eaefc2488414481fc86c08f870b490acada5662723642b6c",
+      "selection.json": "84bab79c06aeae952d2ed0c9f719c3db23605eaf8449193f0944876290acdada",
+      "result.json": "12964d8a8cff638e1fc2a4a95d2f294f412e590107a63a5098381ee615c1239d"
+    },
+    "pool_hash": "b5025fd6b0ca7ce09b29f79bb2f0764b2839cbbd2f87d7d1a4457165e8b4238e",
+    "public_context_hash": "5f04b0b2074a6dabc8df2292e6061b5eb5dde81f78323cbbd95bfca99cf2802f",
+    "scientific_content_hash": "61fc60b6ae63bed97ff26b29699877f0b7ad36975a6cd94d26c5d90c787944ea",
+    "legacy_hash_limitation": false
+  },
+  "execution_mode": "live",
+  "scope": "all",
+  "source_files": {
+    "HypoEvolve.code.llm_evaluate": "d130b8158a8ec7a4cea8398158b84432a34dd1a831ec7d04887551ad1841a540",
+    "HypoEvolve.code.frozen": "0a666de3d24cbcb1cec8bf833f6c93e9e3218f5325c4283ef58e85f776c0e1e8",
+    "shared.experiments.models": "3204645a4c81bc20cce6724eb4cdcdcf19eeaee384f55dc147f8efe86bcf3f06",
+    "shared.experiments.client": "b0770968893dacf18709758f34e4fb241328379eac19f383808a4c4f5d915526",
+    "shared.experiments.costs": "c64ce00ff988bcbba2c14857d37c8dafbfc06fdccfe70ce181d036d64d6bc4da"
+  }
+}

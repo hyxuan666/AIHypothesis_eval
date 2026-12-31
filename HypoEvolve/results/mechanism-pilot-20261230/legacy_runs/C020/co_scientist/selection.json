@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "method": "co_scientist",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "selected": "H0005",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0005",
+    "tcga": "PAAD",
+    "drug_id": "DC676",
+    "claimed_targets": [
+      "CHRM3",
+      "muscarinic receptor signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Testing CHRM3 dependence in pancreatic adenocarcinoma",
+      "SUMMARY": "Test whether clidinium suppresses growth preferentially in pancreatic adenocarcinoma models with functional CHRM3 signaling.",
+      "HYPOTHESIS": "In a subset of pancreatic adenocarcinomas with functional CHRM3 signaling, clidinium-mediated muscarinic receptor blockade will reduce receptor-proximal signaling and tumor-cell growth. This effect should depend on CHRM3: CHRM3 loss should diminish clidinium’s additional effect, while an appropriate downstream signaling rescue should restore growth.",
+      "RATIONALE": "Clidinium is an antimuscarinic drug, making CHRM3 a plausible proposed target, but the supplied records do not establish clidinium engagement, CHRM3 activity, or CHRM3 dependence in PAAD. The cancer-specific dependency is therefore an assumption to test, not an established premise. Compare CHRM3-signaling-active PAAD models with CHRM3-low models and nonmalignant pancreatic controls, using vehicle controls; verify CHRM3 protein and receptor-proximal target engagement, and assess growth separately from nonspecific toxicity at relevant exposures. CHRM3 knockdown or knockout, followed by re-expression or an appropriate downstream rescue, tests whether any growth effect is on-mechanism. Absence of target engagement, preferential activity in signaling-active models, or genetic/rescue linkage would argue against the hypothesis.",
+      "FINAL DRUG": "clidinium",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "166354d5522586abb60f04bf73d88db5c2f5499fb05385d2dceeffcbf77fd3b1",
+  "answer_hash": "9b7f55491975e42cc8e0e1941b79fcaea7aa03650dcb90dbfeb78dc28655bfdd"
+}

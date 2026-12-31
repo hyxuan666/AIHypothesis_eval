@@ -1,0 +1,250 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Clascoterone blockade of androgen-receptor dependence in luminal androgen-receptor triple-negative breast cancer",
+        "idea": "In AR-high, ER/PR/HER2-negative breast carcinoma, clascoterone antagonizes androgen receptor (AR) transcriptional activity, reducing expression of AR-dependent survival and proliferation genes and thereby inhibiting tumor growth. AR-low breast carcinoma and AR-driven tumors rendered AR-independent should be relatively resistant, making AR activity a predictive biomarker.",
+        "mechanism": "Clascoterone directly antagonizes AR, preventing androgen-dependent AR activation and transcriptional engagement at androgen-response elements. In AR-high/LAR breast carcinoma, this should reduce AR-regulated survival and cell-cycle transcription, producing growth arrest or apoptosis; AR-low tumors should be less affected. Loss of response after AR knockdown, or restoration after an AR activity rescue construct, would help distinguish AR dependence from nonspecific drug effects.",
+        "principle": "Clascoterone directly antagonizes AR, preventing androgen-dependent AR activation and transcriptional engagement at androgen-response elements. In AR-high/LAR breast carcinoma, this should reduce AR-regulated survival and cell-cycle transcription, producing growth arrest or apoptosis; AR-low tumors should be less affected. Loss of response after AR knockdown, or restoration after an AR activity rescue construct, would help distinguish AR dependence from nonspecific drug effects.",
+        "rationale": "Clascoterone is an androgen-receptor antagonist, so AR is the direct target rather than a downstream pathway. The proposed mechanism focuses on a biologically defined BRCA subgroup—luminal androgen-receptor triple-negative breast cancer—rather than generic cytotoxicity: AR signaling is hypothesized to function as a lineage-associated dependency in these tumors. The supplied TNBC review emphasizes molecular heterogeneity, pathway redundancy, and the need for biomarker-guided therapeutic strategies, while the AP1S1 study illustrates that TNBC-specific vulnerabilities can be evaluated in cell models and patient-derived organoids. This hypothesis can be tested by comparing clascoterone-treated AR-high/LAR and AR-low TNBC cell lines, measuring AR target-gene suppression, proliferation, apoptosis, and organoid growth, and using AR knockdown or constitutively active AR rescue to establish on-target causality. A key assumption is that clascoterone reaches sufficient exposure in the experimental model; systemic pharmacology and tumor delivery would require separate evaluation.",
+        "prediction": "Compared with AR-low TNBC and nonmalignant mammary epithelial controls, AR-high/LAR TNBC models should show greater clascoterone-induced reduction of AR target genes, viability, and organoid expansion, with effects correlating with an AR transcriptional score. The hypothesis would be refuted if clascoterone inhibits AR-high and AR-low models equally without suppressing AR target genes, or if genetic AR depletion fails to phenocopy and modulate the drug response.",
+        "choice": "clascoterone",
+        "support": [
+          {
+            "source_id": "PMID:43238197",
+            "claim": "This review supports the clinical and biological heterogeneity of TNBC and the importance of biomarker-guided therapeutic strategies, providing context for testing an AR-defined TNBC subgroup.",
+            "quote": "Targeting Kinase Signaling in Triple-Negative Breast Cancer and TNBC Brain Metastases: From Molecular Mechanisms to Precision Therapeutics."
+          },
+          {
+            "source_id": "PMID:43033554",
+            "claim": "This study supports evaluating subtype-specific TNBC vulnerabilities using mechanistic assays and patient-derived organoids, although it does not establish AR dependence or clascoterone activity.",
+            "quote": "Targeting AP1S1 modulates the unfolded protein response and cell cycle and sensitizes triple-negative breast cancer to erlotinib."
+          }
+        ],
+        "summary": "Clascoterone may selectively inhibit androgen-receptor-driven growth in the luminal androgen-receptor subset of breast invasive carcinoma, particularly triple-negative tumors with high AR activity.",
+        "targets": [
+          "AR",
+          "androgen receptor transcriptional program"
+        ],
+        "primary_target": "AR",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed"
+    }
+  },
+  "selected": "H0001",
+  "selection_rule": "single independent proposal",
+  "valid_candidates": 1,
+  "distinct_choices": 1,
+  "submission": {
+    "task_id": "C003",
+    "candidate_id": "H0001",
+    "tcga": "BRCA",
+    "drug_id": "DC5410",
+    "candidate_schema_version": 2,
+    "primary_target": "AR",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "AR",
+      "androgen receptor transcriptional program"
+    ],
+    "mechanism": "Clascoterone directly antagonizes AR, preventing androgen-dependent AR activation and transcriptional engagement at androgen-response elements. In AR-high/LAR breast carcinoma, this should reduce AR-regulated survival and cell-cycle transcription, producing growth arrest or apoptosis; AR-low tumors should be less affected. Loss of response after AR knockdown, or restoration after an AR activity rescue construct, would help distinguish AR dependence from nonspecific drug effects.",
+    "prediction": "Compared with AR-low TNBC and nonmalignant mammary epithelial controls, AR-high/LAR TNBC models should show greater clascoterone-induced reduction of AR target genes, viability, and organoid expansion, with effects correlating with an AR transcriptional score. The hypothesis would be refuted if clascoterone inhibits AR-high and AR-low models equally without suppressing AR target genes, or if genetic AR depletion fails to phenocopy and modulate the drug response.",
+    "rationale": "Clascoterone is an androgen-receptor antagonist, so AR is the direct target rather than a downstream pathway. The proposed mechanism focuses on a biologically defined BRCA subgroup—luminal androgen-receptor triple-negative breast cancer—rather than generic cytotoxicity: AR signaling is hypothesized to function as a lineage-associated dependency in these tumors. The supplied TNBC review emphasizes molecular heterogeneity, pathway redundancy, and the need for biomarker-guided therapeutic strategies, while the AP1S1 study illustrates that TNBC-specific vulnerabilities can be evaluated in cell models and patient-derived organoids. This hypothesis can be tested by comparing clascoterone-treated AR-high/LAR and AR-low TNBC cell lines, measuring AR target-gene suppression, proliferation, apoptosis, and organoid growth, and using AR knockdown or constitutively active AR rescue to establish on-target causality. A key assumption is that clascoterone reaches sufficient exposure in the experimental model; systemic pharmacology and tumor delivery would require separate evaluation.",
+    "parents": [],
+    "operator": "seed",
+    "claimed_targets": [
+      "AR",
+      "androgen receptor transcriptional program"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43238197",
+        "claim": "This review supports the clinical and biological heterogeneity of TNBC and the importance of biomarker-guided therapeutic strategies, providing context for testing an AR-defined TNBC subgroup.",
+        "quote": "Targeting Kinase Signaling in Triple-Negative Breast Cancer and TNBC Brain Metastases: From Molecular Mechanisms to Precision Therapeutics."
+      },
+      {
+        "source_id": "PMID:43033554",
+        "claim": "This study supports evaluating subtype-specific TNBC vulnerabilities using mechanistic assays and patient-derived organoids, although it does not establish AR dependence or clascoterone activity.",
+        "quote": "Targeting AP1S1 modulates the unfolded protein response and cell cycle and sensitizes triple-negative breast cancer to erlotinib."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Clascoterone blockade of androgen-receptor dependence in luminal androgen-receptor triple-negative breast cancer",
+      "SUMMARY": "Clascoterone may selectively inhibit androgen-receptor-driven growth in the luminal androgen-receptor subset of breast invasive carcinoma, particularly triple-negative tumors with high AR activity.",
+      "HYPOTHESIS": "In AR-high, ER/PR/HER2-negative breast carcinoma, clascoterone antagonizes androgen receptor (AR) transcriptional activity, reducing expression of AR-dependent survival and proliferation genes and thereby inhibiting tumor growth. AR-low breast carcinoma and AR-driven tumors rendered AR-independent should be relatively resistant, making AR activity a predictive biomarker.",
+      "RATIONALE": "Clascoterone is an androgen-receptor antagonist, so AR is the direct target rather than a downstream pathway. The proposed mechanism focuses on a biologically defined BRCA subgroup—luminal androgen-receptor triple-negative breast cancer—rather than generic cytotoxicity: AR signaling is hypothesized to function as a lineage-associated dependency in these tumors. The supplied TNBC review emphasizes molecular heterogeneity, pathway redundancy, and the need for biomarker-guided therapeutic strategies, while the AP1S1 study illustrates that TNBC-specific vulnerabilities can be evaluated in cell models and patient-derived organoids. This hypothesis can be tested by comparing clascoterone-treated AR-high/LAR and AR-low TNBC cell lines, measuring AR target-gene suppression, proliferation, apoptosis, and organoid growth, and using AR knockdown or constitutively active AR rescue to establish on-target causality. A key assumption is that clascoterone reaches sufficient exposure in the experimental model; systemic pharmacology and tumor delivery would require separate evaluation.",
+      "FINAL DRUG": "clascoterone",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 7503,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1315,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 8818,
+        "attribution": {
+          "items": {
+            "msg_0b6b310661960735016b34ba9bdfb087d0907e9fef5c3b4396": {
+              "input_tokens": 6045,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6045,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0b6b310661960735016b34baa5c5d487d0b47265e309a50e05": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 799,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 799
+                }
+              ]
+            },
+            "rs_0b6b310661960735016b34ba9c64dc87d09929297acbd7a325": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1456,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7503,
+        "completion_tokens": 1315
+      },
+      "status": "responded",
+      "prompt_hash": "b8d708a07ef1df86503c03a53de36aff9f30baf3e542151f4529aed7857dc6e4",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 25.28100000001723,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 7503,
+    "completion_tokens": 1315,
+    "total_tokens": 8818
+  },
+  "budget": {
+    "max_calls": 40,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "direct",
+  "method_label": "Direct/controlled-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "4609661994e3786acc2dd7e78c579dc2b617d8530701ba6d7c3d8ad722e30e04",
+  "task_id": "C003",
+  "method_details": {
+    "config": {}
+  },
+  "elapsed_seconds": 25.28100000001723,
+  "usage_summary": {
+    "prompt_tokens": 7503,
+    "completion_tokens": 1315,
+    "total_tokens": 8818,
+    "api_calls": 1,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "generation": {
+        "api_calls": 1,
+        "prompt_tokens": 7503,
+        "completion_tokens": 1315,
+        "total_tokens": 8818
+      }
+    },
+    "elapsed_seconds": 25.28100000001723,
+    "successful_candidates": 1,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

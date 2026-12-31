@@ -1,0 +1,531 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Test muscarinic blockade against cholinergic growth signaling in pancreatic adenocarcinoma",
+        "idea": "In CHRM3-high pancreatic adenocarcinoma models, umeclidinium will reduce muscarinic-receptor signaling and impair tumor-cell growth. The effect will be greater than in CHRM3-low models and will be weakened by CHRM3 loss or restoration of downstream signaling.",
+        "mechanism": "Umeclidinium antagonizes muscarinic receptors, including the proposed tumor-relevant receptor CHRM3; reduced CHRM3 signaling would then decrease growth-supporting signaling in CHRM3-dependent PAAD cells. The proposed PAAD dependency and its contribution to drug response remain to be tested.",
+        "principle": "Umeclidinium antagonizes muscarinic receptors, including the proposed tumor-relevant receptor CHRM3; reduced CHRM3 signaling would then decrease growth-supporting signaling in CHRM3-dependent PAAD cells. The proposed PAAD dependency and its contribution to drug response remain to be tested.",
+        "rationale": "Umeclidinium is an approved muscarinic-receptor antagonist; its proposed connection to pancreatic adenocarcinoma is inhibition of a tumor-cell cholinergic signaling dependency, rather than nonspecific cytotoxicity. This cancer-specific rationale is a hypothesis, not established by the supplied literature records, which do not directly establish CHRM3 as a PAAD dependency or test umeclidinium in PAAD. Test it in CHRM3-high and CHRM3-low PAAD cell models and patient-derived organoids, measuring receptor-proximal signaling and growth alongside viability controls. A selective response in CHRM3-high models, reduced by CHRM3 knockout and restored by CHRM3 re-expression, would support the mechanism; comparable effects in CHRM3-low or CHRM3-null models, or no target-engagement-linked growth effect, would refute it.",
+        "prediction": "Compared with vehicle-treated CHRM3-high PAAD cells or organoids, umeclidinium-treated CHRM3-high models will show reduced muscarinic pathway readouts and growth, with a smaller effect in CHRM3-low models. CHRM3 knockout should diminish the drug-associated difference, while CHRM3 re-expression should restore it; comparable growth suppression in CHRM3-null and CHRM3-high models, or growth inhibition without pathway modulation, would refute the proposed mechanism.",
+        "choice": "umeclidinium",
+        "support": [],
+        "summary": "Umeclidinium may suppress growth in a subset of pancreatic adenocarcinomas by blocking tumor-cell muscarinic signaling, with sensitivity expected to track CHRM3 expression.",
+        "targets": [
+          "CHRM3",
+          "muscarinic receptor signaling"
+        ]
+      },
+      "parents": [],
+      "operator": "bioverge_revise",
+      "assessment": {
+        "candidate_id": "H0001",
+        "is_new": true,
+        "score": 46,
+        "feedback": "No supplied source makes the same umeclidinium–CHRM3–PAAD repurposing claim, so this is new only relative to the frozen corpus. The proposal is notably testable: it specifies CHRM3-high versus -low models, pathway and growth readouts, knockout and re-expression controls, and observations that would refute the mechanism. Its central weakness is evidence, not experimental design: the rationale explicitly acknowledges that the supplied records do not establish CHRM3 as a PAAD dependency or test umeclidinium in PAAD. Thus the cancer-specific premise remains unsupported, and the records provide no target-coverage or potency evidence showing that umeclidinium’s antagonism of CHRM3 is sufficient at relevant exposures. The hypothesis would be stronger if supported by PAAD-specific evidence of CHRM3 expression and functional dependency, and by pharmacologic target-engagement data at achievable concentrations; absent those, this is a plausible but speculative proposal rather than a well-supported cancer-selective hypothesis."
+      }
+    },
+    "H0002": {
+      "candidate_id": "H0002",
+      "idea": {
+        "title": "Test umeclidinium in CHRM3-dependent pancreatic adenocarcinoma",
+        "idea": "In pancreatic adenocarcinoma models with functional CHRM3-dependent signaling, umeclidinium will reduce receptor-proximal signaling and tumor-cell growth at concentrations that achieve CHRM3 target engagement. The effect will be greater in CHRM3-high, functionally dependent models than in CHRM3-low models, and CHRM3 loss will diminish the response while CHRM3 re-expression restores it.",
+        "mechanism": "Umeclidinium antagonizes muscarinic receptors; if CHRM3 is expressed and functionally supports growth in a PAAD subset, CHRM3 antagonism should reduce receptor-proximal signaling, thereby decreasing growth in dependent tumor cells. This proposed PAAD dependency and the adequacy of umeclidinium exposure for CHRM3 engagement remain unestablished and must be tested.",
+        "principle": "Umeclidinium antagonizes muscarinic receptors; if CHRM3 is expressed and functionally supports growth in a PAAD subset, CHRM3 antagonism should reduce receptor-proximal signaling, thereby decreasing growth in dependent tumor cells. This proposed PAAD dependency and the adequacy of umeclidinium exposure for CHRM3 engagement remain unestablished and must be tested.",
+        "rationale": "Umeclidinium is an approved muscarinic-receptor antagonist, making CHRM3 antagonism a plausible intervention, but the supplied records do not establish CHRM3 expression or functional dependency in PAAD, nor do they provide umeclidinium-specific potency or target-engagement data. Therefore, cancer selectivity and achievable exposure are explicit assumptions to test, not established premises. First establish CHRM3 expression and functional signaling in PAAD cell models and patient-derived organoids, then measure umeclidinium concentration-response curves alongside receptor-proximal pathway readouts and growth/viability. Include CHRM3-low models, CHRM3 knockout and re-expression controls, and verify target engagement at the tested concentrations. Relative to vehicle, a target-engagement-linked growth reduction enriched in CHRM3-high dependent models, lost after CHRM3 knockout and restored by re-expression, would support the hypothesis. No CHRM3 engagement at achievable concentrations, comparable suppression in CHRM3-null models, or growth inhibition without pathway modulation would refute the proposed mechanism.",
+        "prediction": "Compare umeclidinium with vehicle across CHRM3-high and CHRM3-low PAAD models and organoids, including CHRM3 knockout and re-expression controls. The hypothesis predicts CHRM3 target engagement and reduced pathway activity and growth preferentially in CHRM3-high dependent models, with response diminished by knockout and restored by re-expression. It is refuted if achievable concentrations fail to engage CHRM3, if CHRM3-null models respond comparably, or if growth inhibition occurs without pathway modulation.",
+        "choice": "umeclidinium",
+        "support": [],
+        "summary": "Umeclidinium may inhibit growth in a subset of pancreatic adenocarcinomas by antagonizing CHRM3-dependent muscarinic signaling.",
+        "targets": [
+          "CHRM3",
+          "muscarinic receptor signaling"
+        ]
+      },
+      "parents": [
+        "H0001"
+      ],
+      "operator": "bioverge_revise",
+      "assessment": {
+        "candidate_id": "H0002",
+        "is_new": true,
+        "score": 46,
+        "feedback": "No supplied source makes the same umeclidinium–CHRM3–PAAD repurposing claim, so this is new only relative to the frozen corpus. The proposal is highly testable: it specifies CHRM3-high versus -low PAAD models, receptor-proximal and growth readouts, knockout and re-expression controls, and explicit refuting observations. However, the central cancer-specific premise is unsupported in the supplied records: they do not establish CHRM3 expression or functional dependency in PAAD, and they provide no umeclidinium-specific potency or target-engagement evidence at relevant exposures. Thus the rationale addresses a possible dependency conditionally rather than showing that PAAD is selectively addicted to it or that the drug can engage it. Strengthen the case with PAAD-specific expression/dependency evidence and achievable-exposure target-engagement data; until then, this is a plausible but speculative hypothesis, not a well-supported cancer-selective one."
+      }
+    }
+  },
+  "selected": "H0002",
+  "selection_rule": "latest evaluated BioVerge proposal",
+  "valid_candidates": 2,
+  "distinct_choices": 1,
+  "submission": {
+    "task_id": "C020",
+    "candidate_id": "H0002",
+    "tcga": "PAAD",
+    "drug_id": "DC4816",
+    "claimed_targets": [
+      "CHRM3",
+      "muscarinic receptor signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Test umeclidinium in CHRM3-dependent pancreatic adenocarcinoma",
+      "SUMMARY": "Umeclidinium may inhibit growth in a subset of pancreatic adenocarcinomas by antagonizing CHRM3-dependent muscarinic signaling.",
+      "HYPOTHESIS": "In pancreatic adenocarcinoma models with functional CHRM3-dependent signaling, umeclidinium will reduce receptor-proximal signaling and tumor-cell growth at concentrations that achieve CHRM3 target engagement. The effect will be greater in CHRM3-high, functionally dependent models than in CHRM3-low models, and CHRM3 loss will diminish the response while CHRM3 re-expression restores it.",
+      "RATIONALE": "Umeclidinium is an approved muscarinic-receptor antagonist, making CHRM3 antagonism a plausible intervention, but the supplied records do not establish CHRM3 expression or functional dependency in PAAD, nor do they provide umeclidinium-specific potency or target-engagement data. Therefore, cancer selectivity and achievable exposure are explicit assumptions to test, not established premises. First establish CHRM3 expression and functional signaling in PAAD cell models and patient-derived organoids, then measure umeclidinium concentration-response curves alongside receptor-proximal pathway readouts and growth/viability. Include CHRM3-low models, CHRM3 knockout and re-expression controls, and verify target engagement at the tested concentrations. Relative to vehicle, a target-engagement-linked growth reduction enriched in CHRM3-high dependent models, lost after CHRM3 knockout and restored by re-expression, would support the hypothesis. No CHRM3 engagement at achievable concentrations, comparable suppression in CHRM3-null models, or growth inhibition without pathway modulation would refute the proposed mechanism.",
+      "FINAL DRUG": "umeclidinium",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "bioverge:generator",
+      "usage": {
+        "input_tokens": 8900,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 924,
+        "output_tokens_details": {
+          "reasoning_tokens": 370
+        },
+        "total_tokens": 9824,
+        "attribution": {
+          "items": {
+            "msg_06c064ae11c0dcb1016b3396b3926487d0b2ad9dfefec67a49": {
+              "input_tokens": 7461,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7461,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_06c064ae11c0dcb1016b3396bae56887d08edb7fa395ee19e0": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 554,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 554
+                }
+              ]
+            },
+            "rs_06c064ae11c0dcb1016b3396b4258c87d093f6b44ca3b652f8": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 370
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1437,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8900,
+        "completion_tokens": 924
+      },
+      "status": "responded",
+      "prompt_hash": "8105563ff14be2c95a565233eb8ad2ade13bf623517cd313a3cd188ba2f38094",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 18.859000000011292,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "bioverge:evaluator",
+      "usage": {
+        "input_tokens": 9213,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 224,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9437,
+        "attribution": {
+          "items": {
+            "msg_0da9f62bb5d6cb15016b3396c6819887d095e0f6e5a809e9b3": {
+              "input_tokens": 8017,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8017,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0da9f62bb5d6cb15016b3396c7340887d0ab0b6a98e14024ef": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 224,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 224
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1194,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9213,
+        "completion_tokens": 224
+      },
+      "status": "responded",
+      "prompt_hash": "6463e83f9b1e8cf4dc0a41985de2447c646d768b14591a8c5b582950c132e814",
+      "model_role": "evaluation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 6.187999999994645,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 3,
+      "role": "bioverge:generator",
+      "usage": {
+        "input_tokens": 10272,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 625,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10897,
+        "attribution": {
+          "items": {
+            "msg_05dff78b74f93d7a016b3396cc9bac87d085197eae2d698384": {
+              "input_tokens": 8774,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8774,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_05dff78b74f93d7a016b3396cd212087d0bea11fbcbdeb0d3b": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 625,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 625
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1496,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10272,
+        "completion_tokens": 625
+      },
+      "status": "responded",
+      "prompt_hash": "2dbdd20e4ab52a1f2f9c0c0f6b1162b1f6c4db156a436094d8d102aa378aeebf",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 13.34299999999348,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 4,
+      "role": "bioverge:evaluator",
+      "usage": {
+        "input_tokens": 9726,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 214,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9940,
+        "attribution": {
+          "items": {
+            "msg_08f40a4345a1179b016b3396da037c87d08b2d0755bfdc3ffd": {
+              "input_tokens": 8530,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8530,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_08f40a4345a1179b016b3396da8afc87d0a6e991db556c71d7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 214,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 214
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1194,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9726,
+        "completion_tokens": 214
+      },
+      "status": "responded",
+      "prompt_hash": "6463e83f9b1e8cf4dc0a41985de2447c646d768b14591a8c5b582950c132e814",
+      "model_role": "evaluation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 5.797000000005937,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 38111,
+    "completion_tokens": 1987,
+    "total_tokens": 40098
+  },
+  "budget": {
+    "max_calls": 128,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "bioverge",
+  "method_label": "BioVerge/frozen-evidence-adaptation-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "evaluation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "task_id": "C020",
+  "method_details": {
+    "config": {
+      "rounds": 2,
+      "inner_steps": 3,
+      "threshold": 50,
+      "memory": "separate"
+    },
+    "assessments": [
+      {
+        "candidate_id": "H0001",
+        "is_new": true,
+        "score": 46,
+        "feedback": "No supplied source makes the same umeclidinium–CHRM3–PAAD repurposing claim, so this is new only relative to the frozen corpus. The proposal is notably testable: it specifies CHRM3-high versus -low models, pathway and growth readouts, knockout and re-expression controls, and observations that would refute the mechanism. Its central weakness is evidence, not experimental design: the rationale explicitly acknowledges that the supplied records do not establish CHRM3 as a PAAD dependency or test umeclidinium in PAAD. Thus the cancer-specific premise remains unsupported, and the records provide no target-coverage or potency evidence showing that umeclidinium’s antagonism of CHRM3 is sufficient at relevant exposures. The hypothesis would be stronger if supported by PAAD-specific evidence of CHRM3 expression and functional dependency, and by pharmacologic target-engagement data at achievable concentrations; absent those, this is a plausible but speculative proposal rather than a well-supported cancer-selective hypothesis."
+      },
+      {
+        "candidate_id": "H0002",
+        "is_new": true,
+        "score": 46,
+        "feedback": "No supplied source makes the same umeclidinium–CHRM3–PAAD repurposing claim, so this is new only relative to the frozen corpus. The proposal is highly testable: it specifies CHRM3-high versus -low PAAD models, receptor-proximal and growth readouts, knockout and re-expression controls, and explicit refuting observations. However, the central cancer-specific premise is unsupported in the supplied records: they do not establish CHRM3 expression or functional dependency in PAAD, and they provide no umeclidinium-specific potency or target-engagement evidence at relevant exposures. Thus the rationale addresses a possible dependency conditionally rather than showing that PAAD is selectively addicted to it or that the drug can engage it. Strengthen the case with PAAD-specific expression/dependency evidence and achievable-exposure target-engagement data; until then, this is a plausible but speculative hypothesis, not a well-supported cancer-selective one."
+      }
+    ],
+    "stop_reason": "round_limit"
+  },
+  "elapsed_seconds": 44.187000000005355
+}

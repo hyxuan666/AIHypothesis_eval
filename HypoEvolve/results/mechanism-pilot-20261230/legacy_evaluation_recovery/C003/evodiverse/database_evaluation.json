@@ -1,0 +1,103 @@
+{
+  "task_id": "C003",
+  "method": "evodiverse",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "execution_mode": "live",
+  "selected": "H0003",
+  "answer_hash": "01f2dc2d44c43dbcb5a4d8b71d7caa269d83fd08b5a2ac87bec90ce0de835503",
+  "score_file_hash": "1024e57c4a105fca07f1a3ba8e74e77a7c2ec227f9410e2a30e0bde80e5f3cc6",
+  "metrics": {
+    "depmap_selectivity": {
+      "selected": -0.0035921745002269745,
+      "pool_best": 0.00380580872297287,
+      "selection_loss": 0.007397983223199844,
+      "scorable_candidates": 12,
+      "valid_candidates": 12,
+      "random_mean_among_scorable": -0.01519410436352094,
+      "random_expectation": -0.01519410436352094
+    },
+    "ot_direct": {
+      "selected": 0.014905777643548826,
+      "pool_best": 0.05469574742336413,
+      "selection_loss": 0.039789969779815304,
+      "scorable_candidates": 8,
+      "valid_candidates": 12,
+      "random_mean_among_scorable": 0.016771857954980558,
+      "random_expectation": null
+    },
+    "ot_indirect": {
+      "selected": 0.01518535628741302,
+      "pool_best": 0.18723259737869588,
+      "selection_loss": 0.17204724109128286,
+      "scorable_candidates": 8,
+      "valid_candidates": 12,
+      "random_mean_among_scorable": 0.08898310411598552,
+      "random_expectation": null
+    }
+  },
+  "candidate_scores": {
+    "H0001": {
+      "depmap_selectivity": 0.00380580872297287,
+      "ot_direct": 0.05469574742336413,
+      "ot_indirect": 0.09594622228143271
+    },
+    "H0002": {
+      "depmap_selectivity": -0.01474430039525032,
+      "ot_direct": 0.008880597504127868,
+      "ot_indirect": 0.18723259737869588
+    },
+    "H0003": {
+      "depmap_selectivity": -0.0035921745002269745,
+      "ot_direct": 0.014905777643548826,
+      "ot_indirect": 0.01518535628741302
+    },
+    "H0004": {
+      "depmap_selectivity": -0.0387292318046093,
+      "ot_direct": null,
+      "ot_indirect": null
+    },
+    "H0005": {
+      "depmap_selectivity": -0.0035921745002269745,
+      "ot_direct": 0.014905777643548826,
+      "ot_indirect": 0.01518535628741302
+    },
+    "H0006": {
+      "depmap_selectivity": -0.01474430039525032,
+      "ot_direct": 0.008880597504127868,
+      "ot_indirect": 0.18723259737869588
+    },
+    "H0007": {
+      "depmap_selectivity": -0.0035921745002269745,
+      "ot_direct": 0.014905777643548826,
+      "ot_indirect": 0.01518535628741302
+    },
+    "H0008": {
+      "depmap_selectivity": -0.00974719226360321,
+      "ot_direct": 0.00811999077345025,
+      "ot_indirect": 0.008664749648124762
+    },
+    "H0009": {
+      "depmap_selectivity": -0.01474430039525032,
+      "ot_direct": 0.008880597504127868,
+      "ot_indirect": 0.18723259737869588
+    },
+    "H0010": {
+      "depmap_selectivity": -0.00519074872136116,
+      "ot_direct": null,
+      "ot_indirect": null
+    },
+    "H0011": {
+      "depmap_selectivity": -0.0387292318046093,
+      "ot_direct": null,
+      "ot_indirect": null
+    },
+    "H0012": {
+      "depmap_selectivity": -0.0387292318046093,
+      "ot_direct": null,
+      "ot_indirect": null
+    }
+  },
+  "same_pool_direct": null,
+  "score_direction": "higher is better for all three frozen metrics; missing is null"
+}

@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "method": "direct",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "selected": "H0001",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0001",
+    "tcga": "PAAD",
+    "drug_id": "DC1175",
+    "claimed_targets": [
+      "CHRM3",
+      "muscarinic acetylcholine receptor signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Flavoxate-mediated blockade of cholinergic growth signaling in pancreatic adenocarcinoma",
+      "SUMMARY": "Flavoxate may inhibit growth of CHRM3-high pancreatic adenocarcinoma by blocking muscarinic signaling that supports tumor-cell proliferation.",
+      "HYPOTHESIS": "In pancreatic adenocarcinoma models with high CHRM3 expression and measurable acetylcholine-responsive signaling, flavoxate will reduce muscarinic-receptor signaling and suppress tumor-cell growth. The effect will be larger in CHRM3-high than CHRM3-low models and will be attenuated by CHRM3 loss or restoration of downstream signaling.",
+      "RATIONALE": "Flavoxate is an antimuscarinic drug, making muscarinic signaling a plausible pharmacologic entry point. The proposed cancer-specific rationale is that a subset of pancreatic adenocarcinomas may rely on tumor or microenvironmental cholinergic signaling; this is a hypothesis to test, not an established dependency demonstrated by the supplied records. Test it first by profiling CHRM3 and acetylcholine-responsive signaling across pancreatic cancer cell lines and patient-derived organoids, then compare flavoxate response in CHRM3-high and CHRM3-low models. Confirm target dependence with CHRM3 knockdown and rescue, and measure proliferation alongside pathway readouts. The supplied literature records do not provide direct evidence for flavoxate or CHRM3 in pancreatic adenocarcinoma, so no literature support is asserted.",
+      "FINAL DRUG": "flavoxate",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "77d049b8cab4133adeffcd64804dd64da0ec45ee366b1b8fe9660bc6c1929093",
+  "answer_hash": "662bdcfd0a5db398063ac7b5cdbeedcb799140eacb4f1a384f643527e33e1440"
+}

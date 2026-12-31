@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "method": "hypoevolve",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "selected": "H0007",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0007",
+    "tcga": "PAAD",
+    "drug_id": "DC4493",
+    "claimed_targets": [
+      "NR3C1",
+      "NF-κB signaling",
+      "NOP10–TRAF1 axis"
+    ],
+    "support": [
+      {
+        "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+        "claim": "Supports the PAAD relevance of the proposed NOP10–TRAF1–NF-κB pathway premise; it does not establish alclometasone activity or the proposed glucocorticoid mechanism.",
+        "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Testing glucocorticoid-receptor suppression of NOP10–TRAF1–NF-κB signaling in PAAD",
+      "SUMMARY": "Alclometasone dipropionate may suppress a NOP10–TRAF1-supported NF-κB program in pancreatic adenocarcinoma cells that retain functional glucocorticoid-receptor signaling.",
+      "HYPOTHESIS": "In NR3C1-competent pancreatic adenocarcinoma models with elevated NOP10–TRAF1–NF-κB activity, alclometasone dipropionate will activate glucocorticoid-receptor signaling and reduce NF-κB output and tumor-cell growth. This response should depend on NR3C1 and be greater in pathway-active models than in pathway-low comparators.",
+      "RATIONALE": "A supplied PAAD study reports that NOP10 is upregulated and promotes malignant phenotypes, and that its interaction with TRAF1 activates NF-κB; this provides a cancer-relevant pathway premise, not evidence that alclometasone acts on it. The proposed connection is that glucocorticoid-receptor activation by alclometasone could repress NF-κB transcriptional output in susceptible tumor cells, an assumption requiring direct testing. Compare alclometasone with vehicle in PAAD organoids or cell models stratified by NOP10/TRAF1 and baseline NF-κB activity, measuring NF-κB reporter activity, p-p65, target-gene expression, and growth. Verify glucocorticoid-receptor engagement and test NR3C1 loss as a specificity control; no response in pathway-active, NR3C1-competent models, or an unchanged response after NR3C1 loss, would argue against the proposed mechanism. This is a testable repurposing hypothesis, not evidence of clinical efficacy.",
+      "FINAL DRUG": "alclometasone dipropionate",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "bd34fd7a8fb94f0c3a6b07f19fe7ac2909da7f922fd6fdabe4e61db65fe2c884",
+  "answer_hash": "c7e5aca5dd6b761ea5808962fa86133dd792a9cac88ecde0835d5d5c77511a78"
+}

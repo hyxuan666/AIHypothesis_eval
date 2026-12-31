@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "prompt_version": "hypoevolve-posthoc-mechanism-v1",
+  "prompt_hash": "faeb1b5696d7b7f9a3938601258d582dd7e38dc954702d3e0c7f2f8909d4859c",
+  "request_hash": "14d61cf2f535ff85ca063ccd0afed0b988d628fb4b1f62d73e5fe9e7afcc0678",
+  "request_settings": {
+    "api": "responses",
+    "model": "gpt-6-sol",
+    "known_training_cutoff": null,
+    "training_cutoff_source": null,
+    "temperature": 0,
+    "max_completion_tokens": 4096,
+    "token_parameter": "max_completion_tokens",
+    "json_mode": true,
+    "timeout_seconds": 180,
+    "extra_body": {},
+    "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+    "authentication_configured": true
+  },
+  "source": {
+    "files": {
+      "inputs.json": "f03bdd223e627234787812024ab5eafa0117cc349503284281b96e5f9eb20f39",
+      "candidates.jsonl": "c75ef449b27e4a68c2106ac19d4f135660018549229f1cb2c377addf8e8bcdbe",
+      "selection.json": "06e7808b91f3031b34b3ff7034b97dc8367f7444dfede28366e5d08ef59aaca4",
+      "result.json": "8ac0c3851c1c2e3b0c4f7ca98e923a2b064bce9503a9c45fc7977b17834ea3b5"
+    },
+    "pool_hash": "2eea9cfedc8e616ba6bcb1ace78da7f693cfac93504cfd18b9a0d3e973f832e5",
+    "public_context_hash": "2a4055c1a5a89ec0c68fda3b09940e048e210aab9356565fbbc0d3110da53c7b",
+    "scientific_content_hash": "6242787202f0b370eb92ac285c82ccf6271ea1f859d1aa9949e60b95d74c57be",
+    "legacy_hash_limitation": true
+  },
+  "execution_mode": "live",
+  "scope": "all",
+  "source_files": {
+    "HypoEvolve.code.llm_evaluate": "d130b8158a8ec7a4cea8398158b84432a34dd1a831ec7d04887551ad1841a540",
+    "HypoEvolve.code.frozen": "0a666de3d24cbcb1cec8bf833f6c93e9e3218f5325c4283ef58e85f776c0e1e8",
+    "shared.experiments.models": "3204645a4c81bc20cce6724eb4cdcdcf19eeaee384f55dc147f8efe86bcf3f06",
+    "shared.experiments.client": "b0770968893dacf18709758f34e4fb241328379eac19f383808a4c4f5d915526",
+    "shared.experiments.costs": "c64ce00ff988bcbba2c14857d37c8dafbfc06fdccfe70ce181d036d64d6bc4da"
+  }
+}

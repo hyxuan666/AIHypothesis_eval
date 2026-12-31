@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "method": "direct",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "input_hash": "4609661994e3786acc2dd7e78c579dc2b617d8530701ba6d7c3d8ad722e30e04",
+  "selected": "H0001",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0001",
+    "tcga": "BRCA",
+    "drug_id": "DC5410",
+    "candidate_schema_version": 2,
+    "primary_target": "AR",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "AR",
+      "androgen receptor transcriptional program"
+    ],
+    "mechanism": "Clascoterone directly antagonizes AR, preventing androgen-dependent AR activation and transcriptional engagement at androgen-response elements. In AR-high/LAR breast carcinoma, this should reduce AR-regulated survival and cell-cycle transcription, producing growth arrest or apoptosis; AR-low tumors should be less affected. Loss of response after AR knockdown, or restoration after an AR activity rescue construct, would help distinguish AR dependence from nonspecific drug effects.",
+    "prediction": "Compared with AR-low TNBC and nonmalignant mammary epithelial controls, AR-high/LAR TNBC models should show greater clascoterone-induced reduction of AR target genes, viability, and organoid expansion, with effects correlating with an AR transcriptional score. The hypothesis would be refuted if clascoterone inhibits AR-high and AR-low models equally without suppressing AR target genes, or if genetic AR depletion fails to phenocopy and modulate the drug response.",
+    "rationale": "Clascoterone is an androgen-receptor antagonist, so AR is the direct target rather than a downstream pathway. The proposed mechanism focuses on a biologically defined BRCA subgroup—luminal androgen-receptor triple-negative breast cancer—rather than generic cytotoxicity: AR signaling is hypothesized to function as a lineage-associated dependency in these tumors. The supplied TNBC review emphasizes molecular heterogeneity, pathway redundancy, and the need for biomarker-guided therapeutic strategies, while the AP1S1 study illustrates that TNBC-specific vulnerabilities can be evaluated in cell models and patient-derived organoids. This hypothesis can be tested by comparing clascoterone-treated AR-high/LAR and AR-low TNBC cell lines, measuring AR target-gene suppression, proliferation, apoptosis, and organoid growth, and using AR knockdown or constitutively active AR rescue to establish on-target causality. A key assumption is that clascoterone reaches sufficient exposure in the experimental model; systemic pharmacology and tumor delivery would require separate evaluation.",
+    "parents": [],
+    "operator": "seed",
+    "claimed_targets": [
+      "AR",
+      "androgen receptor transcriptional program"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43238197",
+        "claim": "This review supports the clinical and biological heterogeneity of TNBC and the importance of biomarker-guided therapeutic strategies, providing context for testing an AR-defined TNBC subgroup.",
+        "quote": "Targeting Kinase Signaling in Triple-Negative Breast Cancer and TNBC Brain Metastases: From Molecular Mechanisms to Precision Therapeutics."
+      },
+      {
+        "source_id": "PMID:43033554",
+        "claim": "This study supports evaluating subtype-specific TNBC vulnerabilities using mechanistic assays and patient-derived organoids, although it does not establish AR dependence or clascoterone activity.",
+        "quote": "Targeting AP1S1 modulates the unfolded protein response and cell cycle and sensitizes triple-negative breast cancer to erlotinib."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Clascoterone blockade of androgen-receptor dependence in luminal androgen-receptor triple-negative breast cancer",
+      "SUMMARY": "Clascoterone may selectively inhibit androgen-receptor-driven growth in the luminal androgen-receptor subset of breast invasive carcinoma, particularly triple-negative tumors with high AR activity.",
+      "HYPOTHESIS": "In AR-high, ER/PR/HER2-negative breast carcinoma, clascoterone antagonizes androgen receptor (AR) transcriptional activity, reducing expression of AR-dependent survival and proliferation genes and thereby inhibiting tumor growth. AR-low breast carcinoma and AR-driven tumors rendered AR-independent should be relatively resistant, making AR activity a predictive biomarker.",
+      "RATIONALE": "Clascoterone is an androgen-receptor antagonist, so AR is the direct target rather than a downstream pathway. The proposed mechanism focuses on a biologically defined BRCA subgroup—luminal androgen-receptor triple-negative breast cancer—rather than generic cytotoxicity: AR signaling is hypothesized to function as a lineage-associated dependency in these tumors. The supplied TNBC review emphasizes molecular heterogeneity, pathway redundancy, and the need for biomarker-guided therapeutic strategies, while the AP1S1 study illustrates that TNBC-specific vulnerabilities can be evaluated in cell models and patient-derived organoids. This hypothesis can be tested by comparing clascoterone-treated AR-high/LAR and AR-low TNBC cell lines, measuring AR target-gene suppression, proliferation, apoptosis, and organoid growth, and using AR knockdown or constitutively active AR rescue to establish on-target causality. A key assumption is that clascoterone reaches sufficient exposure in the experimental model; systemic pharmacology and tumor delivery would require separate evaluation.",
+      "FINAL DRUG": "clascoterone",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "5fe2df37e6942f2d476ea156d8525bc9a1ac3882fd39244868ebdb9106c010b3",
+  "public_context_hash": "5f04b0b2074a6dabc8df2292e6061b5eb5dde81f78323cbbd95bfca99cf2802f",
+  "answer_hash": "84e23de057020ccc0e70965f03a8f9013a9daee855180681ecbc43e8673b9644"
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "method": "cycleresearcher",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "c46024bca544ca5b92326f088310b29713c7db9ffbd799589a44ce8c2931f6b5",
+  "selected": "H0001",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0001",
+    "tcga": "BRCA",
+    "drug_id": "DC5708",
+    "claimed_targets": [
+      "SLC5A2"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:42278581",
+        "claim": "This study supports the general premise that breast cancer, including TNBC, can have context-specific metabolic vulnerabilities; it does not establish SLC5A2 dependence or bexagliflozin activity.",
+        "quote": "Integrating Genome-Scale Metabolic Modeling with Machine Learning Improves Gene Essentiality Prediction in Triple-Negative Breast Cancer."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Testing SGLT2 inhibition in SLC5A2-expressing breast cancer",
+      "SUMMARY": "Bexagliflozin may impair growth of SLC5A2-expressing breast invasive carcinoma cells by restricting SGLT2-dependent glucose uptake.",
+      "HYPOTHESIS": "In breast invasive carcinoma models with measurable SLC5A2 expression and functional SGLT2-dependent glucose uptake, bexagliflozin will reduce glucose uptake and proliferation more than in matched SLC5A2-low models. The effect should be diminished by SLC5A2 knockout and restored by SLC5A2 re-expression; no such expression-linked effect would refute the proposed mechanism.",
+      "RATIONALE": "Bexagliflozin is an SGLT2 inhibitor, so the proposed causal link depends on a specific, testable assumption: a subset of BRCA cells expresses functional SLC5A2 and relies on it for glucose uptake. The supplied literature supports the broader premise that metabolic vulnerabilities can be context-specific in breast cancer, but it does not establish SLC5A2 expression, SGLT2 dependence, or bexagliflozin activity in BRCA. Test this first by quantifying SLC5A2 and inhibitor-sensitive glucose uptake across BRCA models, then compare bexagliflozin effects on uptake and proliferation in SLC5A2-high versus SLC5A2-low models, with vehicle controls and SLC5A2 knockout/rescue. A lack of expression-linked uptake inhibition or growth effects, or persistence of the effect after SLC5A2 knockout, would argue against the proposed mechanism.",
+      "FINAL DRUG": "bexagliflozin",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "ee9bd9ef8bbfd395b3442d3737482165f824f8bd97b6a58776690f4715631cea",
+  "answer_hash": "c6d5d674af59799a8c4a249e208e9d8f908d66773f7d11282a84e487b5ca6531"
+}

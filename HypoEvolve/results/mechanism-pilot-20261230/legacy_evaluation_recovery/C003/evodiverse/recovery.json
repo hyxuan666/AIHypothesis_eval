@@ -1,0 +1,15 @@
+{
+  "source_analysis": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/evodiverse",
+  "policy": "Reuse exact successful judgments; retain all original call records and explicit failures; retry only unfinished candidates.",
+  "previous_failed_judgments": [
+    {
+      "candidate_id": "H0011",
+      "input_hash": "5aa2cf93a63e09c04d970a1ab621c6a82cd013ff56ce3838d63712cbc7ae0323",
+      "candidate_schema_version": 1,
+      "status": "failed",
+      "error": "Model transport failed (URLError)",
+      "attempts": 1
+    }
+  ],
+  "imported_successes": 10
+}

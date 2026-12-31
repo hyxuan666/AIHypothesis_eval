@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "method": "moose_chem",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "c46024bca544ca5b92326f088310b29713c7db9ffbd799589a44ce8c2931f6b5",
+  "selected": "H0002",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0002",
+    "tcga": "BRCA",
+    "drug_id": "DC5409",
+    "claimed_targets": [
+      "IL6R",
+      "JAK2",
+      "STAT3"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43016947",
+        "claim": "The supplied breast-cancer study identifies IL6 and STAT3 as network nodes and reports breast-model evidence of JAK2/STAT3 modulation by propionate; it motivates pathway testing but does not establish IL6R dependence or satralizumab efficacy.",
+        "quote": "Short-chain fatty acids (SCFAs) mediated gut breast crosstalk in breast cancer: integrative network analysis of molecular signaling, immune infiltration and prognostic biomarkers."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Test IL6R dependence in IL6–STAT3-active breast carcinoma",
+      "SUMMARY": "Satralizumab may preferentially inhibit growth in breast invasive carcinoma models whose STAT3 activity is dependent on IL6R signaling.",
+      "HYPOTHESIS": "In a subset of breast invasive carcinoma models with high IL6, detectable IL6R, and baseline STAT3 activation, satralizumab-mediated IL6R blockade will reduce IL6-dependent STAT3 phosphorylation and tumor-cell growth. The effect should exceed that in biomarker-low models and be reversed by constitutively active STAT3, supporting an IL6R-to-STAT3 mechanism rather than nonspecific antibody effects.",
+      "RATIONALE": "The supplied breast-cancer study identifies IL6 and STAT3 as network nodes and reports experimental evidence that propionate modulates JAK2/STAT3 signaling in breast-cancer models. These findings support investigating the pathway in breast cancer, but they do not establish IL6R dependence, satralizumab activity, or a selectively vulnerable breast-cancer subgroup. The proposed link is therefore an explicit, testable assumption: in some IL6-high, IL6R-expressing models, IL6R signaling contributes to STAT3 activation and growth. Compare satralizumab with an isotype control in biomarker-high and biomarker-low breast carcinoma models; verify IL6R expression and receptor engagement, and measure phospho-STAT3 and growth. Include an IL6-dependent response control and test whether constitutively active STAT3 rescues the effects. The hypothesis would be weakened or refuted if satralizumab does not engage IL6R, fails to reduce phospho-STAT3 in the proposed subgroup, produces no preferential growth inhibition there, or if STAT3 rescue does not restore growth.",
+      "FINAL DRUG": "satralizumab",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "f0e1acf79b17884edb4ce85ead77be2514699f92cad9c97e0165dfa1f021635d",
+  "answer_hash": "c7dce89dcff4c0f007f31c800c3f2b075520a44221b32b54ac5a9b4a2d739a36"
+}

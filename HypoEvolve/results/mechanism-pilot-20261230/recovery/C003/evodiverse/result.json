@@ -1,0 +1,3127 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Satralizumab blockade of IL6R–STAT3 dependence in inflammatory breast carcinoma",
+        "idea": "IL6-high breast tumors with constitutive STAT3 activity depend on IL6R signaling to maintain proliferation, survival, and an immune-suppressive state. Satralizumab-mediated IL6R blockade will reduce JAK2/STAT3 activation and tumor-cell fitness more strongly in IL6-high, STAT3-active breast cancer models than in IL6-low models.",
+        "mechanism": "Satralizumab directly targets IL6R and is proposed to block IL6-dependent receptor signaling, reducing downstream JAK2 activation and STAT3 phosphorylation. Reduced STAT3 transcriptional activity should weaken anti-apoptotic and proliferative programs in IL6-high breast cancer cells and may decrease STAT3-associated immune-exclusion signals in the tumor microenvironment. The intended context is an IL6/STAT3-dependent breast cancer subset, not breast cancer cells indiscriminately.",
+        "principle": "Satralizumab directly targets IL6R and is proposed to block IL6-dependent receptor signaling, reducing downstream JAK2 activation and STAT3 phosphorylation. Reduced STAT3 transcriptional activity should weaken anti-apoptotic and proliferative programs in IL6-high breast cancer cells and may decrease STAT3-associated immune-exclusion signals in the tumor microenvironment. The intended context is an IL6/STAT3-dependent breast cancer subset, not breast cancer cells indiscriminately.",
+        "rationale": "The supplied breast-cancer network analysis identifies IL6 and STAT3 as key nodes connecting signaling and tumor formation, and reports experimental involvement of the JAK2/STAT3 pathway in breast cancer models. This supports testing IL6R as an upstream, therapeutically addressable dependency rather than treating STAT3 expression alone as proof of drug sensitivity. The proposed mechanism is that satralizumab binds IL6R, interrupts IL6-dependent receptor signaling, decreases JAK2-mediated STAT3 phosphorylation and transcriptional output, and thereby reduces survival and proliferation while potentially relieving STAT3-associated immune suppression. The hypothesis is deliberately biomarker-defined: it predicts preferential activity in tumors with high IL6/IL6R expression, elevated phospho-STAT3, or an IL6/STAT3 transcriptional signature, and can be tested using matched IL6-high and IL6-low BRCA or TNBC organoids, isotype-treated controls, phospho-STAT3 measurements, proliferation and apoptosis assays, and rescue with constitutively active STAT3. The supplied literature supports the pathway premise but does not establish satralizumab efficacy in breast cancer.",
+        "prediction": "Compared with an isotype control, satralizumab should produce a larger reduction in phospho-STAT3, STAT3 target-gene expression, organoid growth, and clonogenic survival in IL6-high/phospho-STAT3-high BRCA or TNBC models than in IL6-low/phospho-STAT3-low models; constitutively active STAT3 should partially rescue the phenotype. The hypothesis would be refuted if satralizumab neither suppresses IL6-induced STAT3 signaling nor preferentially inhibits IL6-high models, or if its effect is unchanged by IL6R loss or STAT3 rescue.",
+        "choice": "satralizumab",
+        "support": [
+          {
+            "source_id": "PMID:43016947",
+            "claim": "This supplied breast-cancer analysis identifies IL6 and STAT3 as key nodes and reports experimental involvement of JAK2/STAT3 signaling in breast cancer models, supporting the pathway premise for an IL6R-directed test.",
+            "quote": "Short-chain fatty acids (SCFAs) mediated gut breast crosstalk in breast cancer: integrative network analysis of molecular signaling, immune infiltration and prognostic biomarkers."
+          }
+        ],
+        "summary": "Satralizumab may suppress IL6R-driven JAK2/STAT3 signaling and selectively impair growth of IL6-high, STAT3-active breast cancer, particularly triple-negative tumors.",
+        "targets": [
+          "IL6R",
+          "JAK2/STAT3 pathway"
+        ],
+        "primary_target": "IL6R",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed",
+      "birth_pool": "cold",
+      "slot": 1,
+      "quality": 0.75,
+      "energy": 0.25,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.75,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:43016947",
+          "verdict": "partial",
+          "reason": "The source describes an integrative breast-cancer network analysis in which IL6 and STAT3 are key nodes and states that selected SCFAs have experimental involvement in JAK2/STAT3 signaling in breast-cancer models. It explicitly characterizes the work as computational and does not quantitatively establish interaction strength, IL6R dependence, satralizumab efficacy, or a causal IL6R-to-STAT3 tumor-cell mechanism."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Satralizumab is an allowed drug and the proposal is directed specifically at an IL6-high, STAT3-active breast cancer subset rather than at generic cancer cell killing. However, the supplied evidence does not establish that Breast invasive carcinoma is selectively dependent on IL6R signaling or that this dependency is stronger than in other cancers.",
+        "mechanistic_coherence": "The proposed sequence—IL6R blockade, reduced JAK2/STAT3 phosphorylation, and impaired survival and proliferation—is biologically coherent, and the biomarker-defined context improves specificity. Important assumptions remain unverified, including that IL6R rather than other cytokine receptors sustains STAT3 activity in the selected tumors and that satralizumab can effectively inhibit the relevant tumor-cell or microenvironmental signaling.",
+        "testability": "The proposal gives concrete comparisons between IL6-high and IL6-low models, isotype controls, phospho-STAT3 and growth readouts, constitutively active STAT3 rescue, and refuting observations involving IL6R loss. These experiments can distinguish an IL6R/STAT3-dependent mechanism from nonspecific drug effects, although receptor engagement and model species compatibility should also be assessed.",
+        "evidence_support": "The cited record partially supports the general breast-cancer IL6/STAT3 pathway premise, including STAT3 and IL6 as network nodes and reported JAK2/STAT3 involvement. It does not establish IL6R as a breast-cancer dependency, satralizumab activity, direct IL6R signaling in the relevant tumor models, or preferential sensitivity of IL6-high tumors."
+      },
+      "strength": "The strongest feature is the explicit, biomarker-defined and falsifiable prediction: preferential activity in IL6-high/phospho-STAT3-high models with pathway suppression and partial rescue by constitutively active STAT3.",
+      "weakness": "The central repurposing step from a breast-cancer IL6/STAT3 association to an IL6R-directed satralizumab dependency is not supported by the supplied literature. STAT3 can be activated by multiple cytokines and receptor systems, so IL6 or STAT3 expression alone does not demonstrate IL6R dependence.",
+      "next_check": "First confirm IL6R expression, satralizumab binding or functional receptor blockade, and IL6-induced STAT3 activation in human BRCA/TNBC organoids and matched stromal or immune co-cultures. Compare satralizumab with IL6R genetic knockout, IL6 neutralization, and JAK/STAT controls, and test whether IL6R loss or constitutively active STAT3 eliminates the predicted biomarker-selective effect."
+    },
+    "H0003": {
+      "candidate_id": "H0003",
+      "idea": {
+        "title": "Satralizumab Targeting of IL6R-STAT3 Dependence in IL6-High Breast Cancer",
+        "idea": "IL6-high breast tumors, particularly STAT3-active TNBC-like BRCA models, depend on IL6R signaling to sustain JAK/STAT3 activation, survival, and immune suppression. Satralizumab-mediated IL6R blockade will reduce STAT3 activity and tumor fitness more strongly in IL6-high models than in IL6-low models, and this effect will be reversed or reduced by enforced STAT3 activation.",
+        "mechanism": "Satralizumab binds IL6R and prevents IL6-dependent receptor signaling. In IL6-high BRCA tumors, this should reduce JAK-mediated STAT3 phosphorylation and nuclear STAT3 transcriptional activity, thereby lowering expression of survival, proliferation, and immune-suppressive programs and decreasing tumor-cell fitness. The proposed cancer selectivity arises from greater dependence on this IL6-IL6R-STAT3 circuit in IL6-high, STAT3-active tumors rather than from nonspecific cytotoxicity.",
+        "principle": "Satralizumab binds IL6R and prevents IL6-dependent receptor signaling. In IL6-high BRCA tumors, this should reduce JAK-mediated STAT3 phosphorylation and nuclear STAT3 transcriptional activity, thereby lowering expression of survival, proliferation, and immune-suppressive programs and decreasing tumor-cell fitness. The proposed cancer selectivity arises from greater dependence on this IL6-IL6R-STAT3 circuit in IL6-high, STAT3-active tumors rather than from nonspecific cytotoxicity.",
+        "rationale": "Satralizumab is an IL6R-directed antibody, making IL6R the proposed direct drug target. The supplied breast-cancer network analysis identifies IL6 and STAT3 as connected signaling nodes and reports that increased STAT3 expression is associated with unfavorable relapse-free survival, while the TNBC literature identifies JAK/STAT signaling as a contributor to tumor progression, metabolic adaptation, immune evasion, and treatment resistance. These observations support, but do not establish, an IL6R dependency; the proposed mechanism is that autocrine or paracrine IL6 engages IL6R, activates JAKs, phosphorylates STAT3, and maintains transcriptional programs for survival and immune suppression. The hypothesis is testable by comparing IL6-high/STAT3-active and IL6-low BRCA cell lines or organoids treated with satralizumab, measuring phospho-STAT3, viability, apoptosis, and immune-suppressive chemokines, with IL6R knockout and constitutively active STAT3 as mechanistic controls.",
+        "prediction": "Compared with IL6-low/STAT3-low BRCA models, IL6-high/STAT3-active models should show a larger satralizumab-induced decrease in phospho-STAT3, STAT3 target-gene expression, viability, clonogenic growth, and immune-suppressive chemokine production; IL6R loss should phenocopy the response, whereas enforced constitutively active STAT3 should blunt it. The hypothesis would be refuted if satralizumab has equal activity in IL6-low and IL6-high models, fails to reduce IL6-dependent STAT3 signaling, or remains fully effective after IL6R loss and STAT3 rescue.",
+        "choice": "satralizumab",
+        "support": [
+          {
+            "source_id": "PMID:43016947",
+            "claim": "A breast-cancer integrative network analysis identified IL6 and STAT3 as key connected nodes, supporting investigation of an IL6R-STAT3 signaling dependency.",
+            "quote": "The findings indicated that the genes STAT3, HIF1A, and IL6 served as key nodes connecting SCFA signalling and cancer formation."
+          },
+          {
+            "source_id": "PMID:43238197",
+            "claim": "A TNBC review identifies JAK/STAT signaling among pathways involved in TNBC progression, adaptation, immune evasion, and resistance, supporting the relevance of downstream STAT3 signaling in a BRCA subset.",
+            "quote": "Aberrant activation of multiple kinases signaling networks, including EGFR/HER family, JAK/STAT, PI3K/AKT/mTOR, MAPK/ERK, SRC, and AXL/MET pathways, plays a critical role in TNBC initiation, metastatic progression, metabolic adaptation, immune evasion, and resistance to conventional therapies."
+          }
+        ],
+        "summary": "Satralizumab may suppress IL6-high, STAT3-active breast cancer by blocking IL6R-driven JAK/STAT3 signaling, with greatest activity in tumors exhibiting an IL6-high immune-suppressive state.",
+        "targets": [
+          "IL6R",
+          "JAK/STAT3 signaling pathway",
+          "STAT3"
+        ],
+        "primary_target": "IL6R",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed",
+      "birth_pool": "cold",
+      "slot": 3,
+      "quality": 0.75,
+      "energy": 0.25,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.75,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:43016947",
+          "verdict": "partial",
+          "reason": "The source explicitly reports that STAT3, HIF1A, and IL6 are key connected nodes in an SCFA-breast-cancer network and describes STAT3 as a potential signaling chokepoint. It does not establish an IL6R dependency, direct IL6R signaling in tumor cells, or sensitivity to satralizumab; the source also characterizes the analysis as computational and non-quantitative."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43238197",
+          "verdict": "entails",
+          "reason": "The review explicitly identifies JAK/STAT signaling as involved in TNBC initiation, progression, metabolic adaptation, immune evasion, and treatment resistance. This supports the stated relevance of downstream JAK/STAT signaling in a TNBC-like BRCA subset, although it does not specifically validate IL6R blockade or STAT3 dependence in individual tumors."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Satralizumab is an allowed drug and the proposal is directed at a defined BRCA subset rather than breast cancer indiscriminately. The IL6-high/STAT3-active biomarker strategy provides plausible cancer-context specificity, although the supplied evidence does not establish that this subset is specifically dependent on IL6R or that satralizumab can suppress it.",
+        "mechanistic_coherence": "The proposed sequence from IL6R blockade to reduced JAK/STAT3 signaling and impaired survival or immune-suppressive programs is biologically coherent. However, the cited material supports general IL6/STAT3 or JAK/STAT relevance rather than the critical assumptions of IL6R dependence, tumor-cell-autonomous signaling, or satralizumab sensitivity in BRCA.",
+        "testability": "The idea specifies biomarker-stratified models, phospho-STAT3 and transcriptional readouts, fitness phenotypes, IL6R loss, constitutively active STAT3 rescue, and explicit refuting observations. These controls can distinguish IL6R-STAT3 dependence from nonspecific drug effects.",
+        "evidence_support": "The supplied records support that IL6 and STAT3 are connected nodes in a breast-cancer network and that JAK/STAT signaling is relevant to TNBC biology, but they do not directly demonstrate IL6R dependency, satralizumab activity, or selective sensitivity of IL6-high BRCA models."
+      },
+      "strength": "The proposal has unusually clear biomarker stratification and mechanistic rescue logic for a repurposing hypothesis. Its prediction that IL6-high/STAT3-active models should respond preferentially, with IL6R loss phenocopying drug treatment and constitutively active STAT3 reducing the effect, is concrete and falsifiable.",
+      "weakness": "The central target-to-cancer link is inferred rather than demonstrated. Network connectivity, STAT3 prognostic association, and broad JAK/STAT involvement do not establish an IL6R-specific dependency or show that satralizumab will inhibit tumor-cell signaling; IL6R-independent STAT3 activation, cytokine redundancy, and stromal rather than tumor-cell signaling could all weaken the proposed mechanism.",
+      "next_check": "In IL6-high and IL6-low BRCA organoids or cell lines, first verify IL6R expression, ligand-dependent phospho-STAT3 suppression by satralizumab, and direct target engagement. Compare satralizumab with IL6R genetic knockout and an isotype control, test rescue with constitutively active STAT3, and include IL6R-low or IL6R-null models to determine whether response tracks IL6R-dependent signaling rather than general cytokine or antibody effects."
+    },
+    "H0004": {
+      "candidate_id": "H0004",
+      "idea": {
+        "title": "Clascoterone blockade of androgen-receptor-dependent luminal androgen receptor breast carcinoma",
+        "idea": "In AR-high, ER/PR/HER2-negative BRCA tumors, AR transcriptional activity sustains proliferation and survival, creating a dependency that can be disrupted by the direct AR antagonist clascoterone. AR-high tumor models should therefore show greater clascoterone sensitivity and suppression of AR target genes than AR-low BRCA models, with limited activity after AR loss.",
+        "mechanism": "Clascoterone antagonizes the androgen receptor (AR), preventing androgen-dependent AR activation and transcription. In the AR-high/luminal androgen receptor subset of BRCA, this should reduce expression of AR-regulated proliferation and survival genes, decrease cell-cycle progression, and increase apoptosis; AR-low tumors should be comparatively less dependent on this mechanism.",
+        "principle": "Clascoterone antagonizes the androgen receptor (AR), preventing androgen-dependent AR activation and transcription. In the AR-high/luminal androgen receptor subset of BRCA, this should reduce expression of AR-regulated proliferation and survival genes, decrease cell-cycle progression, and increase apoptosis; AR-low tumors should be comparatively less dependent on this mechanism.",
+        "rationale": "Breast invasive carcinoma is molecularly heterogeneous, and a subtype-restricted dependency is more plausible than a nonspecific cytotoxic mechanism. The supplied literature identifies TNBC as a heterogeneous disease with limited established targets and emphasizes the importance of biomarker-guided therapeutic approaches; this supports testing a defined AR-high subgroup rather than treating all BRCA tumors as equivalent. The proposed mechanism is that clascoterone binds and antagonizes AR, reducing AR-dependent transcription of survival and proliferation programs in the luminal androgen receptor phenotype of TNBC. This is a repurposing hypothesis rather than an established anticancer indication: the supplied records do not demonstrate clascoterone activity in BRCA or establish AR as the response biomarker. A falsifiable study should compare AR-high/LAR and AR-low BRCA cell lines, organoids, or xenografts while measuring AR occupancy or transcriptional output, proliferation, apoptosis, and tumor growth. An alternative explanation is nonspecific drug toxicity; this would be weakened if sensitivity tracks AR expression and AR transcriptional suppression, but the hypothesis would be refuted if AR-high and AR-low models respond equally, if clascoterone does not reduce AR target-gene activity, or if AR knockout fails to phenocopy the drug response.",
+        "prediction": "Compared with AR-low BRCA models and AR-high models with AR genetically depleted, AR-high/AR-intact models should exhibit greater clascoterone-induced growth inhibition, reduced AR transcriptional signatures, and increased apoptosis at matched exposure; the hypothesis would be refuted if clascoterone has comparable effects across AR-high and AR-low models, fails to suppress AR target genes, or remains equally active after AR loss.",
+        "choice": "clascoterone",
+        "support": [
+          {
+            "source_id": "PMID:43238197",
+            "claim": "The supplied review characterizes TNBC as molecularly heterogeneous and emphasizes the need for biomarker-guided targeted strategies, supporting evaluation of a defined AR-high subgroup rather than unselected BRCA.",
+            "quote": "Targeting Kinase Signaling in Triple-Negative Breast Cancer and TNBC Brain Metastases: From Molecular Mechanisms to Precision Therapeutics."
+          },
+          {
+            "source_id": "PMID:43033554",
+            "claim": "The supplied study describes TNBC as an aggressive disease with limited actionable targets, motivating testing of a subtype-specific dependency such as AR signaling.",
+            "quote": "Targeting AP1S1 modulates the unfolded protein response and cell cycle and sensitizes triple-negative breast cancer to erlotinib."
+          }
+        ],
+        "summary": "Clascoterone may selectively inhibit androgen-receptor-driven breast invasive carcinoma, particularly the luminal androgen receptor subset of triple-negative disease.",
+        "targets": [
+          "AR",
+          "AR transcriptional program"
+        ],
+        "primary_target": "AR",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed",
+      "birth_pool": "hot",
+      "slot": 4,
+      "quality": 0.75,
+      "energy": 0.25,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.75,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:43238197",
+          "verdict": "entails",
+          "reason": "The review explicitly characterizes TNBC as molecularly heterogeneous, notes the lack of established molecular targets, and highlights biomarker-guided patient selection as an emerging strategy. This supports the cited general rationale for evaluating a defined subgroup, although it does not specifically support AR-high/LAR biology or clascoterone."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43033554",
+          "verdict": "partial",
+          "reason": "The study describes TNBC as aggressive and lacking actionable therapeutic targets, and experimentally identifies AP1S1 as a TNBC vulnerability. Those observations support the general motivation to investigate subtype-specific dependencies, but the source does not implicate AR, the LAR phenotype, or clascoterone, so it does not directly support the proposed target or drug."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "The selected drug is on the allowed list and the proposal is directed at a defined BRCA subgroup rather than arbitrary breast cancer. Restricting the hypothesis to AR-high/luminal androgen receptor, ER/PR/HER2-negative tumors gives it meaningful cancer and subtype specificity, although the supplied evidence does not establish that this subgroup is dependent on AR or especially responsive to clascoterone.",
+        "mechanistic_coherence": "The proposed causal chain—AR antagonism, suppression of AR transcriptional output, reduced proliferation and survival, and greater effects in AR-high tumors—is internally coherent and includes an AR-loss comparison. However, the supplied records do not establish clascoterone target engagement, anticancer activity, or AR dependency in BRCA, so the mechanism remains a plausible extrapolation rather than a supported cancer-specific mechanism.",
+        "testability": "The proposal specifies AR-high versus AR-low models, AR-intact versus AR-depleted comparators, matched exposure, molecular readouts, growth inhibition, and apoptosis. It also states clear refuting observations, including equal activity across AR strata, failure to suppress AR target genes, or persistence of activity after AR loss.",
+        "evidence_support": "The cited records support the general premises that TNBC is heterogeneous, aggressive, has limited established targets, and benefits from biomarker-guided approaches. They do not support the central premises that AR defines a BRCA dependency, that AR-high/LAR tumors are selectively vulnerable, or that clascoterone acts effectively in BRCA."
+      },
+      "strength": "The strongest feature is a specific, falsifiable biomarker-stratified hypothesis with appropriate genetic and molecular controls that could distinguish AR-mediated activity from nonspecific toxicity.",
+      "weakness": "The central drug-target-cancer link is unsupported by the supplied literature: neither cited source implicates AR or clascoterone in BRCA. The rationale therefore establishes why biomarker-guided testing is reasonable, but not why AR is the relevant dependency or why this drug should address it.",
+      "next_check": "Test clascoterone across a panel of molecularly annotated BRCA models spanning AR-high/LAR and AR-low groups, with androgen stimulation where appropriate, and measure direct AR pathway suppression alongside viability. Require concordance with AR genetic depletion or rescue using antagonist-resistant or constitutively active AR; lack of genotype- or AR-program-dependent response would refute the proposed mechanism."
+    },
+    "H0005": {
+      "candidate_id": "H0005",
+      "idea": {
+        "title": "Satralizumab Disruption of an IL6R-Dependent STAT3 State in Breast Cancer",
+        "idea": "A biomarker-defined subset of BRCA tumors with high IL6R expression and demonstrable IL6-dependent STAT3 activation depends on IL6R signaling for survival and proliferation. Satralizumab-mediated IL6R blockade will preferentially reduce STAT3 phosphorylation, STAT3 transcriptional output, and tumor-cell fitness in these models, whereas IL6R-low or IL6R-independent models will be relatively resistant.",
+        "mechanism": "Satralizumab binds IL6R and is proposed to prevent IL6-dependent receptor signaling in IL6R-expressing breast cancer cells. In the selected IL6-dependent subset, reduced receptor signaling should lower JAK-mediated STAT3 phosphorylation and nuclear STAT3 activity, suppressing survival and proliferation transcriptional programs and reducing tumor-cell fitness. This mechanism is expected to fail when STAT3 is activated independently of IL6R or when IL6R is absent.",
+        "principle": "Satralizumab binds IL6R and is proposed to prevent IL6-dependent receptor signaling in IL6R-expressing breast cancer cells. In the selected IL6-dependent subset, reduced receptor signaling should lower JAK-mediated STAT3 phosphorylation and nuclear STAT3 activity, suppressing survival and proliferation transcriptional programs and reducing tumor-cell fitness. This mechanism is expected to fail when STAT3 is activated independently of IL6R or when IL6R is absent.",
+        "rationale": "Satralizumab directly targets IL6R, but the supplied literature does not establish an IL6R-specific dependency in breast cancer; therefore, the hypothesis requires an explicit functional selection criterion rather than relying on IL6 or STAT3 expression alone. A breast-cancer network analysis identified IL6 and STAT3 as key nodes and reported experimental involvement of JAK2/STAT3 signaling in breast cancer models, while a TNBC review places JAK/STAT signaling among pathways contributing to progression, immune evasion, and treatment resistance. These observations support testing an IL6R-to-JAK/STAT3 circuit but do not prove that satralizumab will inhibit tumor-cell signaling. The proposed causal model is that tumor- or stroma-derived IL6 engages tumor-cell IL6R, activates JAK signaling, and maintains STAT3-dependent survival and proliferation programs. In matched BRCA or TNBC organoids, first select models by IL6R abundance and acute IL6-induced phospho-STAT3, then compare satralizumab with an isotype control and IL6R genetic loss while measuring receptor-proximal signaling, STAT3 transcriptional activity, apoptosis, clonogenic growth, and organoid expansion. Constitutively active STAT3 rescue and IL6R-low or IL6R-null models distinguish an IL6R-dependent mechanism from nonspecific antibody effects or STAT3 activation through alternative cytokine receptors.",
+        "prediction": "Relative to an isotype control, satralizumab should cause a larger decrease in phospho-STAT3, STAT3 target-gene expression, clonogenic survival, apoptosis resistance, and organoid growth in IL6R-high BRCA models whose STAT3 activation is acutely IL6-dependent than in IL6R-low, IL6R-null, or IL6-independent models; IL6R knockout should phenocopy the response, and constitutively active STAT3 should partially rescue growth. The hypothesis would be refuted if satralizumab fails to block IL6-induced STAT3 activation, shows no preferential activity in functionally IL6-dependent models, or retains the same antitumor effect after IL6R loss and STAT3 rescue.",
+        "choice": "satralizumab",
+        "support": [
+          {
+            "source_id": "PMID:43016947",
+            "claim": "This breast-cancer network analysis identifies IL6 and STAT3 as connected signaling nodes and reports experimental involvement of JAK2/STAT3 signaling in breast cancer models, supporting investigation of an upstream IL6R-dependent circuit without proving IL6R dependence.",
+            "quote": "The findings indicated that the genes STAT3, HIF1A, and IL6 served as key nodes connecting SCFA signalling and cancer formation."
+          },
+          {
+            "source_id": "PMID:43238197",
+            "claim": "This TNBC review supports the relevance of JAK/STAT signaling to a breast cancer subset because it links the pathway to progression, metabolic adaptation, immune evasion, and treatment resistance.",
+            "quote": "Aberrant activation of multiple kinases signaling networks, including EGFR/HER family, JAK/STAT, PI3K/AKT/mTOR, MAPK/ERK, SRC, and AXL/MET pathways, plays a critical role in TNBC initiation, metastatic progression, metabolic adaptation, immune evasion, and resistance to conventional therapies."
+          }
+        ],
+        "summary": "Satralizumab may selectively suppress IL6R-dependent, STAT3-active breast cancer models characterized by high IL6/IL6R signaling rather than broadly inhibiting breast cancer growth.",
+        "targets": [
+          "IL6R",
+          "JAK/STAT3 signaling pathway",
+          "STAT3"
+        ],
+        "primary_target": "IL6R",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0003",
+        "H0001"
+      ],
+      "operator": "refine",
+      "birth_pool": "cold",
+      "slot": 5,
+      "quality": 0.75,
+      "energy": 0.25,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.75,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:43016947",
+          "verdict": "entails",
+          "reason": "The source identifies IL6 and STAT3 as connected key nodes in breast-cancer network analyses and reports experimental involvement of JAK2/STAT3 signaling in breast-cancer models. Its limitations also match the stated claim: it does not establish an IL6R-specific dependency. Thus it supports the cited premise as framed, but not the stronger conclusion that satralizumab will inhibit breast-cancer cells."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43238197",
+          "verdict": "entails",
+          "reason": "The TNBC review explicitly places JAK/STAT among signaling networks involved in TNBC initiation, progression, metabolic adaptation, immune evasion, and treatment resistance. This supports the relevance of the pathway to a breast-cancer subset, while the review's discussion of redundancy and resistance limits support for a specific IL6R dependency or satralizumab response."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Satralizumab is on the allowed list and the proposal is directed at a biomarker-defined breast-cancer subset rather than generic tumor toxicity. However, the supplied evidence does not establish that Breast invasive carcinoma has an IL6R-specific dependency or that the proposed subset is sufficiently prevalent or clinically defined.",
+        "mechanistic_coherence": "The proposed causal chain from IL6R blockade to reduced JAK-mediated STAT3 activation and impaired fitness is biologically coherent, and the rationale appropriately distinguishes IL6R-dependent from alternative STAT3 activation. The main unresolved assumption is that satralizumab can effectively inhibit tumor-cell IL6R signaling in the relevant breast-cancer models, especially given the lack of direct breast-cancer evidence for satralizumab.",
+        "testability": "The proposal makes concrete, falsifiable predictions using IL6R-high versus IL6R-low or IL6R-null models, isotype and genetic controls, signaling and functional readouts, IL6R knockout phenocopy, and constitutively active STAT3 rescue. It also specifies observations that would refute the mechanism.",
+        "evidence_support": "The supplied sources support the involvement of IL6, STAT3, and JAK/STAT signaling in breast cancer or TNBC at a general pathway level, but they do not demonstrate IL6R-specific dependency, direct satralizumab activity, or preferential sensitivity of IL6R-dependent breast-cancer cells."
+      },
+      "strength": "This is a well-defined and experimentally discriminable hypothesis that uses functional IL6-dependence, rather than IL6R or STAT3 expression alone, to define the proposed responder subset.",
+      "weakness": "The central breast-cancer-specific premise remains unsubstantiated: the cited literature does not show that IL6R is a tumor-cell dependency in BRCA or that satralizumab blocks this circuit in breast-cancer models. IL6/STAT3 pathway relevance is not equivalent to IL6R dependence.",
+      "next_check": "In breast-cancer organoids or cell lines, demonstrate IL6R surface expression, acute IL6-induced and satralizumab-blockable STAT3 phosphorylation, and selective fitness loss after IL6R knockout or pharmacologic blockade. Compare these effects with genetic IL6R loss, IL6-neutralization, an IL6R-independent STAT3 activator, and IL6R-low controls, preferably in tumor-stroma co-culture models to test the proposed source of IL6."
+    },
+    "H0006": {
+      "candidate_id": "H0006",
+      "idea": {
+        "title": "Tezepelumab blockade of CAF-derived TSLP to reverse immune exclusion in triple-negative breast carcinoma",
+        "idea": "In TSLP-high triple-negative breast carcinoma, cancer-associated fibroblast-derived TSLP sustains an immune-excluded microenvironment through TSLP receptor signaling in stromal and immune cells, limiting cytotoxic T-cell recruitment or function. Neutralization of TSLP with tezepelumab should reduce this stromal immune-exclusion program and inhibit tumor growth preferentially in TSLP-high models, rather than in TSLP-low or TSLP-independent tumors.",
+        "mechanism": "Tezepelumab binds and neutralizes extracellular thymic stromal lymphopoietin (TSLP), preventing TSLP from activating its receptor complex containing IL7R and CRLF2 on responsive immune or stromal cells. In a TSLP-producing CAF-rich TNBC microenvironment, this is proposed to reduce downstream stromal inflammatory and immune-exclusion signaling, increase access or activity of CD8-positive effector T cells, and consequently reduce survival of the tumor-cell compartment. The proposed causal chain is CAF-derived TSLP to TSLP-receptor signaling to immune exclusion to tumor persistence; each step requires experimental validation in BRCA models.",
+        "principle": "Tezepelumab binds and neutralizes extracellular thymic stromal lymphopoietin (TSLP), preventing TSLP from activating its receptor complex containing IL7R and CRLF2 on responsive immune or stromal cells. In a TSLP-producing CAF-rich TNBC microenvironment, this is proposed to reduce downstream stromal inflammatory and immune-exclusion signaling, increase access or activity of CD8-positive effector T cells, and consequently reduce survival of the tumor-cell compartment. The proposed causal chain is CAF-derived TSLP to TSLP-receptor signaling to immune exclusion to tumor persistence; each step requires experimental validation in BRCA models.",
+        "rationale": "The supplied literature identifies cancer-associated fibroblasts (CAFs) as mediators of therapeutic resistance and immune exclusion in TNBC, and it emphasizes functional stromal reprogramming rather than nonspecific CAF depletion. Tezepelumab directly neutralizes TSLP, providing a testable way to interrupt a proposed CAF-to-immune-cell signaling axis. The cancer-specific premise is that the effect should be concentrated in TNBC or other BRCA tumors with high CAF-associated TSLP expression and an immune-excluded phenotype, rather than being a general cytotoxic effect. This TSLP assignment remains a hypothesis: the supplied records do not establish TSLP as the causal driver of breast-cancer immune exclusion or demonstrate antitumor activity of tezepelumab. Testing should use TSLP-high and TSLP-low TNBC organoids or xenografts with matched CAFs and immune cells, measure TSLP-receptor pathway activity, chemokine production, cytotoxic T-cell infiltration and tumor growth, and include TSLP depletion or recombinant-TSLP rescue. A lack of TSLP-dependent response, unchanged immune exclusion despite pathway neutralization, or equivalent activity in TSLP-low models would argue against the mechanism.",
+        "prediction": "Compared with TSLP-low TNBC models, TSLP-high TNBC organoid-CAF-immune co-cultures or xenografts should show greater tezepelumab-associated reduction in TSLP-receptor pathway activity, improved CD8-positive T-cell infiltration or cytotoxicity, and reduced tumor growth, with effects attenuated by TSLP depletion and restored by excess recombinant TSLP. The hypothesis would be refuted if tezepelumab has equal activity in TSLP-low and TSLP-high models, fails to alter the immune-exclusion phenotype, or remains active after CAF-derived TSLP is genetically removed.",
+        "choice": "tezepelumab",
+        "support": [
+          {
+            "source_id": "PMID:43238195",
+            "claim": "This review supports the premise that CAFs contribute to immune exclusion and therapy resistance in TNBC, motivating a test of stromal signaling blockade.",
+            "quote": "Beyond the Tumor Cell: How Cancer-Associated Fibroblasts' Reprogramming Modulates Targeted Therapy Response Across HR+, HER2+, and Triple-Negative Breast Cancer."
+          },
+          {
+            "source_id": "PMID:43238197",
+            "claim": "This review supports restricting the proposal to a biomarker-defined TNBC subgroup because TNBC is heterogeneous and immune evasion is a clinically relevant feature.",
+            "quote": "Targeting Kinase Signaling in Triple-Negative Breast Cancer and TNBC Brain Metastases: From Molecular Mechanisms to Precision Therapeutics."
+          }
+        ],
+        "summary": "Tezepelumab may selectively impair TSLP-dependent cancer-associated fibroblast signaling in a TSLP-high, immune-excluded subset of breast invasive carcinoma, thereby restoring effector T-cell access and reducing tumor growth.",
+        "targets": [
+          "TSLP",
+          "TSLP–IL7R/CRLF2 signaling"
+        ],
+        "primary_target": "TSLP",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0004"
+      ],
+      "operator": "recombine",
+      "birth_pool": "hot",
+      "slot": 6,
+      "quality": 0.75,
+      "energy": 0.25,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.75,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:43238195",
+          "verdict": "entails",
+          "reason": "The review explicitly describes CAFs as promoting immune evasion, therapy resistance, and immune exclusion in TNBC, and discusses functional stromal reprogramming and targeting stromal signaling. This supports the cited premise that CAF-mediated signaling blockade is worth testing, although it does not specifically implicate TSLP or tezepelumab."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43238197",
+          "verdict": "partial",
+          "reason": "The review supports that TNBC is heterogeneous and that immune evasion is clinically relevant, which is consistent with restricting a hypothesis to a biomarker-defined subgroup. It does not identify TSLP-high TNBC, establish TSLP as a biomarker, or support TSLP neutralization."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Tezepelumab is an allowed drug and the proposal is directed at a biologically defined TNBC subset within breast invasive carcinoma rather than at generic tumor toxicity. However, the cancer-specific TSLP dependency is proposed rather than established in the supplied evidence.",
+        "mechanistic_coherence": "The proposed chain from CAF-derived extracellular TSLP through TSLP-receptor signaling to immune exclusion and tumor persistence is biologically coherent, and tezepelumab's neutralization mechanism matches the proposed intervention. The main assumption is that TSLP is an active, accessible driver of immune exclusion in TNBC CAF-rich models; this is not demonstrated by the supplied records.",
+        "testability": "The hypothesis specifies TSLP-high versus TSLP-low models, matched CAF and immune components, pathway and phenotypic readouts, TSLP depletion, recombinant-TSLP rescue, and observations that would refute the mechanism. These controls can distinguish TSLP-dependent activity from nonspecific or TSLP-independent effects.",
+        "evidence_support": "The supplied records support CAF involvement in TNBC immune exclusion and therapy resistance and support TNBC heterogeneity and immune evasion, but they provide no direct evidence that TSLP is elevated, CAF-derived, causally involved, or therapeutically targetable in breast cancer, nor evidence of tezepelumab activity in BRCA models."
+      },
+      "strength": "The proposal is unusually falsifiable for a stromal repurposing hypothesis: it defines a biomarker-selected subgroup, links the drug to a named extracellular target, includes pathway and immune readouts, and specifies genetic depletion and ligand-rescue tests as well as refuting outcomes.",
+      "weakness": "The central TSLP assignment is unsupported by the supplied literature. The cited records establish a broad CAF/immune-exclusion rationale in TNBC but do not implicate TSLP or demonstrate that tezepelumab can alter this phenotype; therefore the cancer-specific dependency and target evidence remain speculative.",
+      "next_check": "First establish in independent TNBC and BRCA datasets and CAF-containing specimens that TSLP is enriched in CAFs, that IL7R/CRLF2-responsive cells are present, and that TSLP abundance correlates with an immune-excluded phenotype. Then test tezepelumab against isotype control in TSLP-high and TSLP-low CAF-immune co-cultures or humanized models, with CAF-specific TSLP knockout and recombinant-TSLP rescue, while measuring receptor-proximal signaling, chemokines, CD8 function, and tumor growth."
+    },
+    "H0009": {
+      "candidate_id": "H0009",
+      "idea": {
+        "title": "Satralizumab blockade of an IL6R-dependent STAT3 state in triple-negative breast cancer",
+        "idea": "A subset of BRCA, particularly triple-negative breast cancer, has tumor-cell-autonomous or paracrine IL6R dependence in which IL6 signaling sustains JAK-mediated STAT3 activation and survival. Satralizumab will therefore preferentially suppress phospho-STAT3, clonogenic growth, and survival in IL6R-positive, IL6-responsive models, whereas IL6R-low or IL6R-null models will be relatively resistant.",
+        "mechanism": "Satralizumab binds IL6R and is proposed to prevent IL6-dependent receptor signaling. In an IL6R-positive, IL6-responsive BRCA subset, this should reduce JAK-mediated STAT3 phosphorylation and nuclear transcriptional activity, lowering survival, proliferation, and immune-suppressive gene programs. The proposed selectivity depends on demonstrable IL6R ligand responsiveness and tumor reliance on this circuit, not on generic antibody-mediated cytotoxicity; IL6R-independent STAT3 activation should not be expected to respond strongly.",
+        "principle": "Satralizumab binds IL6R and is proposed to prevent IL6-dependent receptor signaling. In an IL6R-positive, IL6-responsive BRCA subset, this should reduce JAK-mediated STAT3 phosphorylation and nuclear transcriptional activity, lowering survival, proliferation, and immune-suppressive gene programs. The proposed selectivity depends on demonstrable IL6R ligand responsiveness and tumor reliance on this circuit, not on generic antibody-mediated cytotoxicity; IL6R-independent STAT3 activation should not be expected to respond strongly.",
+        "rationale": "Satralizumab is an IL6R-directed antibody, so IL6R is the proposed direct target; the downstream JAK/STAT3 pathway is a mechanistic consequence rather than the drug's direct molecular target. The supplied breast-cancer network analysis identifies IL6 and STAT3 as connected nodes and reports experimental involvement of JAK2/STAT3 signaling in breast cancer models, while the TNBC literature places JAK/STAT signaling among pathways involved in progression, immune evasion, and treatment resistance. These observations support testing, but do not establish, an IL6R-specific dependency. The key assumption is that a measurable fraction of BRCA tumor cells retains ligand-responsive IL6R signaling rather than activating STAT3 through unrelated cytokines or receptor systems. This can be tested in matched IL6R-high/IL6R-low BRCA or TNBC organoids and cell lines by confirming IL6-induced STAT3 phosphorylation and satralizumab-mediated receptor-pathway blockade, then comparing satralizumab with an isotype control and IL6R genetic loss. Tumor-cell-autonomous effects should be separated from stromal effects using purified tumor cultures and, separately, stromal or immune co-cultures. Constitutively active STAT3 provides a downstream rescue test, while IL6R-null models test target dependence.",
+        "prediction": "Relative to an isotype control, satralizumab should cause a larger reduction in phospho-STAT3, STAT3 target-gene expression, clonogenic growth, and viability in IL6R-high/IL6-responsive BRCA or TNBC models than in IL6R-low or IL6R-null models; IL6R knockout should phenocopy the response, and constitutively active STAT3 should partially rescue growth. The hypothesis would be refuted if satralizumab fails to suppress IL6-induced STAT3 activation, has no preferential effect in IL6R-high models, or remains equally effective after IL6R loss and downstream STAT3 rescue.",
+        "choice": "satralizumab",
+        "support": [
+          {
+            "source_id": "PMID:43016947",
+            "claim": "This breast-cancer integrative analysis identifies IL6 and STAT3 as connected signaling nodes, supporting investigation of an IL6R–STAT3 dependency while not establishing IL6R-specific drug sensitivity.",
+            "quote": "The findings indicated that the genes STAT3, HIF1A, and IL6 served as key nodes connecting SCFA signalling and cancer formation."
+          },
+          {
+            "source_id": "PMID:43238197",
+            "claim": "This TNBC review supports the relevance of JAK/STAT signaling to a biologically aggressive BRCA subset involving progression, adaptation, immune evasion, and treatment resistance.",
+            "quote": "Aberrant activation of multiple kinases signaling networks, including EGFR/HER family, JAK/STAT, PI3K/AKT/mTOR, MAPK/ERK, SRC, and AXL/MET pathways, plays a critical role in TNBC initiation, metastatic progression, metabolic adaptation, immune evasion, and resistance to conventional therapies."
+          }
+        ],
+        "summary": "Satralizumab may selectively impair IL6-high, IL6R-positive, STAT3-active breast cancer by disrupting an IL6R–JAK–STAT3 survival circuit.",
+        "targets": [
+          "IL6R",
+          "JAK/STAT3 signaling pathway",
+          "STAT3"
+        ],
+        "primary_target": "IL6R",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0001",
+        "H0003"
+      ],
+      "operator": "refine",
+      "birth_pool": "cold",
+      "slot": 9,
+      "quality": 0.75,
+      "energy": 0.25,
+      "components": {
+        "task_fit": 0.75,
+        "mechanistic_coherence": 0.75,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:43016947",
+          "verdict": "entails",
+          "reason": "The full abstract states that STAT3 and IL6 are key connected nodes in a breast-cancer SCFA-host network and reports experimental involvement of JAK2/STAT3 signaling in breast-cancer models. This supports the claimed relevance of IL6/STAT3 signaling and explicitly does not establish IL6R-specific drug sensitivity or dependency."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43238197",
+          "verdict": "entails",
+          "reason": "The TNBC review explicitly identifies aberrant JAK/STAT signaling as involved in TNBC initiation, progression, metabolic adaptation, immune evasion, and treatment resistance. It supports pathway relevance in TNBC, but does not demonstrate IL6R dependence, IL6 responsiveness, or satralizumab efficacy."
+        }
+      ],
+      "scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Satralizumab is an allowed drug and the proposal is directed toward a biologically defined BRCA/TNBC subset rather than generic cytotoxicity. However, the supplied evidence does not establish that IL6R-dependent tumors are specific to BRCA or that this subset is clinically prevalent, so the cancer-specific fit is plausible but not compelling.",
+        "mechanistic_coherence": "The proposed causal chain—IL6R blockade reducing IL6-induced JAK/STAT3 activation and selectively impairing IL6-responsive tumor models—is internally coherent and appropriately distinguishes IL6R from downstream STAT3. Its main limitation is that the cited evidence supports IL6/STAT3 or JAK/STAT relevance, not a demonstrated IL6R-dependent breast-cancer state or satralizumab sensitivity.",
+        "testability": "The proposal supplies concrete comparisons and falsifiable predictions: IL6R-high versus IL6R-low/null models, isotype control, IL6R knockout, pathway readouts, clonogenicity and viability, and constitutively active STAT3 rescue. Failure of pathway suppression, biomarker selectivity, or dependence on IL6R loss is explicitly identified as refuting evidence.",
+        "evidence_support": "The cited records support broad involvement of IL6/STAT3 and JAK/STAT signaling in breast cancer or TNBC, but neither establishes IL6R-specific dependency, tumor-cell-autonomous signaling, or satralizumab activity. Thus the premises are partially supported and the central repurposing assumption remains unvalidated."
+      },
+      "strength": "The idea is mechanistically focused, avoids claiming generic antibody-mediated cytotoxicity, and provides unusually clear target-dependence and downstream-rescue tests that could distinguish IL6R dependence from nonspecific STAT3 activity.",
+      "weakness": "The central target premise is substantially stronger than the supplied evidence: network-node status and a review describing JAK/STAT involvement do not demonstrate IL6R expression, IL6 ligand responsiveness, IL6R addiction, or selective vulnerability in BRCA/TNBC. The proposal also assumes satralizumab can effectively inhibit the relevant tumor-cell or paracrine IL6R compartment without establishing this in breast-cancer models.",
+      "next_check": "First profile matched BRCA/TNBC models for IL6R surface expression, IL6-induced STAT3 phosphorylation, and dependence on endogenous or exogenous IL6 using IL6R knockout or blockade. Then compare satralizumab with genetic IL6R loss and a mechanistically distinct IL6/JAK/STAT3 inhibitor, including IL6R-low controls, stromal/immune co-cultures, and rescue with constitutively active STAT3."
+    },
+    "H0012": {
+      "candidate_id": "H0012",
+      "idea": {
+        "title": "Bexagliflozin targets an SLC5A2-dependent glucose-fuelled state in breast carcinoma",
+        "idea": "A subset of BRCA, particularly metabolically stressed triple-negative tumors, is dependent on aberrant SLC5A2-mediated glucose uptake to sustain glycolysis, biosynthetic activity, and survival. Bexagliflozin will therefore inhibit glucose uptake and growth more strongly in SLC5A2-high BRCA models than in SLC5A2-low models or nonmalignant mammary epithelial controls, with genetic SLC5A2 loss producing a similar phenotype.",
+        "mechanism": "Bexagliflozin inhibits the direct transporter target SLC5A2, reducing sodium-coupled glucose entry in SLC5A2-high BRCA tumor cells. Lower intracellular glucose availability should decrease glycolytic ATP generation and carbon flux into nucleotide, lipid, and glycan biosynthesis, producing energetic stress, cell-cycle slowing, and apoptosis preferentially in tumors that rely on this transporter. SLC5A2 genetic depletion should reproduce the metabolic and growth effects, distinguishing transporter-dependent activity from nonspecific toxicity.",
+        "principle": "Bexagliflozin inhibits the direct transporter target SLC5A2, reducing sodium-coupled glucose entry in SLC5A2-high BRCA tumor cells. Lower intracellular glucose availability should decrease glycolytic ATP generation and carbon flux into nucleotide, lipid, and glycan biosynthesis, producing energetic stress, cell-cycle slowing, and apoptosis preferentially in tumors that rely on this transporter. SLC5A2 genetic depletion should reproduce the metabolic and growth effects, distinguishing transporter-dependent activity from nonspecific toxicity.",
+        "rationale": "Bexagliflozin is an approved inhibitor of the sodium-glucose cotransporter SGLT2, encoded by SLC5A2. The proposed mechanism is cancer-selective rather than generic cytotoxicity: tumors with high SLC5A2 expression or dependency would lose a glucose-import route, causing reduced glycolytic flux, ATP and biosynthetic precursor production, and ultimately proliferation or apoptosis. This is consistent with the supplied TNBC metabolic-dependency literature, which emphasizes that breast-cancer metabolic vulnerabilities can be context-specific and identifies TNBC-specific essential genes using DepMap-informed modeling; however, that source does not establish SLC5A2 as a BRCA dependency, so direct target engagement and functional dependence remain assumptions to test. The hypothesis can be evaluated by comparing SLC5A2-high and SLC5A2-low BRCA cell lines and organoids, measuring bexagliflozin-sensitive glucose uptake, glycolysis, proliferation, and apoptosis, and testing whether SLC5A2 knockout phenocopies drug treatment. A selective effect that tracks with SLC5A2 expression and is absent in SLC5A2-low models would support the mechanism, whereas equivalent activity despite absent SLC5A2 or failure of genetic SLC5A2 loss to reproduce the phenotype would refute it.",
+        "prediction": "Compared with SLC5A2-low BRCA models and nonmalignant mammary epithelial controls, SLC5A2-high BRCA cell lines and organoids should show greater bexagliflozin-sensitive glucose uptake, reduced glycolytic flux and proliferation, and increased apoptosis; CRISPR SLC5A2 loss should phenocopy these effects. The hypothesis would be refuted if bexagliflozin inhibits SLC5A2-low and SLC5A2-high models equally, if it has no measurable effect on glucose uptake in SLC5A2-high cells, or if SLC5A2 loss fails to reproduce drug sensitivity.",
+        "choice": "bexagliflozin",
+        "support": [
+          {
+            "source_id": "PMID:42278581",
+            "claim": "This source supports investigating context-specific metabolic dependencies in TNBC using DepMap-linked functional modeling, but it does not directly establish SLC5A2 dependence.",
+            "quote": "The model identified 57 TNBC-specific essential genes, including Enolase 1 ( ENO1 ), that were missed by MOMA-based prediction."
+          },
+          {
+            "source_id": "PMID:43011687",
+            "claim": "This review supports treating the proposed metabolic vulnerability as a testable hypothesis requiring perturbation validation rather than as an established BRCA dependency.",
+            "quote": "a computational prediction of a metabolic vulnerability is not the same evidentiary object as an experimentally confirmed one"
+          }
+        ],
+        "summary": "Bexagliflozin may selectively suppress SLC5A2-high breast invasive carcinoma by blocking tumor-cell sodium-glucose uptake and the metabolic fitness required for proliferation.",
+        "targets": [
+          "SLC5A2",
+          "sodium-glucose cotransport and tumor glucose-metabolism pathway"
+        ],
+        "primary_target": "SLC5A2",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "restart",
+      "birth_pool": "hot",
+      "slot": 12,
+      "quality": 0.625,
+      "energy": 0.375,
+      "components": {
+        "task_fit": 0.5,
+        "mechanistic_coherence": 0.5,
+        "testability": 1.0,
+        "evidence_support": 0.5
+      },
+      "evidence_checks": [
+        {
+          "index": 0,
+          "source_id": "PMID:42278581",
+          "verdict": "partial",
+          "reason": "The source supports investigating context-specific metabolic dependencies in TNBC and reports DepMap-linked modeling that identified TNBC-specific essential genes. It does not mention SLC5A2, bexagliflozin, sodium-glucose transport, or establish that the reported framework identifies an SLC5A2 dependency in BRCA."
+        },
+        {
+          "index": 1,
+          "source_id": "PMID:43011687",
+          "verdict": "entails",
+          "reason": "The review explicitly states that computational predictions of metabolic vulnerabilities are not equivalent to experimentally confirmed vulnerabilities and emphasizes the need for perturbation validation. This directly supports the cited claim that the proposed vulnerability should be treated as a testable hypothesis rather than an established BRCA dependency."
+        }
+      ],
+      "scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "raw_scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "protocol_adjustments": [],
+      "reasons": {
+        "task_fit": "Bexagliflozin is an allowed drug and the proposal is directed at BRCA, with a breast-cancer subtype and biomarker-defined population specified. However, the central premise that SLC5A2 is expressed, functional, and selectively dependency-forming in a BRCA subset is not established by the supplied evidence, so cancer specificity remains largely hypothetical.",
+        "mechanistic_coherence": "The proposed causal chain from SLC5A2 inhibition to reduced glucose uptake, metabolic stress, and selective growth inhibition is internally coherent if tumor cells truly depend on SLC5A2-mediated glucose transport. Major assumptions remain unvalidated, including target engagement in breast tumor cells, whether SLC5A2 is a meaningful glucose-import route in BRCA, and whether bexagliflozin's cellular effects would be attributable specifically to SLC5A2 rather than other pharmacologic or metabolic effects.",
+        "testability": "The proposal gives concrete comparisons between SLC5A2-high and SLC5A2-low BRCA models, nonmalignant controls, pharmacologic glucose-uptake and glycolysis measurements, and CRISPR SLC5A2 loss. It also states refuting observations, including equal activity across expression groups, absent glucose-uptake inhibition, or failure of genetic loss to phenocopy drug treatment.",
+        "evidence_support": "The cited records support the general importance of context-specific metabolic dependencies and the distinction between computational predictions and experimentally validated vulnerabilities. They do not provide direct evidence for SLC5A2 expression, dependency, drug engagement, or selective vulnerability in BRCA, so support for the central target premise is only partial."
+      },
+      "strength": "The hypothesis is unusually explicit about its conditional mechanism, biomarker-defined responder group, genetic phenocopy experiment, comparator models, and observations that would refute the claim.",
+      "weakness": "The proposed cancer-specific dependency is not demonstrated: neither cited source implicates SLC5A2 in breast carcinoma, and the rationale does not establish that SLC5A2 is a relevant or rate-limiting glucose transporter in the proposed tumors. Consequently, the hypothesis currently rests on an unverified target-selection assumption.",
+      "next_check": "First verify SLC5A2 RNA and protein expression, plasma-membrane localization, and DepMap dependency across BRCA and nonmalignant mammary models. Then measure target-proximal effects of bexagliflozin on sodium-dependent glucose uptake and test rescue or resistance with SLC5A2 knockout and re-expression; include an SLC5A2-low model and a pharmacologically inactive or orthogonal perturbation control to distinguish target-specific effects from nonspecific metabolic toxicity."
+    }
+  },
+  "selected": "H0001",
+  "selection_rule": "highest quality in the complete EvoDiverse archive",
+  "valid_candidates": 7,
+  "distinct_choices": 4,
+  "submission": {
+    "task_id": "C003",
+    "candidate_id": "H0001",
+    "tcga": "BRCA",
+    "drug_id": "DC5409",
+    "candidate_schema_version": 2,
+    "primary_target": "IL6R",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "IL6R",
+      "JAK2/STAT3 pathway"
+    ],
+    "mechanism": "Satralizumab directly targets IL6R and is proposed to block IL6-dependent receptor signaling, reducing downstream JAK2 activation and STAT3 phosphorylation. Reduced STAT3 transcriptional activity should weaken anti-apoptotic and proliferative programs in IL6-high breast cancer cells and may decrease STAT3-associated immune-exclusion signals in the tumor microenvironment. The intended context is an IL6/STAT3-dependent breast cancer subset, not breast cancer cells indiscriminately.",
+    "prediction": "Compared with an isotype control, satralizumab should produce a larger reduction in phospho-STAT3, STAT3 target-gene expression, organoid growth, and clonogenic survival in IL6-high/phospho-STAT3-high BRCA or TNBC models than in IL6-low/phospho-STAT3-low models; constitutively active STAT3 should partially rescue the phenotype. The hypothesis would be refuted if satralizumab neither suppresses IL6-induced STAT3 signaling nor preferentially inhibits IL6-high models, or if its effect is unchanged by IL6R loss or STAT3 rescue.",
+    "rationale": "The supplied breast-cancer network analysis identifies IL6 and STAT3 as key nodes connecting signaling and tumor formation, and reports experimental involvement of the JAK2/STAT3 pathway in breast cancer models. This supports testing IL6R as an upstream, therapeutically addressable dependency rather than treating STAT3 expression alone as proof of drug sensitivity. The proposed mechanism is that satralizumab binds IL6R, interrupts IL6-dependent receptor signaling, decreases JAK2-mediated STAT3 phosphorylation and transcriptional output, and thereby reduces survival and proliferation while potentially relieving STAT3-associated immune suppression. The hypothesis is deliberately biomarker-defined: it predicts preferential activity in tumors with high IL6/IL6R expression, elevated phospho-STAT3, or an IL6/STAT3 transcriptional signature, and can be tested using matched IL6-high and IL6-low BRCA or TNBC organoids, isotype-treated controls, phospho-STAT3 measurements, proliferation and apoptosis assays, and rescue with constitutively active STAT3. The supplied literature supports the pathway premise but does not establish satralizumab efficacy in breast cancer.",
+    "parents": [],
+    "operator": "seed",
+    "lineage": {
+      "birth_pool": "cold",
+      "slot": 1
+    },
+    "claimed_targets": [
+      "IL6R",
+      "JAK2/STAT3 pathway"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43016947",
+        "claim": "This supplied breast-cancer analysis identifies IL6 and STAT3 as key nodes and reports experimental involvement of JAK2/STAT3 signaling in breast cancer models, supporting the pathway premise for an IL6R-directed test.",
+        "quote": "Short-chain fatty acids (SCFAs) mediated gut breast crosstalk in breast cancer: integrative network analysis of molecular signaling, immune infiltration and prognostic biomarkers."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Satralizumab blockade of IL6R–STAT3 dependence in inflammatory breast carcinoma",
+      "SUMMARY": "Satralizumab may suppress IL6R-driven JAK2/STAT3 signaling and selectively impair growth of IL6-high, STAT3-active breast cancer, particularly triple-negative tumors.",
+      "HYPOTHESIS": "IL6-high breast tumors with constitutive STAT3 activity depend on IL6R signaling to maintain proliferation, survival, and an immune-suppressive state. Satralizumab-mediated IL6R blockade will reduce JAK2/STAT3 activation and tumor-cell fitness more strongly in IL6-high, STAT3-active breast cancer models than in IL6-low models.",
+      "RATIONALE": "The supplied breast-cancer network analysis identifies IL6 and STAT3 as key nodes connecting signaling and tumor formation, and reports experimental involvement of the JAK2/STAT3 pathway in breast cancer models. This supports testing IL6R as an upstream, therapeutically addressable dependency rather than treating STAT3 expression alone as proof of drug sensitivity. The proposed mechanism is that satralizumab binds IL6R, interrupts IL6-dependent receptor signaling, decreases JAK2-mediated STAT3 phosphorylation and transcriptional output, and thereby reduces survival and proliferation while potentially relieving STAT3-associated immune suppression. The hypothesis is deliberately biomarker-defined: it predicts preferential activity in tumors with high IL6/IL6R expression, elevated phospho-STAT3, or an IL6/STAT3 transcriptional signature, and can be tested using matched IL6-high and IL6-low BRCA or TNBC organoids, isotype-treated controls, phospho-STAT3 measurements, proliferation and apoptosis assays, and rescue with constitutively active STAT3. The supplied literature supports the pathway premise but does not establish satralizumab efficacy in breast cancer.",
+      "FINAL DRUG": "satralizumab",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 7521,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1310,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 8831,
+        "attribution": {
+          "items": {
+            "msg_07df4df1200843c0016b34c34fb62c87d0a1f27e94ab51a315": {
+              "input_tokens": 6058,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6058,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_07df4df1200843c0016b34c359f50487d0b4aef99c2c878177": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 794,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 794
+                }
+              ]
+            },
+            "rs_07df4df1200843c0016b34c350941087d0af3d895131e884d0": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1461,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7521,
+        "completion_tokens": 1310
+      },
+      "status": "responded",
+      "prompt_hash": "84b4441bdd63f4daa67edd859956869b30e5145bb9d336fc59718181dec02c9f",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 25.875,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8387,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 956,
+        "output_tokens_details": {
+          "reasoning_tokens": 215
+        },
+        "total_tokens": 9343,
+        "attribution": {
+          "items": {
+            "msg_0f96d94bd0dbb5ee016b34c369c36087d08b76c5548b39e6d5": {
+              "input_tokens": 6903,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6903,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0f96d94bd0dbb5ee016b34c36e78d087d09da3587ef4fd341f": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 741,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 741
+                }
+              ]
+            },
+            "rs_0f96d94bd0dbb5ee016b34c36a833087d09f2f6d9a96e3bf03": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 215
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8387,
+        "completion_tokens": 956
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 20.03200000000652,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 3,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 7524,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1417,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 8941,
+        "attribution": {
+          "items": {
+            "msg_00c807597c54de5d016b34c37dc24087d096d6dbcd88617196": {
+              "input_tokens": 6058,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6058,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_00c807597c54de5d016b34c387dea887d09bd85ba41a072bc3": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 901,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 901
+                }
+              ]
+            },
+            "rs_00c807597c54de5d016b34c37e7dd487d08106040f1499f55d": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1464,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7524,
+        "completion_tokens": 1417
+      },
+      "status": "responded",
+      "prompt_hash": "b928509c22697efb8e16a571d1df6293cc7644ba29fbbacde1d212b55c82db82",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 27.780999999988126,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 4,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 7595,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1451,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 9046,
+        "attribution": {
+          "items": {
+            "msg_0b8b83d3869400bf016b34c399229087d0b82d4b5b93d3afba": {
+              "input_tokens": 6132,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6132,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0b8b83d3869400bf016b34c3a300d887d0a6806654c5c79b13": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 935,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 935
+                }
+              ]
+            },
+            "rs_0b8b83d3869400bf016b34c399a00c87d0ab9f32a0b1f6438d": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1461,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7595,
+        "completion_tokens": 1451
+      },
+      "status": "responded",
+      "prompt_hash": "84b4441bdd63f4daa67edd859956869b30e5145bb9d336fc59718181dec02c9f",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 27.75,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 5,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8528,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1096,
+        "output_tokens_details": {
+          "reasoning_tokens": 241
+        },
+        "total_tokens": 9624,
+        "attribution": {
+          "items": {
+            "msg_0a8923d47b7192e7016b34c3b4d64887d0aa7a6ac836002092": {
+              "input_tokens": 7044,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7044,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a8923d47b7192e7016b34c3b9efd887d0ad4596e2bd380b02": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 855,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 855
+                }
+              ]
+            },
+            "rs_0a8923d47b7192e7016b34c3b5825c87d098eeb2c6f3187bac": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 241
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8528,
+        "completion_tokens": 1096
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 21.5,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 6,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 7524,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1324,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 8848,
+        "attribution": {
+          "items": {
+            "msg_0a6429307f3b077e016b34c3ca798c87d0a1fc928af65a2da0": {
+              "input_tokens": 6058,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6058,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a6429307f3b077e016b34c3d453ec87d0bc84c9cdfbb1b35d": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 808,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 808
+                }
+              ]
+            },
+            "rs_0a6429307f3b077e016b34c3caf30c87d08f88b3e4c6323706": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1464,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7524,
+        "completion_tokens": 1324
+      },
+      "status": "responded",
+      "prompt_hash": "b928509c22697efb8e16a571d1df6293cc7644ba29fbbacde1d212b55c82db82",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 26.484000000025844,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 7,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8370,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1109,
+        "output_tokens_details": {
+          "reasoning_tokens": 333
+        },
+        "total_tokens": 9479,
+        "attribution": {
+          "items": {
+            "msg_05ec952096efe492016b34c3e4f1fc87d0addb1c1d4c28bb1d": {
+              "input_tokens": 6886,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6886,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_05ec952096efe492016b34c3eb6da087d0a700bec5f37397e6": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 776,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 776
+                }
+              ]
+            },
+            "rs_05ec952096efe492016b34c3e5584087d0af890a7969605e21": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 333
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8370,
+        "completion_tokens": 1109
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 21.562999999994645,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 8,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 9808,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1262,
+        "output_tokens_details": {
+          "reasoning_tokens": 237
+        },
+        "total_tokens": 11070,
+        "attribution": {
+          "items": {
+            "msg_04eafb0da8bb5748016b34c3fa81fc87d08499c44716e1df8e": {
+              "input_tokens": 8270,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8270,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_04eafb0da8bb5748016b34c3ff7c9087d0acd9d5a0b88735ad": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 1025,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 1025
+                }
+              ]
+            },
+            "rs_04eafb0da8bb5748016b34c3fb260c87d0864492477592d77a": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 237
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1536,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9808,
+        "completion_tokens": 1262
+      },
+      "status": "responded",
+      "prompt_hash": "ce541226f535bce64c6a983521f2f8ec6fa3a87d55838564d7138242838d4dce",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 24.625,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 9,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8610,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1045,
+        "output_tokens_details": {
+          "reasoning_tokens": 236
+        },
+        "total_tokens": 9655,
+        "attribution": {
+          "items": {
+            "msg_0089d07f8befbf26016b34c413234087d0820aff74f6d4f6cc": {
+              "input_tokens": 7126,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7126,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0089d07f8befbf26016b34c417dd1887d08722f7ead2432571": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 809,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 809
+                }
+              ]
+            },
+            "rs_0089d07f8befbf26016b34c41386a487d0b28ec3dd1a8a4f9e": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 236
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8610,
+        "completion_tokens": 1045
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 20.46799999999348,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 10,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 8714,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1899,
+        "output_tokens_details": {
+          "reasoning_tokens": 933
+        },
+        "total_tokens": 10613,
+        "attribution": {
+          "items": {
+            "msg_0dd707b98ee258c9016b34c4278bd887d0927de829b036d150": {
+              "input_tokens": 7123,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7123,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0dd707b98ee258c9016b34c439091487d08ee449aef03c7520": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 966,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 966
+                }
+              ]
+            },
+            "rs_0dd707b98ee258c9016b34c42826b887d0848b774cda194ca9": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0dd707b98ee258c9016b34c43174f087d08fdbbba24d856ef0": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 417
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1589,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8714,
+        "completion_tokens": 1899
+      },
+      "status": "responded",
+      "prompt_hash": "d1b095814814aa2356c970800521a5c9f38596271e6442360dae1e24ac850eee",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 36.344000000011874,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 11,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8591,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1003,
+        "output_tokens_details": {
+          "reasoning_tokens": 194
+        },
+        "total_tokens": 9594,
+        "attribution": {
+          "items": {
+            "msg_095259357b1995b9016b34c44bd04087d0aebc9ab4b7e32c5a": {
+              "input_tokens": 7107,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7107,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_095259357b1995b9016b34c450d20487d09920360b88ca854d": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 809,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 809
+                }
+              ]
+            },
+            "rs_095259357b1995b9016b34c44c7f4087d0b9c62a6365c66e58": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 194
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8591,
+        "completion_tokens": 1003
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 19.82799999997951,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 12,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 10034,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1458,
+        "output_tokens_details": {
+          "reasoning_tokens": 351
+        },
+        "total_tokens": 11492,
+        "attribution": {
+          "items": {
+            "msg_04223772e426a24b016b34c45fd85887d0a48e29c2a1517ee5": {
+              "input_tokens": 8496,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8496,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_04223772e426a24b016b34c466d81487d0913d51d0264932b4": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 1107,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 1107
+                }
+              ]
+            },
+            "rs_04223772e426a24b016b34c4606f6c87d0ae26e0aabaa5e10e": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 351
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1536,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10034,
+        "completion_tokens": 1458
+      },
+      "status": "responded",
+      "prompt_hash": "ce541226f535bce64c6a983521f2f8ec6fa3a87d55838564d7138242838d4dce",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 28.29700000002049,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 13,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8699,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1255,
+        "output_tokens_details": {
+          "reasoning_tokens": 454
+        },
+        "total_tokens": 9954,
+        "attribution": {
+          "items": {
+            "msg_0969a9d9c487a99b016b34c47c025c87d0802c7b40c5d055dc": {
+              "input_tokens": 7215,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7215,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0969a9d9c487a99b016b34c484e50887d0bf79a3a8a07230f7": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 801,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 801
+                }
+              ]
+            },
+            "rs_0969a9d9c487a99b016b34c47ca1f087d0aba9346a7890dfe3": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 454
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8699,
+        "completion_tokens": 1255
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 24.390999999974156,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 14,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 9816,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1989,
+        "output_tokens_details": {
+          "reasoning_tokens": 1073
+        },
+        "total_tokens": 11805,
+        "attribution": {
+          "items": {
+            "msg_0266b73b666c04f8016b34c49480f487d083366d4439e02880": {
+              "input_tokens": 8225,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8225,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0266b73b666c04f8016b34c4a85d7c87d0b6cb843fbde34220": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 916,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 916
+                }
+              ]
+            },
+            "rs_0266b73b666c04f8016b34c494fac487d0862ca61085e64718": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0266b73b666c04f8016b34c49e48f887d085f39069b85c6cf9": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 518
+            },
+            "rs_0266b73b666c04f8016b34c4a7a09487d095040cb208f9e61f": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 39
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1589,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9816,
+        "completion_tokens": 1989
+      },
+      "status": "responded",
+      "prompt_hash": "d1b095814814aa2356c970800521a5c9f38596271e6442360dae1e24ac850eee",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 37.53100000001723,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 15,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8511,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1072,
+        "output_tokens_details": {
+          "reasoning_tokens": 249
+        },
+        "total_tokens": 9583,
+        "attribution": {
+          "items": {
+            "msg_052b1a15c1ad96cf016b34c4b9f08887d0beae2489be8e5829": {
+              "input_tokens": 7027,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7027,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_052b1a15c1ad96cf016b34c4bf1a8087d0991a266607b90cf5": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 823,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 823
+                }
+              ]
+            },
+            "rs_052b1a15c1ad96cf016b34c4ba880487d0a3b398c9f78a8149": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 249
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8511,
+        "completion_tokens": 1072
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 21.078000000008615,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 16,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 9808,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1271,
+        "output_tokens_details": {
+          "reasoning_tokens": 275
+        },
+        "total_tokens": 11079,
+        "attribution": {
+          "items": {
+            "msg_0cb48014c4c8f021016b34c4cf212087d08e9d643bffc24a1f": {
+              "input_tokens": 8270,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8270,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0cb48014c4c8f021016b34c4d56b8887d0a058ca8573079777": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 996,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 996
+                }
+              ]
+            },
+            "rs_0cb48014c4c8f021016b34c4d0617c87d092aed808051b13ed": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 275
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1536,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9808,
+        "completion_tokens": 1271
+      },
+      "status": "responded",
+      "prompt_hash": "ce541226f535bce64c6a983521f2f8ec6fa3a87d55838564d7138242838d4dce",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 25.390999999974156,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 17,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8594,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 995,
+        "output_tokens_details": {
+          "reasoning_tokens": 167
+        },
+        "total_tokens": 9589,
+        "attribution": {
+          "items": {
+            "msg_042ba1dbea94b010016b34c4e8653487d0b5ac02833b22db28": {
+              "input_tokens": 7110,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7110,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_042ba1dbea94b010016b34c4ebfc1887d0997f46c6e630a0eb": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 828,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 828
+                }
+              ]
+            },
+            "rs_042ba1dbea94b010016b34c4e8e37c87d0842b01bb1d06f4be": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 167
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8594,
+        "completion_tokens": 995
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 19.53200000000652,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 18,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 10064,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1426,
+        "output_tokens_details": {
+          "reasoning_tokens": 445
+        },
+        "total_tokens": 11490,
+        "attribution": {
+          "items": {
+            "msg_00ee4edb1b9edebf016b34c4fc009487d08fe52e8a794e21b7": {
+              "input_tokens": 8473,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8473,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_00ee4edb1b9edebf016b34c5047a0887d093e173b9dd436a50": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 981,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 981
+                }
+              ]
+            },
+            "rs_00ee4edb1b9edebf016b34c4fc606887d082d4a9bbb3a8be1f": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 445
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1589,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10064,
+        "completion_tokens": 1426
+      },
+      "status": "responded",
+      "prompt_hash": "d1b095814814aa2356c970800521a5c9f38596271e6442360dae1e24ac850eee",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 27.35899999999674,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 19,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8597,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1291,
+        "output_tokens_details": {
+          "reasoning_tokens": 461
+        },
+        "total_tokens": 9888,
+        "attribution": {
+          "items": {
+            "msg_0c45953955f30782016b34c517342887d0a01184d359f260b9": {
+              "input_tokens": 7113,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7113,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0c45953955f30782016b34c5200b8087d0ad771c6bb3674dd8": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 830,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 830
+                }
+              ]
+            },
+            "rs_0c45953955f30782016b34c517a84887d09d14b12fc247fcfa": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 461
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8597,
+        "completion_tokens": 1291
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 24.780999999988126,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 20,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 10034,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1199,
+        "output_tokens_details": {
+          "reasoning_tokens": 211
+        },
+        "total_tokens": 11233,
+        "attribution": {
+          "items": {
+            "msg_02eb1d70c4be1ead016b34c5306ce887d0be3180378d544d4f": {
+              "input_tokens": 8496,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8496,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_02eb1d70c4be1ead016b34c534cec087d09e81bc76dde2a04e": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 988,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 988
+                }
+              ]
+            },
+            "rs_02eb1d70c4be1ead016b34c530efe087d08e43a83e2a099dd1": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 211
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1536,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10034,
+        "completion_tokens": 1199
+      },
+      "status": "responded",
+      "prompt_hash": "ce541226f535bce64c6a983521f2f8ec6fa3a87d55838564d7138242838d4dce",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 23.594000000011874,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 21,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8594,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1171,
+        "output_tokens_details": {
+          "reasoning_tokens": 355
+        },
+        "total_tokens": 9765,
+        "attribution": {
+          "items": {
+            "msg_0e5db467c82b8047016b34c547de3087d08cc6ec9098c1cc45": {
+              "input_tokens": 7110,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7110,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0e5db467c82b8047016b34c54ecd4887d0884789d03817ae4e": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 816,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 816
+                }
+              ]
+            },
+            "rs_0e5db467c82b8047016b34c548570087d0b625923940622dc9": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 355
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8594,
+        "completion_tokens": 1171
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 22.921999999991385,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 22,
+      "role": "evo:generator",
+      "usage": {
+        "input_tokens": 7702,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1983,
+        "output_tokens_details": {
+          "reasoning_tokens": 1034
+        },
+        "total_tokens": 9685,
+        "attribution": {
+          "items": {
+            "msg_0789023837c684b7016b34c55eaf4c87d0817b709d8409656e": {
+              "input_tokens": 6208,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6208,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0789023837c684b7016b34c571d32487d0a1b6fee9e4b477c7": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 949,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 949
+                }
+              ]
+            },
+            "rs_0789023837c684b7016b34c55f240487d0b70b2de9798a614d": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0789023837c684b7016b34c568724087d097907508b1504a5f": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 518
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1492,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7702,
+        "completion_tokens": 1983
+      },
+      "status": "responded",
+      "prompt_hash": "fb160e71d66bb650b9ad82b6c79eaf9b6b2c1a72c34747e63276e552eaa59e26",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 37.40600000001723,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 23,
+      "role": "evo:judge",
+      "usage": {
+        "input_tokens": 8547,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1000,
+        "output_tokens_details": {
+          "reasoning_tokens": 177
+        },
+        "total_tokens": 9547,
+        "attribution": {
+          "items": {
+            "msg_04b4e7225190c254016b34c583f77c87d083ada029650ec649": {
+              "input_tokens": 7063,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7063,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_04b4e7225190c254016b34c587c3dc87d09995cef6d0b17ce9": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 823,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 823
+                }
+              ]
+            },
+            "rs_04b4e7225190c254016b34c5847d3487d08140438de78ed876": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 177
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1482,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8547,
+        "completion_tokens": 1000
+      },
+      "status": "responded",
+      "prompt_hash": "71195a32748dbb0932d02ff05bfd6f8f474ca541fc6962ff0ab7d417b8155f98",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 19.655999999988126,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 200172,
+    "completion_tokens": 29982,
+    "total_tokens": 230154
+  },
+  "budget": {
+    "max_calls": 40,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "evodiverse",
+  "method_label": "EvoDiverse-inspired/card-search-controlled-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "review": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "4609661994e3786acc2dd7e78c579dc2b617d8530701ba6d7c3d8ad722e30e04",
+  "task_id": "C003",
+  "method_details": {
+    "config": {
+      "slots": 12,
+      "capacity": 2,
+      "beta_cold": 6,
+      "beta_hot": 1,
+      "swap_every": 1,
+      "swap_pairs": 1,
+      "swap_window": 2,
+      "target_rate": 0.3,
+      "rate_tolerance": 0.1,
+      "restart_every": 4,
+      "xi": 1,
+      "mode": "mh",
+      "adaptive": true,
+      "seed": 42
+    },
+    "final_pools": {
+      "cold": [
+        "H0004",
+        "H0003"
+      ],
+      "hot": [
+        "H0001",
+        "H0006"
+      ]
+    },
+    "swaps": [
+      {
+        "epoch": 3,
+        "cold": "H0001",
+        "hot": "H0006",
+        "xi": 1,
+        "mh_probability": 1.0,
+        "threshold": 1.0,
+        "draw": 0.6962243226370528,
+        "accepted": true
+      },
+      {
+        "epoch": 4,
+        "cold": "H0006",
+        "hot": "H0001",
+        "xi": 1,
+        "mh_probability": 1.0,
+        "threshold": 1.0,
+        "draw": 0.3698771720502284,
+        "accepted": true
+      },
+      {
+        "epoch": 5,
+        "cold": "H0001",
+        "hot": "H0006",
+        "xi": 1.1,
+        "mh_probability": 1.0,
+        "threshold": 1.0,
+        "draw": 0.5988079495599287,
+        "accepted": true
+      },
+      {
+        "epoch": 6,
+        "cold": "H0006",
+        "hot": "H0004",
+        "xi": 1.2100000000000002,
+        "mh_probability": 1.0,
+        "threshold": 1.0,
+        "draw": 0.5766202090112468,
+        "accepted": true
+      }
+    ],
+    "attempts": [
+      {
+        "slot": 1,
+        "epoch": 1,
+        "pool": "cold",
+        "operator": "seed",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0001",
+        "quality": 0.75
+      },
+      {
+        "slot": 2,
+        "epoch": 1,
+        "pool": "hot",
+        "operator": "seed",
+        "parents": [],
+        "status": "invalid",
+        "error": "Untraceable source or quote: PMID:43016947"
+      },
+      {
+        "slot": 3,
+        "epoch": 2,
+        "pool": "cold",
+        "operator": "seed",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0003",
+        "quality": 0.75
+      },
+      {
+        "slot": 4,
+        "epoch": 2,
+        "pool": "hot",
+        "operator": "seed",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0004",
+        "quality": 0.75
+      },
+      {
+        "slot": 5,
+        "epoch": 3,
+        "pool": "cold",
+        "operator": "refine",
+        "parents": [
+          "H0003",
+          "H0001"
+        ],
+        "status": "scored",
+        "candidate_id": "H0005",
+        "quality": 0.75
+      },
+      {
+        "slot": 6,
+        "epoch": 3,
+        "pool": "hot",
+        "operator": "recombine",
+        "parents": [
+          "H0004"
+        ],
+        "status": "scored",
+        "candidate_id": "H0006",
+        "quality": 0.75
+      },
+      {
+        "slot": 7,
+        "epoch": 4,
+        "pool": "cold",
+        "operator": "refine",
+        "parents": [
+          "H0003",
+          "H0006"
+        ],
+        "status": "invalid",
+        "error": "'scores'"
+      },
+      {
+        "slot": 8,
+        "epoch": 4,
+        "pool": "hot",
+        "operator": "recombine",
+        "parents": [
+          "H0001",
+          "H0004"
+        ],
+        "status": "invalid",
+        "error": "'scores'"
+      },
+      {
+        "slot": 9,
+        "epoch": 5,
+        "pool": "cold",
+        "operator": "refine",
+        "parents": [
+          "H0001",
+          "H0003"
+        ],
+        "status": "scored",
+        "candidate_id": "H0009",
+        "quality": 0.75
+      },
+      {
+        "slot": 10,
+        "epoch": 5,
+        "pool": "hot",
+        "operator": "recombine",
+        "parents": [
+          "H0006",
+          "H0004"
+        ],
+        "status": "invalid",
+        "error": "'scores'"
+      },
+      {
+        "slot": 11,
+        "epoch": 6,
+        "pool": "cold",
+        "operator": "refine",
+        "parents": [
+          "H0006",
+          "H0003"
+        ],
+        "status": "invalid",
+        "error": "'scores'"
+      },
+      {
+        "slot": 12,
+        "epoch": 6,
+        "pool": "hot",
+        "operator": "restart",
+        "parents": [],
+        "status": "scored",
+        "candidate_id": "H0012",
+        "quality": 0.625
+      }
+    ],
+    "shortlist": [
+      "H0001",
+      "H0003",
+      "H0004",
+      "H0005",
+      "H0006"
+    ],
+    "xi_final": 1.3310000000000004
+  },
+  "elapsed_seconds": 584.2030000000086,
+  "usage_summary": {
+    "prompt_tokens": 200172,
+    "completion_tokens": 29982,
+    "total_tokens": 230154,
+    "api_calls": 23,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "generation": {
+        "api_calls": 12,
+        "prompt_tokens": 106144,
+        "completion_tokens": 17989,
+        "total_tokens": 124133
+      },
+      "review": {
+        "api_calls": 11,
+        "prompt_tokens": 94028,
+        "completion_tokens": 11993,
+        "total_tokens": 106021
+      }
+    },
+    "elapsed_seconds": 584.2030000000086,
+    "successful_candidates": 7,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

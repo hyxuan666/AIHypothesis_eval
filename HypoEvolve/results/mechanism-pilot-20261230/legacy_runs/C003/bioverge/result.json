@@ -1,0 +1,537 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Test clidinium against muscarinic-receptor-dependent breast cancer growth",
+        "idea": "In breast invasive carcinoma models with high CHRM3 expression and demonstrable muscarinic-receptor signaling, clidinium will reduce proliferative signaling and tumor-cell growth. This effect will be stronger than in CHRM3-low models and will be diminished by CHRM3 loss, if CHRM3 is the relevant dependency.",
+        "mechanism": "Clidinium antagonizes muscarinic receptors; if CHRM3-driven muscarinic signaling supports proliferation in a subset of BRCA, receptor blockade should reduce downstream proliferative signaling and growth. CHRM3 loss should reduce or eliminate the incremental effect of clidinium if CHRM3 is the relevant mediator.",
+        "principle": "Clidinium antagonizes muscarinic receptors; if CHRM3-driven muscarinic signaling supports proliferation in a subset of BRCA, receptor blockade should reduce downstream proliferative signaling and growth. CHRM3 loss should reduce or eliminate the incremental effect of clidinium if CHRM3 is the relevant mediator.",
+        "rationale": "Clidinium is an antimuscarinic drug, making muscarinic signaling a testable candidate mechanism rather than assuming a general cytotoxic effect. The supplied corpus does not establish CHRM3 as a breast-cancer dependency or document clidinium activity in breast cancer, so this remains a hypothesis requiring target-engagement and functional validation. Test CHRM3-high and CHRM3-low BRCA cell models or organoids, measure muscarinic-pathway readouts and growth, and include CHRM3 knockout or knockdown to assess whether the response depends on that receptor. The proposed cancer specificity is conditional: preferential activity in CHRM3-high models, rather than similar growth suppression across models, would support the hypothesis.",
+        "prediction": "Compare clidinium-treated and vehicle-treated CHRM3-high versus CHRM3-low BRCA models, with matched CHRM3-knockout or knockdown controls. The hypothesis predicts greater suppression of muscarinic-pathway readouts and growth in CHRM3-high models, with attenuation after CHRM3 loss. Similar effects across CHRM3-high and CHRM3-low models, or persistence of the response after CHRM3 loss despite verified target suppression, would refute the proposed CHRM3-dependent explanation.",
+        "choice": "clidinium",
+        "support": [],
+        "summary": "Clidinium may suppress growth in a subset of breast invasive carcinomas by blocking tumor-cell muscarinic signaling.",
+        "targets": [
+          "CHRM3",
+          "muscarinic receptor signaling"
+        ]
+      },
+      "parents": [],
+      "operator": "bioverge_revise",
+      "assessment": {
+        "candidate_id": "H0001",
+        "is_new": true,
+        "score": 37,
+        "feedback": "No supplied source makes the same clidinium–CHRM3 breast-cancer repurposing claim, so this is novel relative to the frozen corpus only. The proposal is unusually testable: it specifies CHRM3-high versus -low BRCA models, pathway and growth readouts, receptor-loss controls, and outcomes that would refute the mechanism. However, the central weakness is target evidence and cancer specificity: the supplied corpus does not implicate CHRM3 as a BRCA driver or dependency, and the proposal itself acknowledges this gap. The antimuscarinic action makes the pharmacological idea plausible in principle, but does not establish that clidinium engages tumor-cell CHRM3 at relevant concentrations or that CHRM3 signaling supports growth in this cancer. The conditional biomarker design improves falsifiability, not the evidential basis for selecting BRCA. Strengthen the case only with direct BRCA-specific evidence of CHRM3 expression/signaling and dependency, plus verified clidinium target engagement and a selective response; otherwise treat the result as an exploratory screen rather than a supported repurposing hypothesis."
+      }
+    },
+    "H0002": {
+      "candidate_id": "H0002",
+      "idea": {
+        "title": "Test CHRM3-dependent clidinium sensitivity in breast invasive carcinoma",
+        "idea": "In BRCA models with functional CHRM3 signaling, clidinium will inhibit muscarinic-pathway output and reduce growth more than in CHRM3-low models. If CHRM3 mediates this response, CHRM3 loss will attenuate clidinium's incremental effect; this is an exploratory hypothesis because the supplied evidence does not establish CHRM3 as a BRCA dependency.",
+        "mechanism": "Clidinium antagonizes muscarinic receptors. Under the unverified assumption that a subset of BRCA cells has growth-supporting CHRM3 signaling, receptor blockade would reduce muscarinic-pathway output and thereby reduce growth. CHRM3 loss should diminish the drug's incremental effect if CHRM3 is the relevant mediator.",
+        "principle": "Clidinium antagonizes muscarinic receptors. Under the unverified assumption that a subset of BRCA cells has growth-supporting CHRM3 signaling, receptor blockade would reduce muscarinic-pathway output and thereby reduce growth. CHRM3 loss should diminish the drug's incremental effect if CHRM3 is the relevant mediator.",
+        "rationale": "The supplied proposal identifies clidinium as an antimuscarinic, which motivates testing receptor blockade, but neither the proposal nor the supplied corpus establishes clidinium target engagement in breast tumor cells or a BRCA-specific CHRM3 dependency. Thus, cancer specificity is a conditional prediction to test, not an established rationale for selecting BRCA. Compare clidinium with vehicle in CHRM3-high and CHRM3-low BRCA models, verify receptor-pathway suppression at the tested exposure, measure growth, and repeat with matched CHRM3-loss controls. Preferential pathway and growth suppression in CHRM3-high models, attenuated by CHRM3 loss, would support the proposed mechanism; absent target engagement, similar effects across expression groups, or persistence after CHRM3 loss would weaken or refute it. The supplied records provide no directly relevant source supporting this drug–target–cancer claim, so support is empty and novelty is limited to the supplied corpus.",
+        "prediction": "Compare clidinium versus vehicle in CHRM3-high and CHRM3-low BRCA models, including matched CHRM3-loss controls and verified pathway target-engagement measurements. The hypothesis predicts greater pathway suppression and growth reduction in CHRM3-high models, with attenuation after CHRM3 loss. Failure to verify target engagement, comparable growth effects across CHRM3 groups, or persistence of the response after CHRM3 loss would refute or substantially weaken the CHRM3-dependent explanation.",
+        "choice": "clidinium",
+        "support": [],
+        "summary": "Clidinium may suppress growth in a subset of breast invasive carcinomas if their growth depends on tumor-cell CHRM3 signaling.",
+        "targets": [
+          "CHRM3",
+          "muscarinic receptor signaling"
+        ]
+      },
+      "parents": [
+        "H0001"
+      ],
+      "operator": "bioverge_revise",
+      "assessment": {
+        "candidate_id": "H0002",
+        "is_new": true,
+        "score": 37,
+        "feedback": "No supplied source makes the same clidinium–CHRM3 breast-cancer repurposing claim, so the proposal is novel relative to this frozen corpus only. Its experimental prediction is concrete and falsifiable: it specifies CHRM3-high versus -low BRCA models, pathway and growth readouts, CHRM3-loss controls, and refuting outcomes. The principal weakness is the lack of evidence that CHRM3 is a BRCA-specific driver or dependency; the proposal explicitly treats that premise as unverified. Clidinium’s antimuscarinic action motivates testing receptor blockade but does not establish tumor-cell target engagement at relevant exposure or growth-supporting CHRM3 signaling in BRCA. Thus, the design improves testability but does not provide a strong cancer-specific basis for drug selection. Direct evidence of CHRM3 expression, signaling, and dependency in BRCA, together with verified clidinium target engagement and a selective response, would strengthen the hypothesis; absent that evidence, this remains an exploratory screen rather than a well-supported repurposing rationale."
+      }
+    }
+  },
+  "selected": "H0002",
+  "selection_rule": "latest evaluated BioVerge proposal",
+  "valid_candidates": 2,
+  "distinct_choices": 1,
+  "submission": {
+    "task_id": "C003",
+    "candidate_id": "H0002",
+    "tcga": "BRCA",
+    "drug_id": "DC676",
+    "claimed_targets": [
+      "CHRM3",
+      "muscarinic receptor signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Test CHRM3-dependent clidinium sensitivity in breast invasive carcinoma",
+      "SUMMARY": "Clidinium may suppress growth in a subset of breast invasive carcinomas if their growth depends on tumor-cell CHRM3 signaling.",
+      "HYPOTHESIS": "In BRCA models with functional CHRM3 signaling, clidinium will inhibit muscarinic-pathway output and reduce growth more than in CHRM3-low models. If CHRM3 mediates this response, CHRM3 loss will attenuate clidinium's incremental effect; this is an exploratory hypothesis because the supplied evidence does not establish CHRM3 as a BRCA dependency.",
+      "RATIONALE": "The supplied proposal identifies clidinium as an antimuscarinic, which motivates testing receptor blockade, but neither the proposal nor the supplied corpus establishes clidinium target engagement in breast tumor cells or a BRCA-specific CHRM3 dependency. Thus, cancer specificity is a conditional prediction to test, not an established rationale for selecting BRCA. Compare clidinium with vehicle in CHRM3-high and CHRM3-low BRCA models, verify receptor-pathway suppression at the tested exposure, measure growth, and repeat with matched CHRM3-loss controls. Preferential pathway and growth suppression in CHRM3-high models, attenuated by CHRM3 loss, would support the proposed mechanism; absent target engagement, similar effects across expression groups, or persistence after CHRM3 loss would weaken or refute it. The supplied records provide no directly relevant source supporting this drug–target–cancer claim, so support is empty and novelty is limited to the supplied corpus.",
+      "FINAL DRUG": "clidinium",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "bioverge:generator",
+      "usage": {
+        "input_tokens": 7515,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 959,
+        "output_tokens_details": {
+          "reasoning_tokens": 430
+        },
+        "total_tokens": 8474,
+        "attribution": {
+          "items": {
+            "msg_0a5ed00b7ed53f96016b3396acb94087d0b5fa1b99c1284726": {
+              "input_tokens": 6080,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6080,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a5ed00b7ed53f96016b3396b5041087d09d273c8a21f73c98": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 529,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 529
+                }
+              ]
+            },
+            "rs_0a5ed00b7ed53f96016b3396ad340087d08645ed280ac2ab0d": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 430
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1433,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7515,
+        "completion_tokens": 959
+      },
+      "status": "responded",
+      "prompt_hash": "7b6921471b261d9764104cd42bbc83c945a024aaa538bb0735b28dc2dadf1694",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 19.59299999999348,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "bioverge:evaluator",
+      "usage": {
+        "input_tokens": 7807,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 248,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8055,
+        "attribution": {
+          "items": {
+            "msg_012e35f4a2114cf7016b3396c03aa487d0a2de45173c8856aa": {
+              "input_tokens": 6615,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6615,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_012e35f4a2114cf7016b3396c138f887d0be1aec4f297a07b3": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 248,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 248
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1190,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7807,
+        "completion_tokens": 248
+      },
+      "status": "responded",
+      "prompt_hash": "6770e02ddc212e3cfda093b303ddf2b18801f212cab61a37a8dedf937a589d8d",
+      "model_role": "evaluation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 6.844000000011874,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 3,
+      "role": "bioverge:generator",
+      "usage": {
+        "input_tokens": 8869,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 933,
+        "output_tokens_details": {
+          "reasoning_tokens": 345
+        },
+        "total_tokens": 9802,
+        "attribution": {
+          "items": {
+            "msg_0a3a911e22277d48016b3396c7175487d0b25eac61c018035e": {
+              "input_tokens": 7375,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7375,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a3a911e22277d48016b3396cddc1c87d0a9cd9da6406d0c3c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 588,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 588
+                }
+              ]
+            },
+            "rs_0a3a911e22277d48016b3396c7985c87d092a98fc2293f480d": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 345
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1492,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8869,
+        "completion_tokens": 933
+      },
+      "status": "responded",
+      "prompt_hash": "f9d2a7e2a7c242795afe5dd5f74a1f2b05b5a230c29f46c4fdbfcd7781f0615e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 19.0,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 4,
+      "role": "bioverge:evaluator",
+      "usage": {
+        "input_tokens": 8339,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 237,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8576,
+        "attribution": {
+          "items": {
+            "msg_0ef0a0ef90ebcf62016b3396da1e5487d0bd2a417e5e9b7864": {
+              "input_tokens": 7147,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7147,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0ef0a0ef90ebcf62016b3396dac4b487d09d0428b032fc7203": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 237,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 237
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1190,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8339,
+        "completion_tokens": 237
+      },
+      "status": "responded",
+      "prompt_hash": "6770e02ddc212e3cfda093b303ddf2b18801f212cab61a37a8dedf937a589d8d",
+      "model_role": "evaluation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 6.375,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 32530,
+    "completion_tokens": 2377,
+    "total_tokens": 34907
+  },
+  "budget": {
+    "max_calls": 128,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "bioverge",
+  "method_label": "BioVerge/frozen-evidence-adaptation-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "evaluation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "c46024bca544ca5b92326f088310b29713c7db9ffbd799589a44ce8c2931f6b5",
+  "task_id": "C003",
+  "method_details": {
+    "config": {
+      "rounds": 2,
+      "inner_steps": 3,
+      "threshold": 50,
+      "memory": "separate"
+    },
+    "assessments": [
+      {
+        "candidate_id": "H0001",
+        "is_new": true,
+        "score": 37,
+        "feedback": "No supplied source makes the same clidinium–CHRM3 breast-cancer repurposing claim, so this is novel relative to the frozen corpus only. The proposal is unusually testable: it specifies CHRM3-high versus -low BRCA models, pathway and growth readouts, receptor-loss controls, and outcomes that would refute the mechanism. However, the central weakness is target evidence and cancer specificity: the supplied corpus does not implicate CHRM3 as a BRCA driver or dependency, and the proposal itself acknowledges this gap. The antimuscarinic action makes the pharmacological idea plausible in principle, but does not establish that clidinium engages tumor-cell CHRM3 at relevant concentrations or that CHRM3 signaling supports growth in this cancer. The conditional biomarker design improves falsifiability, not the evidential basis for selecting BRCA. Strengthen the case only with direct BRCA-specific evidence of CHRM3 expression/signaling and dependency, plus verified clidinium target engagement and a selective response; otherwise treat the result as an exploratory screen rather than a supported repurposing hypothesis."
+      },
+      {
+        "candidate_id": "H0002",
+        "is_new": true,
+        "score": 37,
+        "feedback": "No supplied source makes the same clidinium–CHRM3 breast-cancer repurposing claim, so the proposal is novel relative to this frozen corpus only. Its experimental prediction is concrete and falsifiable: it specifies CHRM3-high versus -low BRCA models, pathway and growth readouts, CHRM3-loss controls, and refuting outcomes. The principal weakness is the lack of evidence that CHRM3 is a BRCA-specific driver or dependency; the proposal explicitly treats that premise as unverified. Clidinium’s antimuscarinic action motivates testing receptor blockade but does not establish tumor-cell target engagement at relevant exposure or growth-supporting CHRM3 signaling in BRCA. Thus, the design improves testability but does not provide a strong cancer-specific basis for drug selection. Direct evidence of CHRM3 expression, signaling, and dependency in BRCA, together with verified clidinium target engagement and a selective response, would strengthen the hypothesis; absent that evidence, this remains an exploratory screen rather than a well-supported repurposing rationale."
+      }
+    ],
+    "stop_reason": "round_limit"
+  },
+  "elapsed_seconds": 51.812000000005355
+}

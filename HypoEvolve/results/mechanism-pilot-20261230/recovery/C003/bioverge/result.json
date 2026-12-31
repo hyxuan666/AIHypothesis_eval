@@ -1,0 +1,376 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Clascoterone exploits androgen-receptor dependence in AR-positive triple-negative breast carcinoma",
+        "idea": "In AR-positive, ER-negative/HER2-negative breast invasive carcinoma, clascoterone will inhibit androgen-receptor transcriptional activity and thereby reduce proliferation and survival. The effect should be greater in tumors with high AR expression and an AR transcriptional signature than in AR-low breast cancer cells or AR-positive cells in which AR is experimentally depleted.",
+        "mechanism": "Clascoterone binds and antagonizes the androgen receptor, preventing androgen-dependent AR nuclear transcriptional activity. In AR-dependent ER-negative/HER2-negative breast carcinoma, this should reduce expression of AR-regulated survival and proliferation programs, causing cell-cycle arrest and/or apoptosis; AR-low tumors should be comparatively unaffected.",
+        "principle": "Clascoterone binds and antagonizes the androgen receptor, preventing androgen-dependent AR nuclear transcriptional activity. In AR-dependent ER-negative/HER2-negative breast carcinoma, this should reduce expression of AR-regulated survival and proliferation programs, causing cell-cycle arrest and/or apoptosis; AR-low tumors should be comparatively unaffected.",
+        "rationale": "Clascoterone is an androgen-receptor antagonist, making AR the most direct and biologically relevant target for this proposal. A subset of triple-negative breast carcinomas is characterized by luminal androgen-receptor biology, providing a breast-cancer-specific context in which AR signaling can function as a lineage-associated dependency rather than a generic cancer pathway. The supplied TNBC review emphasizes that this breast-cancer subtype lacks established molecular targets and is molecularly heterogeneous, supporting biomarker-defined rather than unselected testing (PMID:43238197). The proposed mechanism remains a hypothesis: clascoterone should be evaluated in AR-high/AR-signature-high breast cancer models, with AR-low models and AR-knockout or AR-depleted controls. A useful initial test would measure AR target-gene expression, cell-cycle progression, apoptosis, and tumor growth in organoids or xenografts stratified by AR status.",
+        "prediction": "Compared with vehicle and AR-low breast cancer models, clascoterone will produce a larger decrease in AR target-gene expression, proliferation, and tumor growth in AR-high, AR-signature-high triple-negative models, and this response will be attenuated by AR depletion. The hypothesis would be refuted if clascoterone has equal activity in AR-low and AR-high models, fails to suppress AR transcriptional output, or retains full activity after genetic loss of AR.",
+        "choice": "clascoterone",
+        "support": [
+          {
+            "source_id": "PMID:43238197",
+            "claim": "The supplied review identifies triple-negative breast cancer as a therapeutically challenging and molecularly heterogeneous breast-cancer subtype, supporting a biomarker-defined dependency hypothesis.",
+            "quote": "Triple-negative breast cancer (TNBC) accounts for approximately 15-20% of all breast cancers and remains one of the most aggressive and therapeutically challenging subtypes."
+          }
+        ],
+        "summary": "Clascoterone may selectively suppress the androgen-receptor-driven subset of breast invasive carcinoma, particularly luminal androgen-receptor-positive triple-negative tumors.",
+        "targets": [
+          "AR",
+          "Androgen receptor transcriptional signaling"
+        ],
+        "primary_target": "AR",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "bioverge_revise",
+      "assessment": {
+        "candidate_id": "H0001",
+        "is_new": true,
+        "score": 68,
+        "feedback": "No supplied source makes the same clascoterone-for-AR-positive breast cancer repurposing claim, so the proposal is novel relative to this frozen corpus. The hypothesis has good cancer-context specificity by restricting testing to AR-high, ER-negative/HER2-negative (luminal androgen-receptor) breast carcinoma rather than unselected BRCA, and it provides concrete falsifiable predictions with AR-low and AR-depleted controls. However, the supplied literature directly supports only the aggressiveness and heterogeneity of TNBC; it does not establish AR as a dependency in this cancer or provide evidence for clascoterone activity. The rationale therefore relies on an unsupported premise that AR signaling is functionally required in the selected tumors. It also does not address whether clascoterone's approved topical formulation can achieve relevant systemic or intratumoral exposure. Strengthen the proposal by citing or supplying breast-cancer-specific evidence for AR expression, AR transcriptional dependency, and genetic/pharmacologic AR perturbation, and by defining an exposure-matched comparator or pharmacodynamic target-engagement assay. The proposed AR-depletion rescue/phenocopy experiments, AR target-gene suppression, and comparison against an AR-directed reference antagonist would make the mechanism more convincing."
+      }
+    }
+  },
+  "selected": "H0001",
+  "selection_rule": "latest evaluated BioVerge proposal",
+  "valid_candidates": 1,
+  "distinct_choices": 1,
+  "submission": {
+    "task_id": "C003",
+    "candidate_id": "H0001",
+    "tcga": "BRCA",
+    "drug_id": "DC5410",
+    "candidate_schema_version": 2,
+    "primary_target": "AR",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "AR",
+      "Androgen receptor transcriptional signaling"
+    ],
+    "mechanism": "Clascoterone binds and antagonizes the androgen receptor, preventing androgen-dependent AR nuclear transcriptional activity. In AR-dependent ER-negative/HER2-negative breast carcinoma, this should reduce expression of AR-regulated survival and proliferation programs, causing cell-cycle arrest and/or apoptosis; AR-low tumors should be comparatively unaffected.",
+    "prediction": "Compared with vehicle and AR-low breast cancer models, clascoterone will produce a larger decrease in AR target-gene expression, proliferation, and tumor growth in AR-high, AR-signature-high triple-negative models, and this response will be attenuated by AR depletion. The hypothesis would be refuted if clascoterone has equal activity in AR-low and AR-high models, fails to suppress AR transcriptional output, or retains full activity after genetic loss of AR.",
+    "rationale": "Clascoterone is an androgen-receptor antagonist, making AR the most direct and biologically relevant target for this proposal. A subset of triple-negative breast carcinomas is characterized by luminal androgen-receptor biology, providing a breast-cancer-specific context in which AR signaling can function as a lineage-associated dependency rather than a generic cancer pathway. The supplied TNBC review emphasizes that this breast-cancer subtype lacks established molecular targets and is molecularly heterogeneous, supporting biomarker-defined rather than unselected testing (PMID:43238197). The proposed mechanism remains a hypothesis: clascoterone should be evaluated in AR-high/AR-signature-high breast cancer models, with AR-low models and AR-knockout or AR-depleted controls. A useful initial test would measure AR target-gene expression, cell-cycle progression, apoptosis, and tumor growth in organoids or xenografts stratified by AR status.",
+    "parents": [],
+    "operator": "bioverge_revise",
+    "lineage": {},
+    "claimed_targets": [
+      "AR",
+      "Androgen receptor transcriptional signaling"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43238197",
+        "claim": "The supplied review identifies triple-negative breast cancer as a therapeutically challenging and molecularly heterogeneous breast-cancer subtype, supporting a biomarker-defined dependency hypothesis.",
+        "quote": "Triple-negative breast cancer (TNBC) accounts for approximately 15-20% of all breast cancers and remains one of the most aggressive and therapeutically challenging subtypes."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Clascoterone exploits androgen-receptor dependence in AR-positive triple-negative breast carcinoma",
+      "SUMMARY": "Clascoterone may selectively suppress the androgen-receptor-driven subset of breast invasive carcinoma, particularly luminal androgen-receptor-positive triple-negative tumors.",
+      "HYPOTHESIS": "In AR-positive, ER-negative/HER2-negative breast invasive carcinoma, clascoterone will inhibit androgen-receptor transcriptional activity and thereby reduce proliferation and survival. The effect should be greater in tumors with high AR expression and an AR transcriptional signature than in AR-low breast cancer cells or AR-positive cells in which AR is experimentally depleted.",
+      "RATIONALE": "Clascoterone is an androgen-receptor antagonist, making AR the most direct and biologically relevant target for this proposal. A subset of triple-negative breast carcinomas is characterized by luminal androgen-receptor biology, providing a breast-cancer-specific context in which AR signaling can function as a lineage-associated dependency rather than a generic cancer pathway. The supplied TNBC review emphasizes that this breast-cancer subtype lacks established molecular targets and is molecularly heterogeneous, supporting biomarker-defined rather than unselected testing (PMID:43238197). The proposed mechanism remains a hypothesis: clascoterone should be evaluated in AR-high/AR-signature-high breast cancer models, with AR-low models and AR-knockout or AR-depleted controls. A useful initial test would measure AR target-gene expression, cell-cycle progression, apoptosis, and tumor growth in organoids or xenografts stratified by AR status.",
+      "FINAL DRUG": "clascoterone",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "bioverge:generator",
+      "usage": {
+        "input_tokens": 7623,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1125,
+        "output_tokens_details": {
+          "reasoning_tokens": 457
+        },
+        "total_tokens": 8748,
+        "attribution": {
+          "items": {
+            "msg_0e82cd5f92f8d8c0016b34c1db22ac87d0b7467932da0d0e39": {
+              "input_tokens": 6080,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6080,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0e82cd5f92f8d8c0016b34c1e3f6b887d0a80377527f7d1cf4": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 668,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 668
+                }
+              ]
+            },
+            "rs_0e82cd5f92f8d8c0016b34c1dba15087d0823db27519b9352f": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 457
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1541,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7623,
+        "completion_tokens": 1125
+      },
+      "status": "responded",
+      "prompt_hash": "2e07b215aba84e7e36e3ce6dbd94e9ff0630a5fbc1ede456696d10137e61677e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 21.937000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "bioverge:evaluator",
+      "usage": {
+        "input_tokens": 7956,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 436,
+        "output_tokens_details": {
+          "reasoning_tokens": 162
+        },
+        "total_tokens": 8392,
+        "attribution": {
+          "items": {
+            "msg_0da23c841e392599016b34c1f111e087d0aa4ac5e1b5914eec": {
+              "input_tokens": 6765,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6765,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0da23c841e392599016b34c1f477b487d0bf19e729c306f829": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 274,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 274
+                }
+              ]
+            },
+            "rs_0da23c841e392599016b34c1f175f487d0b235f30dfe3c8279": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 162
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1189,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7956,
+        "completion_tokens": 436
+      },
+      "status": "responded",
+      "prompt_hash": "388c90c2810e34377a65edd7c1cebc049f7aedc0f45f28bc1c99d62d6b651246",
+      "model_role": "evaluation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 9.40700000000652,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 15579,
+    "completion_tokens": 1561,
+    "total_tokens": 17140
+  },
+  "budget": {
+    "max_calls": 40,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "bioverge",
+  "method_label": "BioVerge/frozen-evidence-adaptation-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "evaluation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "4609661994e3786acc2dd7e78c579dc2b617d8530701ba6d7c3d8ad722e30e04",
+  "task_id": "C003",
+  "method_details": {
+    "config": {
+      "rounds": 2,
+      "inner_steps": 3,
+      "threshold": 50,
+      "memory": "separate"
+    },
+    "assessments": [
+      {
+        "candidate_id": "H0001",
+        "is_new": true,
+        "score": 68,
+        "feedback": "No supplied source makes the same clascoterone-for-AR-positive breast cancer repurposing claim, so the proposal is novel relative to this frozen corpus. The hypothesis has good cancer-context specificity by restricting testing to AR-high, ER-negative/HER2-negative (luminal androgen-receptor) breast carcinoma rather than unselected BRCA, and it provides concrete falsifiable predictions with AR-low and AR-depleted controls. However, the supplied literature directly supports only the aggressiveness and heterogeneity of TNBC; it does not establish AR as a dependency in this cancer or provide evidence for clascoterone activity. The rationale therefore relies on an unsupported premise that AR signaling is functionally required in the selected tumors. It also does not address whether clascoterone's approved topical formulation can achieve relevant systemic or intratumoral exposure. Strengthen the proposal by citing or supplying breast-cancer-specific evidence for AR expression, AR transcriptional dependency, and genetic/pharmacologic AR perturbation, and by defining an exposure-matched comparator or pharmacodynamic target-engagement assay. The proposed AR-depletion rescue/phenocopy experiments, AR target-gene suppression, and comparison against an AR-directed reference antagonist would make the mechanism more convincing."
+      }
+    ],
+    "stop_reason": "threshold"
+  },
+  "elapsed_seconds": 31.344000000011874,
+  "usage_summary": {
+    "prompt_tokens": 15579,
+    "completion_tokens": 1561,
+    "total_tokens": 17140,
+    "api_calls": 2,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "generation": {
+        "api_calls": 1,
+        "prompt_tokens": 7623,
+        "completion_tokens": 1125,
+        "total_tokens": 8748
+      },
+      "evaluation": {
+        "api_calls": 1,
+        "prompt_tokens": 7956,
+        "completion_tokens": 436,
+        "total_tokens": 8392
+      }
+    },
+    "elapsed_seconds": 31.344000000011874,
+    "successful_candidates": 1,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

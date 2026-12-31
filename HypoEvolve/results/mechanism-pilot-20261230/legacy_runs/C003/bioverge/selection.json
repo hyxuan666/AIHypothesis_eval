@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "method": "bioverge",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "c46024bca544ca5b92326f088310b29713c7db9ffbd799589a44ce8c2931f6b5",
+  "selected": "H0002",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0002",
+    "tcga": "BRCA",
+    "drug_id": "DC676",
+    "claimed_targets": [
+      "CHRM3",
+      "muscarinic receptor signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Test CHRM3-dependent clidinium sensitivity in breast invasive carcinoma",
+      "SUMMARY": "Clidinium may suppress growth in a subset of breast invasive carcinomas if their growth depends on tumor-cell CHRM3 signaling.",
+      "HYPOTHESIS": "In BRCA models with functional CHRM3 signaling, clidinium will inhibit muscarinic-pathway output and reduce growth more than in CHRM3-low models. If CHRM3 mediates this response, CHRM3 loss will attenuate clidinium's incremental effect; this is an exploratory hypothesis because the supplied evidence does not establish CHRM3 as a BRCA dependency.",
+      "RATIONALE": "The supplied proposal identifies clidinium as an antimuscarinic, which motivates testing receptor blockade, but neither the proposal nor the supplied corpus establishes clidinium target engagement in breast tumor cells or a BRCA-specific CHRM3 dependency. Thus, cancer specificity is a conditional prediction to test, not an established rationale for selecting BRCA. Compare clidinium with vehicle in CHRM3-high and CHRM3-low BRCA models, verify receptor-pathway suppression at the tested exposure, measure growth, and repeat with matched CHRM3-loss controls. Preferential pathway and growth suppression in CHRM3-high models, attenuated by CHRM3 loss, would support the proposed mechanism; absent target engagement, similar effects across expression groups, or persistence after CHRM3 loss would weaken or refute it. The supplied records provide no directly relevant source supporting this drug–target–cancer claim, so support is empty and novelty is limited to the supplied corpus.",
+      "FINAL DRUG": "clidinium",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "4d4be54f9fcd6262592068cdfa5e4a32d44c443ff106de2ca35bcf2b49a60733",
+  "answer_hash": "d56daf4784bc3f7b46e45512bb50b745fccb8881ecfe29dff639a217ae94a742"
+}

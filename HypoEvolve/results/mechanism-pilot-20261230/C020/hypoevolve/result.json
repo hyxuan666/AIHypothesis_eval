@@ -1,0 +1,3379 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Aprocitentan suppresses endothelin-dependent desmoplasia in pancreatic adenocarcinoma",
+        "idea": "In endothelin-high pancreatic adenocarcinoma, combined blockade of EDNRA and EDNRB by aprocitentan will reduce cancer-associated fibroblast contractility and paracrine activation of tumor-cell PI3K/AKT signaling, thereby suppressing invasion and organoid growth. Tumors with low endothelin ligand or receptor expression should show substantially weaker responses.",
+        "mechanism": "Aprocitentan directly antagonizes EDNRA and EDNRB, preventing endothelin-1 from activating G-protein-coupled receptor signaling in pancreatic tumor cells and cancer-associated fibroblasts. This should reduce fibroblast contractility and matrix remodeling, weaken fibroblast-to-tumor paracrine support, decrease PI3K/AKT/mTOR output, and consequently limit invasion and growth of endothelin-dependent pancreatic adenocarcinoma organoids.",
+        "principle": "Aprocitentan directly antagonizes EDNRA and EDNRB, preventing endothelin-1 from activating G-protein-coupled receptor signaling in pancreatic tumor cells and cancer-associated fibroblasts. This should reduce fibroblast contractility and matrix remodeling, weaken fibroblast-to-tumor paracrine support, decrease PI3K/AKT/mTOR output, and consequently limit invasion and growth of endothelin-dependent pancreatic adenocarcinoma organoids.",
+        "rationale": "Pancreatic adenocarcinoma is characterized by a prominent desmoplastic microenvironment, making tumor-stroma signaling a plausible cancer-selective dependency rather than a generic cytotoxic target. Aprocitentan is a dual endothelin A and endothelin B receptor antagonist; the proposed mechanism is that blocking EDNRA/EDNRB interrupts endothelin-1 signaling in cancer-associated fibroblasts and tumor cells, decreasing fibroblast contractility, extracellular-matrix remodeling, and downstream PI3K/AKT activity. This is a mechanistic extension rather than an established finding in pancreatic adenocarcinoma and assumes that clinically achievable aprocitentan exposure can inhibit relevant receptor signaling in the tumor microenvironment. The supplied pancreatic cancer literature supports measuring pathway-dependent growth and invasion in patient-derived organoids: one study reported that patient-derived pancreatic cancer organoids validated suppression of signaling and impaired organoid development after genetic pathway perturbation. The hypothesis is testable by comparing aprocitentan with vehicle in endothelin-high and endothelin-low pancreatic organoids cultured alone and with cancer-associated fibroblasts, while measuring pAKT/pS6, collagen contraction, invasion, and organoid growth.",
+        "prediction": "Compared with vehicle, aprocitentan should cause a larger reduction in invasion, matrix contraction, pAKT/pS6, and organoid growth in endothelin-high PAAD models than in endothelin-low models, and EDNRA/EDNRB knockdown should phenocopy the drug effect. The hypothesis would be refuted if aprocitentan has no endothelin-expression-dependent effect, fails to inhibit receptor-pathway biomarkers, or remains equally active in tumor-only cultures lacking fibroblasts and in receptor-depleted controls.",
+        "choice": "aprocitentan",
+        "support": [
+          {
+            "source_id": "PMID:43234890",
+            "claim": "This source demonstrates that pancreatic cancer progression can be driven by a tumor-associated signaling axis and that pathway suppression can be evaluated in patient-derived pancreatic cancer organoids, supporting the proposed experimental model and readouts.",
+            "quote": "Patient-derived pancreatic cancer organoids (PDPCOs) further validated that PLAU knockdown downregulated mTORC1 signaling, MMP2/9, and FSCN1 and impaired the development and growth of PDPCOs."
+          }
+        ],
+        "summary": "Aprocitentan may selectively inhibit endothelin receptor-driven fibroinflammatory signaling that supports the desmoplastic, invasive phenotype of pancreatic adenocarcinoma.",
+        "targets": [
+          "EDNRA",
+          "EDNRB",
+          "PI3K/AKT/mTOR pathway",
+          "cancer-associated fibroblast contractility and extracellular-matrix remodeling"
+        ],
+        "primary_target": "MULTI_TARGET",
+        "primary_target_status": "multi_target",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0002": {
+      "candidate_id": "H0002",
+      "idea": {
+        "title": "Rilzabrutinib disrupts BTK-dependent immunosuppressive myeloid support in pancreatic adenocarcinoma",
+        "idea": "In BTK-active pancreatic adenocarcinoma, rilzabrutinib will inhibit BTK signaling in tumor-associated macrophages and other myeloid cells, reducing immunosuppressive cytokine production and paracrine support of tumor invasion. The response should be strongest in PAAD models with BTK-active myeloid infiltrates and should depend on the presence of myeloid cells rather than reflect direct nonspecific killing of cancer cells.",
+        "mechanism": "Rilzabrutinib directly inhibits BTK in tumor-associated B cells and myeloid cells. BTK inhibition should reduce receptor-proximal signaling, inflammatory and immunosuppressive cytokine production, and macrophage-derived trophic signals; this should weaken paracrine activation of tumor-cell survival and invasion programs and reduce growth of PAAD organoids in myeloid-containing cultures. The proposed selectivity arises from dependence on the immunosuppressive myeloid compartment characteristic of PAAD, not from generic cytotoxicity.",
+        "principle": "Rilzabrutinib directly inhibits BTK in tumor-associated B cells and myeloid cells. BTK inhibition should reduce receptor-proximal signaling, inflammatory and immunosuppressive cytokine production, and macrophage-derived trophic signals; this should weaken paracrine activation of tumor-cell survival and invasion programs and reduce growth of PAAD organoids in myeloid-containing cultures. The proposed selectivity arises from dependence on the immunosuppressive myeloid compartment characteristic of PAAD, not from generic cytotoxicity.",
+        "rationale": "Pancreatic adenocarcinoma has a strongly immunosuppressive tumor microenvironment, and the supplied literature describes an \"immunosuppressive phenotype of pancreatic cancer\" associated with tumor-infiltrating immune cells and altered metabolism (PMID:43141131). BTK is a proximal signaling kinase in B-cell and myeloid-cell receptor pathways, making it a plausible direct target for interrupting macrophage activation, inflammatory cytokine release, and macrophage-to-tumor paracrine signaling. This is a proposed PAAD-specific extension rather than an established finding in the supplied records: it assumes that a subset of PAAD tumors contains BTK-dependent tumor-associated myeloid cells and that rilzabrutinib achieves adequate target inhibition in the tumor microenvironment. The hypothesis can be tested in PAAD organoids or tumor cells alone versus matched co-cultures with patient-derived macrophages, stratified by myeloid BTK activity, while measuring BTK pathway inhibition, macrophage polarization and cytokines, tumor invasion, and organoid growth. A macrophage-conditioned-medium experiment and BTK genetic depletion would distinguish a myeloid-mediated mechanism from direct tumor-cell toxicity.",
+        "prediction": "Compared with vehicle, rilzabrutinib should more strongly reduce invasion, organoid expansion, macrophage immunosuppressive markers, and tumor-supportive cytokines in BTK-active PAAD organoid-macrophage co-cultures than in BTK-low co-cultures or tumor-only cultures; BTK knockdown in macrophages should phenocopy the drug and add little further benefit. The hypothesis would be refuted if rilzabrutinib inhibits PAAD growth equally in tumor-only cultures, fails to suppress BTK pathway activity or macrophage-derived support, or remains active in BTK-depleted myeloid co-cultures.",
+        "choice": "rilzabrutinib",
+        "support": [
+          {
+            "source_id": "PMID:43141131",
+            "claim": "This source supports the premise that pancreatic cancer has an immunosuppressive immune microenvironment that can be associated with functional tumor biology; it does not establish BTK dependence or rilzabrutinib activity.",
+            "quote": "immunosuppressive phenotype of pancreatic cancer"
+          }
+        ],
+        "summary": "Rilzabrutinib may selectively impair BTK-driven tumor-associated myeloid signaling that sustains immune suppression and invasion in pancreatic adenocarcinoma.",
+        "targets": [
+          "BTK",
+          "tumor-associated macrophage receptor signaling",
+          "immunosuppressive myeloid cytokine signaling"
+        ],
+        "primary_target": "BTK",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0003": {
+      "candidate_id": "H0003",
+      "idea": {
+        "title": "Tezepelumab blocks TSLP-driven immune-stromal support in pancreatic adenocarcinoma",
+        "idea": "In TSLP-high pancreatic adenocarcinoma, neutralization of tumor- or stromal-derived TSLP with tezepelumab will reduce TSLPR/IL7R signaling in tumor-associated immune and stromal cells, weakening Th2/Treg-skewed paracrine support for malignant growth and invasion. TSLP-low tumors and tumor-only cultures lacking responsive nonmalignant cells should show substantially weaker effects.",
+        "mechanism": "Tezepelumab binds and neutralizes the cytokine TSLP before it engages the TSLP receptor complex comprising TSLPR and IL7R. In TSLP-high PAAD microenvironments, this should reduce STAT5-linked activation and type-2/regulatory immune programming in T cells and myeloid cells, diminish fibroblast and immune-cell paracrine support, and secondarily decrease tumor-cell invasion and organoid expansion without requiring direct killing of cancer cells.",
+        "principle": "Tezepelumab binds and neutralizes the cytokine TSLP before it engages the TSLP receptor complex comprising TSLPR and IL7R. In TSLP-high PAAD microenvironments, this should reduce STAT5-linked activation and type-2/regulatory immune programming in T cells and myeloid cells, diminish fibroblast and immune-cell paracrine support, and secondarily decrease tumor-cell invasion and organoid expansion without requiring direct killing of cancer cells.",
+        "rationale": "Pancreatic adenocarcinoma has a highly immunosuppressive microenvironment, and the supplied literature describes an \"immunosuppressive phenotype of pancreatic cancer\" associated with tumor-infiltrating regulatory T cells and altered glucose metabolism. TSLP is a plausible upstream epithelial-stromal cytokine dependency because it can activate TSLPR/IL7R-bearing immune and stromal compartments, promote type-2 and regulatory immune polarization, and thereby provide paracrine survival, invasion, and matrix-support signals to pancreatic tumor cells. Tezepelumab directly neutralizes TSLP, making the proposed intervention mechanistically distinct from direct tumor cytotoxicity or kinase inhibition. However, the supplied records do not establish TSLP dependence or tezepelumab activity in pancreatic adenocarcinoma; those are explicit assumptions to test. Patient-derived PAAD organoids can be cultured alone, with cancer-associated fibroblasts, or with autologous myeloid/T-cell compartments and stratified by TSLP, TSLPR, and IL7R expression. Readouts should include phospho-STAT5 and downstream type-2/regulatory cytokines, immune-cell polarization, fibroblast activation, invasion, and organoid growth.",
+        "prediction": "Relative to an isotype-control antibody, tezepelumab should produce the largest decreases in invasion, organoid growth, fibroblast activation, regulatory/type-2 cytokines, and phospho-STAT5 in TSLP-high PAAD organoid co-cultures containing responsive immune or stromal cells, while having little effect in TSLP-low models or tumor-only cultures; TSLP depletion or TSLPR/IL7R disruption should phenocopy the response and show limited additional benefit from tezepelumab. The hypothesis would be refuted if drug activity is independent of TSLP abundance or nonmalignant-cell presence, fails to suppress TSLP-receptor pathway biomarkers, or persists after genetic removal of TSLP signaling.",
+        "choice": "tezepelumab",
+        "support": [
+          {
+            "source_id": "PMID:43141131",
+            "claim": "This source supports the premise that pancreatic cancer contains an immunosuppressive tumor microenvironment involving tumor-infiltrating regulatory T cells, providing context for testing an upstream cytokine that modulates immune-stromal support; it does not establish TSLP dependence or tezepelumab activity.",
+            "quote": "immunosuppressive phenotype of pancreatic cancer"
+          }
+        ],
+        "summary": "Tezepelumab may selectively suppress TSLP-dependent immunosuppressive signaling that sustains pancreatic adenocarcinoma growth and invasion.",
+        "targets": [
+          "TSLP",
+          "TSLPR",
+          "IL7R",
+          "STAT5 signaling",
+          "tumor-associated regulatory/type-2 immune and stromal support"
+        ],
+        "primary_target": "TSLP",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0004": {
+      "candidate_id": "H0004",
+      "idea": {
+        "title": "Aprocitentan targets endothelin-dependent desmoplasia in pancreatic adenocarcinoma",
+        "idea": "In endothelin-high PAAD, dual EDNRA/EDNRB blockade with aprocitentan will reduce cancer-associated fibroblast contractility and endothelin-dependent paracrine activation of tumor-cell PI3K/AKT/mTOR signaling, thereby limiting matrix remodeling, invasion, and organoid growth. Responses should be strongest in receptor- and ligand-high PAAD models containing cancer-associated fibroblasts and should be attenuated by receptor depletion or absence of the stromal compartment.",
+        "mechanism": "Aprocitentan blocks the direct endothelin-1 receptors EDNRA and EDNRB on PAAD cells and cancer-associated fibroblasts. This interrupts receptor signaling, decreases fibroblast contractility and extracellular-matrix remodeling, reduces fibroblast-derived paracrine activation of tumor-cell PI3K/AKT/mTOR signaling, and consequently suppresses invasion and organoid growth in endothelin-dependent PAAD.",
+        "principle": "Aprocitentan blocks the direct endothelin-1 receptors EDNRA and EDNRB on PAAD cells and cancer-associated fibroblasts. This interrupts receptor signaling, decreases fibroblast contractility and extracellular-matrix remodeling, reduces fibroblast-derived paracrine activation of tumor-cell PI3K/AKT/mTOR signaling, and consequently suppresses invasion and organoid growth in endothelin-dependent PAAD.",
+        "rationale": "PAAD is characterized by a prominent desmoplastic microenvironment, making tumor-stroma signaling a plausible disease-context dependency rather than a generic cytotoxic mechanism. Aprocitentan directly antagonizes both EDNRA and EDNRB, so the proposed causal sequence is inhibition of endothelin-1 signaling in tumor cells and cancer-associated fibroblasts, reduced fibroblast contractility and extracellular-matrix remodeling, weakened fibroblast-to-tumor trophic support, reduced PI3K/AKT/mTOR output, and impaired invasion and growth. The supplied PAAD literature supports the relevance of PI3K/AKT/mTOR-linked invasive programs and the use of patient-derived organoids, but it does not establish endothelin dependence or aprocitentan activity in PAAD; those are testable assumptions. Experiments should compare aprocitentan with vehicle in endothelin-high versus endothelin-low PAAD organoids cultured alone and with matched cancer-associated fibroblasts, measuring collagen-gel contraction, invasion, organoid expansion, pAKT/pS6, and matrix-remodeling markers. EDNRA/EDNRB genetic depletion and receptor-low models would test on-target specificity, while tumor-only cultures would distinguish stromal-mediated effects from direct tumor-cell inhibition.",
+        "prediction": "Relative to vehicle, aprocitentan should produce a larger decrease in collagen contraction, invasion, pAKT/pS6, matrix-remodeling markers, and organoid growth in endothelin- and receptor-high PAAD organoid–fibroblast co-cultures than in endothelin-low models or tumor-only cultures; EDNRA/EDNRB depletion should phenocopy the effect and provide little additional response to the drug. The hypothesis would be refuted if aprocitentan does not inhibit endothelin-pathway biomarkers, shows no dependence on ligand/receptor expression or fibroblast presence, or remains equally active in receptor-depleted controls.",
+        "choice": "aprocitentan",
+        "support": [
+          {
+            "source_id": "PMID:43234890",
+            "claim": "This PAAD study supports the relevance of PI3K/AKT/mTORC1 signaling to invasion and organoid growth and provides a model for testing pathway-linked effects, but it does not establish endothelin dependence or aprocitentan activity.",
+            "quote": "PLAU orchestrates pancreatic cancer progression via PI3K/AKT/mTORC1-mediated upregulation of MMP2/9 and FSCN1."
+          },
+          {
+            "source_id": "PMID:43234890",
+            "claim": "The source supports using patient-derived PAAD organoids to assess suppression of signaling and tumor growth in the proposed experiments.",
+            "quote": "Patient-derived pancreatic cancer organoids (PDPCOs) further validated that PLAU knockdown downregulated mTORC1 signaling, MMP2/9, and FSCN1 and impaired the development and growth of PDPCOs."
+          }
+        ],
+        "summary": "Aprocitentan may suppress an endothelin-driven cancer-associated fibroblast and tumor-cell signaling circuit that supports the desmoplastic, invasive phenotype of pancreatic adenocarcinoma.",
+        "targets": [
+          "EDNRA",
+          "EDNRB",
+          "PI3K/AKT/mTOR pathway",
+          "cancer-associated fibroblast contractility and extracellular-matrix remodeling"
+        ],
+        "primary_target": "MULTI_TARGET",
+        "primary_target_status": "multi_target",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0001",
+        "H0002"
+      ],
+      "operator": "combination",
+      "generation": 1,
+      "reproduction_parents": [
+        "H0001",
+        "H0002"
+      ],
+      "operators": [
+        "combination"
+      ]
+    },
+    "H0005": {
+      "candidate_id": "H0005",
+      "idea": {
+        "title": "Aprocitentan targets endothelin-dependent desmoplasia in pancreatic adenocarcinoma",
+        "idea": "In endothelin-high PAAD, dual EDNRA and EDNRB blockade by aprocitentan will reduce cancer-associated fibroblast contractility and matrix remodeling, thereby weakening paracrine activation of tumor-cell PI3K/AKT/mTOR signaling and limiting invasion and organoid growth. The effect should depend on endothelin-receptor activity and the presence of fibroblasts rather than reflect nonspecific tumor-cell toxicity.",
+        "mechanism": "Aprocitentan blocks the direct endothelin-1 receptors EDNRA and EDNRB on cancer-associated fibroblasts and, where expressed, PAAD cells. Reduced receptor signaling should decrease fibroblast contractility and extracellular-matrix remodeling, diminish fibroblast-derived trophic and paracrine signals, and lower tumor-cell PI3K/AKT/mTOR activity, leading to reduced invasion and organoid expansion.",
+        "principle": "Aprocitentan blocks the direct endothelin-1 receptors EDNRA and EDNRB on cancer-associated fibroblasts and, where expressed, PAAD cells. Reduced receptor signaling should decrease fibroblast contractility and extracellular-matrix remodeling, diminish fibroblast-derived trophic and paracrine signals, and lower tumor-cell PI3K/AKT/mTOR activity, leading to reduced invasion and organoid expansion.",
+        "rationale": "PAAD commonly exhibits a prominent desmoplastic stroma, providing a plausible lineage- and microenvironment-linked dependency that is more specific to this cancer context than a generic cytotoxic mechanism. Aprocitentan directly antagonizes EDNRA and EDNRB; the proposed extension is that endothelin signaling in cancer-associated fibroblasts and possibly tumor cells maintains contractility, extracellular-matrix remodeling, and paracrine PI3K/AKT/mTOR output. The supplied PAAD literature establishes that PI3K/AKT/mTORC1 signaling can drive invasion-associated programs and that patient-derived pancreatic cancer organoids can measure pathway suppression and impaired growth, but it does not establish endothelin dependence or aprocitentan activity. This hypothesis therefore assumes that a subset of PAAD models has ligand-receptor-active endothelin signaling and that relevant receptor inhibition is achievable. Testing should use matched endothelin-high and endothelin-low patient-derived organoids cultured with or without cancer-associated fibroblasts, measuring pAKT/pS6, matrix contraction, invasion, and organoid growth alongside EDNRA/EDNRB genetic depletion.",
+        "prediction": "Relative to vehicle, aprocitentan should produce a greater reduction in collagen-matrix contraction, invasion, pAKT/pS6, and organoid growth in endothelin-high PAAD organoid-fibroblast co-cultures than in endothelin-low models or tumor-only cultures; EDNRA/EDNRB depletion should phenocopy the drug and show limited additional benefit when combined with it. The hypothesis would be refuted if responses do not correlate with endothelin ligand or receptor activity, receptor-pathway biomarkers remain unchanged, or aprocitentan is equally active in fibroblast-free and receptor-depleted controls.",
+        "choice": "aprocitentan",
+        "support": [
+          {
+            "source_id": "PMID:43234890",
+            "claim": "This PAAD study supports the relevance of PI3K/AKT/mTORC1 signaling to pancreatic cancer progression and validates patient-derived organoids as a test system for pathway-dependent growth phenotypes; it does not establish endothelin dependence or aprocitentan activity.",
+            "quote": "PLAU orchestrates pancreatic cancer progression via PI3K/AKT/mTORC1-mediated upregulation of MMP2/9 and FSCN1."
+          }
+        ],
+        "summary": "Aprocitentan may selectively suppress endothelin receptor-driven fibroblast remodeling and tumor-supportive signaling in endothelin-high pancreatic adenocarcinoma.",
+        "targets": [
+          "EDNRA",
+          "EDNRB",
+          "PI3K/AKT/mTOR pathway",
+          "cancer-associated fibroblast contractility and extracellular-matrix remodeling"
+        ],
+        "primary_target": "MULTI_TARGET",
+        "primary_target_status": "multi_target",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0001",
+        "H0002"
+      ],
+      "operator": "combination",
+      "generation": 1,
+      "reproduction_parents": [
+        "H0001",
+        "H0002"
+      ],
+      "operators": [
+        "combination"
+      ]
+    },
+    "H0006": {
+      "candidate_id": "H0006",
+      "idea": {
+        "title": "Rilzabrutinib targets BTK-linked NF-kB signaling in pancreatic adenocarcinoma",
+        "idea": "In PAAD models with high NOP10-TRAF1 activity and constitutive NF-kB signaling, rilzabrutinib-mediated BTK inhibition will reduce NF-kB activation and thereby impair tumor-cell proliferation, migration, and invasion. This effect should be strongest in NF-kB-high models and should be attenuated by BTK loss or pharmacologic pathway bypass, rather than reflecting nonspecific cytotoxicity.",
+        "mechanism": "Rilzabrutinib covalently inhibits BTK, blocking BTK-dependent signaling inputs that are proposed to support the NOP10-TRAF1-NF-kB program in a subset of PAAD. Reduced NF-kB activation should lower expression of pro-survival, motility, and invasion-associated genes, leading to reduced PAAD proliferation, migration, invasion, and organoid expansion. The mechanism assumes that BTK is active in the relevant PAAD tumor or microenvironmental compartment and functionally connects to the NOP10-TRAF1-NF-kB state.",
+        "principle": "Rilzabrutinib covalently inhibits BTK, blocking BTK-dependent signaling inputs that are proposed to support the NOP10-TRAF1-NF-kB program in a subset of PAAD. Reduced NF-kB activation should lower expression of pro-survival, motility, and invasion-associated genes, leading to reduced PAAD proliferation, migration, invasion, and organoid expansion. The mechanism assumes that BTK is active in the relevant PAAD tumor or microenvironmental compartment and functionally connects to the NOP10-TRAF1-NF-kB state.",
+        "rationale": "Rilzabrutinib is a covalent Bruton's tyrosine kinase (BTK) inhibitor, making BTK the proposed direct drug target; the proposed connection to PAAD is that BTK-dependent signaling could contribute to an NF-kB-active tumor state. The supplied PAAD study reports that NOP10 is overexpressed, directly interacts with TRAF1, and activates NF-kB to promote proliferation, migration, and invasion, establishing a cancer-type-relevant signaling context but not BTK dependence or rilzabrutinib activity. Thus, the hypothesis requires that a subset of PAAD cells or tumor-associated immune/stromal cells use BTK to sustain the NOP10-TRAF1-NF-kB program. Testing should compare NF-kB-high and NF-kB-low PAAD cell lines and patient-derived organoids, with or without relevant stromal or immune components, while measuring phospho-NF-kB pathway markers, transcriptional targets, proliferation, migration, invasion, and viability. BTK knockout or knockdown, a structurally unrelated BTK inhibitor, and rescue with constitutively active downstream NF-kB signaling would distinguish target-mediated pathway suppression from nonspecific toxicity.",
+        "prediction": "Compared with vehicle, rilzabrutinib should preferentially reduce nuclear NF-kB activity, NF-kB target-gene expression, migration, invasion, and organoid growth in NOP10-TRAF1/NF-kB-high PAAD models relative to NF-kB-low models, while producing limited apoptosis in nonmalignant controls; BTK depletion should phenocopy the drug and provide little additional benefit when combined with it. The hypothesis would be refuted if rilzabrutinib has equal activity in BTK-low or NF-kB-low models, fails to reduce BTK/NF-kB pathway biomarkers, or remains fully active after BTK loss and downstream NF-kB rescue.",
+        "choice": "rilzabrutinib",
+        "support": [
+          {
+            "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+            "claim": "This PAAD study supports the relevance of the NOP10-TRAF1-NF-kB axis to pancreatic cancer progression and provides a cancer-specific pathway context for testing BTK inhibition; it does not establish BTK dependence or rilzabrutinib activity.",
+            "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+          }
+        ],
+        "summary": "Rilzabrutinib may suppress a BTK-dependent inflammatory NF-kB state in a subset of pancreatic adenocarcinomas with active NOP10-TRAF1 signaling.",
+        "targets": [
+          "BTK",
+          "NF-kB signaling",
+          "NOP10-TRAF1 axis"
+        ],
+        "primary_target": "BTK",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0005"
+      ],
+      "operator": "drug_substitution",
+      "generation": 2,
+      "reproduction_parents": [
+        "H0005"
+      ],
+      "operators": [
+        "drug_substitution"
+      ]
+    },
+    "H0007": {
+      "candidate_id": "H0007",
+      "idea": {
+        "title": "Rilzabrutinib disrupts BTK-dependent myeloid support of pancreatic adenocarcinoma",
+        "idea": "In a subset of PAAD with BTK-active tumor-associated macrophages, rilzabrutinib will inhibit BTK signaling and reduce macrophage-derived inflammatory support for tumor-cell NF-kB activity, thereby decreasing invasion and organoid growth. The effect should require the myeloid compartment and be strongest in models with high macrophage BTK activity rather than reflect direct nonspecific toxicity to pancreatic cancer cells.",
+        "mechanism": "Rilzabrutinib covalently inhibits BTK in tumor-associated macrophages, reducing BTK-dependent activation of downstream inflammatory signaling and secretion of tumor-supportive cytokines. This weakens paracrine stimulation of the PAAD-cell NF-kB pathway, including the NOP10-TRAF1-associated program, thereby lowering p65 activity and expression of invasion-related genes and reducing organoid growth and invasion. The proposed mechanism assumes that a PAAD subset contains BTK-active macrophages and that macrophage-derived signals, rather than direct tumor-cell BTK inhibition, are the dominant drug-sensitive dependency.",
+        "principle": "Rilzabrutinib covalently inhibits BTK in tumor-associated macrophages, reducing BTK-dependent activation of downstream inflammatory signaling and secretion of tumor-supportive cytokines. This weakens paracrine stimulation of the PAAD-cell NF-kB pathway, including the NOP10-TRAF1-associated program, thereby lowering p65 activity and expression of invasion-related genes and reducing organoid growth and invasion. The proposed mechanism assumes that a PAAD subset contains BTK-active macrophages and that macrophage-derived signals, rather than direct tumor-cell BTK inhibition, are the dominant drug-sensitive dependency.",
+        "rationale": "Rilzabrutinib is a covalent inhibitor of Bruton's tyrosine kinase (BTK), making BTK the proposed direct target. PAAD contains a prominent immunosuppressive and inflammatory microenvironment, and the supplied PAAD study identifies constitutive NF-kB signaling as a progression-driving program: NOP10 directly interacts with TRAF1 to activate NF-kB and promote proliferation, migration, and invasion. The proposed extension is that BTK-active tumor-associated macrophages provide upstream inflammatory signals that reinforce this tumor-cell NF-kB program; this remains an assumption rather than an established rilzabrutinib mechanism in PAAD. Test the mechanism in matched PAAD organoids cultured alone, with primary macrophages, or with macrophage-conditioned medium, comparing rilzabrutinib with vehicle and measuring macrophage pBTK, tumor-cell p-p65, inflammatory cytokines, invasion, and organoid expansion. BTK knockout or knockdown in macrophages, together with tumor-cell BTK depletion, would distinguish stromal from tumor-intrinsic effects, while NF-kB rescue or constitutive p65 activation would test pathway placement.",
+        "prediction": "Compared with vehicle, rilzabrutinib should more strongly reduce macrophage pBTK, tumor-cell p-p65, inflammatory cytokine output, invasion, and organoid growth in BTK-high PAAD organoid-macrophage co-cultures than in tumor-only cultures or BTK-low co-cultures; macrophage BTK depletion should phenocopy the drug and produce limited additional inhibition, whereas constitutive tumor-cell NF-kB activation should reduce drug sensitivity. The hypothesis would be refuted if rilzabrutinib has equal activity without macrophages, fails to inhibit macrophage BTK or tumor-cell NF-kB biomarkers, shows no relationship to macrophage BTK activity, or remains fully active after macrophage BTK loss.",
+        "choice": "rilzabrutinib",
+        "support": [
+          {
+            "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+            "claim": "This PAAD study supports NF-kB as a tumor-progression pathway and identifies TRAF1-linked signaling as a testable downstream readout, but it does not establish BTK dependence or rilzabrutinib activity.",
+            "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+          },
+          {
+            "source_id": "PMID:43234890",
+            "claim": "This study supports measuring invasion and organoid growth as PAAD phenotypes in pathway-directed experiments, although it does not establish the proposed BTK-macrophage mechanism.",
+            "quote": "Patient-derived pancreatic cancer organoids (PDPCOs) further validated that PLAU knockdown downregulated mTORC1 signaling, MMP2/9, and FSCN1 and impaired the development and growth of PDPCOs."
+          }
+        ],
+        "summary": "Rilzabrutinib may suppress a BTK-dependent inflammatory myeloid circuit that sustains NF-kB-driven invasion in pancreatic adenocarcinoma.",
+        "targets": [
+          "BTK",
+          "NF-kB pathway",
+          "TRAF1",
+          "tumor-associated macrophage inflammatory signaling"
+        ],
+        "primary_target": "BTK",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [
+        "H0004",
+        "H0005"
+      ],
+      "operator": "inspiration",
+      "generation": 2,
+      "reproduction_parents": [
+        "H0004",
+        "H0005"
+      ],
+      "operators": [
+        "inspiration"
+      ]
+    }
+  },
+  "selected": "H0006",
+  "selection_rule": "final retained population Bradley-Terry maximum",
+  "valid_candidates": 7,
+  "distinct_choices": 3,
+  "submission": {
+    "task_id": "C020",
+    "candidate_id": "H0006",
+    "tcga": "PAAD",
+    "drug_id": "DC5797",
+    "candidate_schema_version": 2,
+    "primary_target": "BTK",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "BTK",
+      "NF-kB signaling",
+      "NOP10-TRAF1 axis"
+    ],
+    "mechanism": "Rilzabrutinib covalently inhibits BTK, blocking BTK-dependent signaling inputs that are proposed to support the NOP10-TRAF1-NF-kB program in a subset of PAAD. Reduced NF-kB activation should lower expression of pro-survival, motility, and invasion-associated genes, leading to reduced PAAD proliferation, migration, invasion, and organoid expansion. The mechanism assumes that BTK is active in the relevant PAAD tumor or microenvironmental compartment and functionally connects to the NOP10-TRAF1-NF-kB state.",
+    "prediction": "Compared with vehicle, rilzabrutinib should preferentially reduce nuclear NF-kB activity, NF-kB target-gene expression, migration, invasion, and organoid growth in NOP10-TRAF1/NF-kB-high PAAD models relative to NF-kB-low models, while producing limited apoptosis in nonmalignant controls; BTK depletion should phenocopy the drug and provide little additional benefit when combined with it. The hypothesis would be refuted if rilzabrutinib has equal activity in BTK-low or NF-kB-low models, fails to reduce BTK/NF-kB pathway biomarkers, or remains fully active after BTK loss and downstream NF-kB rescue.",
+    "rationale": "Rilzabrutinib is a covalent Bruton's tyrosine kinase (BTK) inhibitor, making BTK the proposed direct drug target; the proposed connection to PAAD is that BTK-dependent signaling could contribute to an NF-kB-active tumor state. The supplied PAAD study reports that NOP10 is overexpressed, directly interacts with TRAF1, and activates NF-kB to promote proliferation, migration, and invasion, establishing a cancer-type-relevant signaling context but not BTK dependence or rilzabrutinib activity. Thus, the hypothesis requires that a subset of PAAD cells or tumor-associated immune/stromal cells use BTK to sustain the NOP10-TRAF1-NF-kB program. Testing should compare NF-kB-high and NF-kB-low PAAD cell lines and patient-derived organoids, with or without relevant stromal or immune components, while measuring phospho-NF-kB pathway markers, transcriptional targets, proliferation, migration, invasion, and viability. BTK knockout or knockdown, a structurally unrelated BTK inhibitor, and rescue with constitutively active downstream NF-kB signaling would distinguish target-mediated pathway suppression from nonspecific toxicity.",
+    "parents": [
+      "H0005"
+    ],
+    "operator": "drug_substitution",
+    "lineage": {
+      "generation": 2,
+      "reproduction_parents": [
+        "H0005"
+      ],
+      "operators": [
+        "drug_substitution"
+      ]
+    },
+    "claimed_targets": [
+      "BTK",
+      "NF-kB signaling",
+      "NOP10-TRAF1 axis"
+    ],
+    "support": [
+      {
+        "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+        "claim": "This PAAD study supports the relevance of the NOP10-TRAF1-NF-kB axis to pancreatic cancer progression and provides a cancer-specific pathway context for testing BTK inhibition; it does not establish BTK dependence or rilzabrutinib activity.",
+        "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Rilzabrutinib targets BTK-linked NF-kB signaling in pancreatic adenocarcinoma",
+      "SUMMARY": "Rilzabrutinib may suppress a BTK-dependent inflammatory NF-kB state in a subset of pancreatic adenocarcinomas with active NOP10-TRAF1 signaling.",
+      "HYPOTHESIS": "In PAAD models with high NOP10-TRAF1 activity and constitutive NF-kB signaling, rilzabrutinib-mediated BTK inhibition will reduce NF-kB activation and thereby impair tumor-cell proliferation, migration, and invasion. This effect should be strongest in NF-kB-high models and should be attenuated by BTK loss or pharmacologic pathway bypass, rather than reflecting nonspecific cytotoxicity.",
+      "RATIONALE": "Rilzabrutinib is a covalent Bruton's tyrosine kinase (BTK) inhibitor, making BTK the proposed direct drug target; the proposed connection to PAAD is that BTK-dependent signaling could contribute to an NF-kB-active tumor state. The supplied PAAD study reports that NOP10 is overexpressed, directly interacts with TRAF1, and activates NF-kB to promote proliferation, migration, and invasion, establishing a cancer-type-relevant signaling context but not BTK dependence or rilzabrutinib activity. Thus, the hypothesis requires that a subset of PAAD cells or tumor-associated immune/stromal cells use BTK to sustain the NOP10-TRAF1-NF-kB program. Testing should compare NF-kB-high and NF-kB-low PAAD cell lines and patient-derived organoids, with or without relevant stromal or immune components, while measuring phospho-NF-kB pathway markers, transcriptional targets, proliferation, migration, invasion, and viability. BTK knockout or knockdown, a structurally unrelated BTK inhibitor, and rescue with constitutively active downstream NF-kB signaling would distinguish target-mediated pathway suppression from nonspecific toxicity.",
+      "FINAL DRUG": "rilzabrutinib",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8913,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 2376,
+        "output_tokens_details": {
+          "reasoning_tokens": 1552
+        },
+        "total_tokens": 11289,
+        "attribution": {
+          "items": {
+            "msg_012ac8c5aeac8bd0016b34be276dec87d0b28a82ec4f945f63": {
+              "input_tokens": 7434,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7434,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_012ac8c5aeac8bd0016b34be43f35087d0a6060bc5dacaf1d7": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 824,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 824
+                }
+              ]
+            },
+            "rs_012ac8c5aeac8bd0016b34be27eca087d0ad096e3a4f1e6935": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_012ac8c5aeac8bd0016b34be313f8487d09d61e5f2f7ebf435": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 518
+            },
+            "rs_012ac8c5aeac8bd0016b34be3a9bbc87d08d4c86f216abc31c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 518
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1477,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8913,
+        "completion_tokens": 2376
+      },
+      "status": "responded",
+      "prompt_hash": "33907483cc0d4c9497028d952163c7f5ca778eda821a97ed49e593f40c96881e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 44.655999999988126,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 9802,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1683,
+        "output_tokens_details": {
+          "reasoning_tokens": 850
+        },
+        "total_tokens": 11485,
+        "attribution": {
+          "items": {
+            "msg_0b991696162d59d7016b34be53f63c87d0935f8d5e1f503dd7": {
+              "input_tokens": 8323,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8323,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0b991696162d59d7016b34be63d62887d091e647339f73b361": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 833,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 833
+                }
+              ]
+            },
+            "rs_0b991696162d59d7016b34be54ce1887d0bef57414ab03ce67": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0b991696162d59d7016b34be5dc9dc87d0a29cab52502202de": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 334
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1477,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9802,
+        "completion_tokens": 1683
+      },
+      "status": "responded",
+      "prompt_hash": "33907483cc0d4c9497028d952163c7f5ca778eda821a97ed49e593f40c96881e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 31.89100000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 3,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 10714,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1487,
+        "output_tokens_details": {
+          "reasoning_tokens": 622
+        },
+        "total_tokens": 12201,
+        "attribution": {
+          "items": {
+            "msg_0827479dbcddf9f2016b34be73f11887d0ab2cd4b92bef45b6": {
+              "input_tokens": 9235,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9235,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0827479dbcddf9f2016b34be7fe8ec87d0aca3545e529b3762": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 865,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 865
+                }
+              ]
+            },
+            "rs_0827479dbcddf9f2016b34be749fe887d0b1247a7382640886": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0827479dbcddf9f2016b34be7dee3087d0aaacead67b76d47d": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 106
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1477,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10714,
+        "completion_tokens": 1487
+      },
+      "status": "responded",
+      "prompt_hash": "33907483cc0d4c9497028d952163c7f5ca778eda821a97ed49e593f40c96881e",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 28.655999999988126,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 4,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10344,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 221,
+        "output_tokens_details": {
+          "reasoning_tokens": 105
+        },
+        "total_tokens": 10565,
+        "attribution": {
+          "items": {
+            "msg_007d8f8982bbe81e016b34be90b59887d0a16cb0870be6da48": {
+              "input_tokens": 9230,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9230,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_007d8f8982bbe81e016b34be9305f887d08d446ba37fa0f44c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 116,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 116
+                }
+              ]
+            },
+            "rs_007d8f8982bbe81e016b34be910b0c87d0ad46b354451cb7af": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 105
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10344,
+        "completion_tokens": 221
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 5.625,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 5,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10363,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 406,
+        "output_tokens_details": {
+          "reasoning_tokens": 272
+        },
+        "total_tokens": 10769,
+        "attribution": {
+          "items": {
+            "msg_0937d48c09dc09d8016b34be963ac487d09e0b02bdb4d02ce1": {
+              "input_tokens": 9249,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9249,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0937d48c09dc09d8016b34be9bc3dc87d0acccf24d1c7dd32f": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 134,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 134
+                }
+              ]
+            },
+            "rs_0937d48c09dc09d8016b34be96c79087d0a8fe8d0b96bcefea": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 272
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10363,
+        "completion_tokens": 406
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 9.062000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 6,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10385,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 364,
+        "output_tokens_details": {
+          "reasoning_tokens": 227
+        },
+        "total_tokens": 10749,
+        "attribution": {
+          "items": {
+            "msg_00b50f32dce84453016b34be9f4e9887d08c4b23e7636e55bc": {
+              "input_tokens": 9271,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9271,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_00b50f32dce84453016b34bea8d36c87d08e83999d134eba9c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 137,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 137
+                }
+              ]
+            },
+            "rs_00b50f32dce84453016b34bea4a64487d0a5402e274cd454ea": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 227
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10385,
+        "completion_tokens": 364
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 13.094000000011874,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 7,
+      "role": "generator:combination",
+      "usage": {
+        "input_tokens": 10850,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1296,
+        "output_tokens_details": {
+          "reasoning_tokens": 322
+        },
+        "total_tokens": 12146,
+        "attribution": {
+          "items": {
+            "msg_05b9a7fa73434aaa016b34beac6b5c87d091c8a5d703137c7b": {
+              "input_tokens": 9227,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9227,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_05b9a7fa73434aaa016b34beb2871c87d09b4b558653ccc301": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 974,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 974
+                }
+              ]
+            },
+            "rs_05b9a7fa73434aaa016b34beaca44087d0a54eceadb88e9769": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 322
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1621,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10850,
+        "completion_tokens": 1296
+      },
+      "status": "responded",
+      "prompt_hash": "37adcbaffb73ab3d1be67e5b307cdd7fd1ece5cba476270dd0eeb40bf1ed7136",
+      "model_role": "evolution",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 24.796999999991385,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 8,
+      "role": "generator:combination",
+      "usage": {
+        "input_tokens": 10850,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1150,
+        "output_tokens_details": {
+          "reasoning_tokens": 318
+        },
+        "total_tokens": 12000,
+        "attribution": {
+          "items": {
+            "msg_0abe6a8c090dd399016b34bec5633887d08c3482f021992d84": {
+              "input_tokens": 9227,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9227,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0abe6a8c090dd399016b34becc09b487d08097192b6b47a82c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 832,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 832
+                }
+              ]
+            },
+            "rs_0abe6a8c090dd399016b34bec63de487d09cd9cd4247b4cfeb": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 318
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1621,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10850,
+        "completion_tokens": 1150
+      },
+      "status": "responded",
+      "prompt_hash": "37adcbaffb73ab3d1be67e5b307cdd7fd1ece5cba476270dd0eeb40bf1ed7136",
+      "model_role": "evolution",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 22.953000000008615,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 9,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10344,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 304,
+        "output_tokens_details": {
+          "reasoning_tokens": 185
+        },
+        "total_tokens": 10648,
+        "attribution": {
+          "items": {
+            "msg_0a0d6c1f269e41e8016b34bedc38b087d0bef16b85d1f29da2": {
+              "input_tokens": 9230,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9230,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a0d6c1f269e41e8016b34bee0334087d0b5f91f69adb82c61": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 119,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 119
+                }
+              ]
+            },
+            "rs_0a0d6c1f269e41e8016b34bedcc7b087d089aa67699d4d5f90": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 185
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10344,
+        "completion_tokens": 304
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 7.312999999994645,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 10,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10363,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 227,
+        "output_tokens_details": {
+          "reasoning_tokens": 101
+        },
+        "total_tokens": 10590,
+        "attribution": {
+          "items": {
+            "msg_03b0a343ec6a949c016b34bee3758887d0acd9f081158541da": {
+              "input_tokens": 9249,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9249,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_03b0a343ec6a949c016b34bee5d30487d0866ecd00c14f9240": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 126,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 126
+                }
+              ]
+            },
+            "rs_03b0a343ec6a949c016b34bee3eab087d0833686c6d93fdbac": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 101
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10363,
+        "completion_tokens": 227
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 5.7960000000020955,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 11,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10456,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 167,
+        "output_tokens_details": {
+          "reasoning_tokens": 60
+        },
+        "total_tokens": 10623,
+        "attribution": {
+          "items": {
+            "msg_098d3066ffc4eceb016b34bee961c487d096411cc3da23c37f": {
+              "input_tokens": 9342,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9342,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_098d3066ffc4eceb016b34beeb0a5c87d089aa73855bdf7ee1": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 107,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 107
+                }
+              ]
+            },
+            "rs_098d3066ffc4eceb016b34bee9e38087d0bb6af3e84524dd5b": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 60
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10456,
+        "completion_tokens": 167
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 4.7039999999979045,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 12,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10320,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 170,
+        "output_tokens_details": {
+          "reasoning_tokens": 68
+        },
+        "total_tokens": 10490,
+        "attribution": {
+          "items": {
+            "msg_0cf16be9e9dfe9e8016b34beee146887d0b5b2a2ebbe7db912": {
+              "input_tokens": 9206,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9206,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0cf16be9e9dfe9e8016b34beefb8c487d088db44f12d8631bb": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 102,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 102
+                }
+              ]
+            },
+            "rs_0cf16be9e9dfe9e8016b34beee6d2487d09b75336e7fa7cf90": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 68
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10320,
+        "completion_tokens": 170
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 4.592999999993481,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 13,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10385,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 551,
+        "output_tokens_details": {
+          "reasoning_tokens": 416
+        },
+        "total_tokens": 10936,
+        "attribution": {
+          "items": {
+            "msg_0876c041ee9582d0016b34bef28d6487d0abadb6b7862161b8": {
+              "input_tokens": 9271,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9271,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0876c041ee9582d0016b34befa85f887d08fd5873d5281cf3a": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 135,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 135
+                }
+              ]
+            },
+            "rs_0876c041ee9582d0016b34bef2f1fc87d08801f8a663af50fc": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 416
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10385,
+        "completion_tokens": 551
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 11.51600000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 14,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10478,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 282,
+        "output_tokens_details": {
+          "reasoning_tokens": 168
+        },
+        "total_tokens": 10760,
+        "attribution": {
+          "items": {
+            "msg_0d1ff787740f62cd016b34befe0a9087d08e7611338783b3dd": {
+              "input_tokens": 9364,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9364,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0d1ff787740f62cd016b34bf02276087d0b610c1d6bef00628": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 114,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 114
+                }
+              ]
+            },
+            "rs_0d1ff787740f62cd016b34beff0a2c87d0889c4c404eb093e2": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 168
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10478,
+        "completion_tokens": 282
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 7.23399999999674,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 15,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10342,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 229,
+        "output_tokens_details": {
+          "reasoning_tokens": 113
+        },
+        "total_tokens": 10571,
+        "attribution": {
+          "items": {
+            "msg_0e722deb3d86da66016b34bf053f4887d0a4fefe93d564edde": {
+              "input_tokens": 9228,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9228,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0e722deb3d86da66016b34bf081a0c87d09935bc39487f24b7": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 116,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 116
+                }
+              ]
+            },
+            "rs_0e722deb3d86da66016b34bf05fa3087d08cf5c7db604a4333": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 113
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10342,
+        "completion_tokens": 229
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 6.01600000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 16,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10497,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 192,
+        "output_tokens_details": {
+          "reasoning_tokens": 72
+        },
+        "total_tokens": 10689,
+        "attribution": {
+          "items": {
+            "msg_04a833f780651c56016b34bf0b4c7887d0ac3188e3df87514d": {
+              "input_tokens": 9383,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9383,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_04a833f780651c56016b34bf0d240887d0a8cbeb1e059dde95": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 120,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 120
+                }
+              ]
+            },
+            "rs_04a833f780651c56016b34bf0bc11087d0857dc8ca65d54cf5": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 72
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10497,
+        "completion_tokens": 192
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 4.937000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 17,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10361,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 207,
+        "output_tokens_details": {
+          "reasoning_tokens": 93
+        },
+        "total_tokens": 10568,
+        "attribution": {
+          "items": {
+            "msg_05a42d0f62bb012e016b34bf103bac87d08ce282ec98a8ec06": {
+              "input_tokens": 9247,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9247,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_05a42d0f62bb012e016b34bf1277d887d0a9fbbbdd8b632531": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 114,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 114
+                }
+              ]
+            },
+            "rs_05a42d0f62bb012e016b34bf10b47887d08938fc1b41b2b8e2": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 93
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10361,
+        "completion_tokens": 207
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 5.421999999991385,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 18,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10454,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 304,
+        "output_tokens_details": {
+          "reasoning_tokens": 208
+        },
+        "total_tokens": 10758,
+        "attribution": {
+          "items": {
+            "msg_0e7c7a0d8e1d719e016b34bf15bd3887d0ae007ca71dd6d16e": {
+              "input_tokens": 9340,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9340,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0e7c7a0d8e1d719e016b34bf1a145c87d0b51cc3b81557849c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 96,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 96
+                }
+              ]
+            },
+            "rs_0e7c7a0d8e1d719e016b34bf163ecc87d0bc5a178880f474fd": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 208
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10454,
+        "completion_tokens": 304
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 7.235000000015134,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 19,
+      "role": "generator:drug_substitution",
+      "usage": {
+        "input_tokens": 9843,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1399,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 11242,
+        "attribution": {
+          "items": {
+            "msg_019751d6e0e8aa40016b34bf1cc53087d08a84af9fb5ab2752": {
+              "input_tokens": 8313,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8313,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_019751d6e0e8aa40016b34bf26a2d487d094dea6e7fad54148": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 883,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 883
+                }
+              ]
+            },
+            "rs_019751d6e0e8aa40016b34bf1d420c87d0bd4cf7019eeb5c67": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1528,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9843,
+        "completion_tokens": 1399
+      },
+      "status": "responded",
+      "prompt_hash": "ec21a64c057ad406048884538adf68d4ac94b7552852b1864e0ffee76f38a5ce",
+      "model_role": "evolution",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 27.155999999988126,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 20,
+      "role": "generator:inspiration",
+      "usage": {
+        "input_tokens": 10862,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1499,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 12361,
+        "attribution": {
+          "items": {
+            "msg_0682e890bc33fda2016b34bf3814cc87d0b19b57cc135bdc3c": {
+              "input_tokens": 9337,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9337,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0682e890bc33fda2016b34bf41f29087d0850561a52bca406e": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 983,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 983
+                }
+              ]
+            },
+            "rs_0682e890bc33fda2016b34bf3891b487d09ec9cc2f92d556f8": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1523,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10862,
+        "completion_tokens": 1499
+      },
+      "status": "responded",
+      "prompt_hash": "8ebc8e6beb7b224b5a60ee3c75682e04ecf453599a963df67f38adb55bae66d1",
+      "model_role": "evolution",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 28.687000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 21,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10454,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 328,
+        "output_tokens_details": {
+          "reasoning_tokens": 238
+        },
+        "total_tokens": 10782,
+        "attribution": {
+          "items": {
+            "msg_069cc2af2686d4cf016b34bf54cca087d0ae8f4dea7b6ec487": {
+              "input_tokens": 9340,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9340,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_069cc2af2686d4cf016b34bf59c72887d0ab9948d238d3e133": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 90,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 90
+                }
+              ]
+            },
+            "rs_069cc2af2686d4cf016b34bf55678487d0aaf6c54780053aca": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 238
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10454,
+        "completion_tokens": 328
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 7.76600000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 22,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10456,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 169,
+        "output_tokens_details": {
+          "reasoning_tokens": 67
+        },
+        "total_tokens": 10625,
+        "attribution": {
+          "items": {
+            "msg_00bb3dd6ebc45d77016b34bf5c804887d0a68f2fb92b33b257": {
+              "input_tokens": 9342,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9342,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_00bb3dd6ebc45d77016b34bf5e40b887d091ceda950b55e8db": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 102,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 102
+                }
+              ]
+            },
+            "rs_00bb3dd6ebc45d77016b34bf5d810887d08d521247ae2b0dd2": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 67
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10456,
+        "completion_tokens": 169
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 4.546999999991385,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 23,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10539,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 233,
+        "output_tokens_details": {
+          "reasoning_tokens": 119
+        },
+        "total_tokens": 10772,
+        "attribution": {
+          "items": {
+            "msg_0afbf93e1ea5ee7c016b34bf61136887d081ca28254c5bce56": {
+              "input_tokens": 9425,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9425,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0afbf93e1ea5ee7c016b34bf63860487d0ba5a3f608eb390af": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 114,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 114
+                }
+              ]
+            },
+            "rs_0afbf93e1ea5ee7c016b34bf614f4487d0948b0f35f0441eff": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 119
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10539,
+        "completion_tokens": 233
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 5.64100000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 24,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10634,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 357,
+        "output_tokens_details": {
+          "reasoning_tokens": 244
+        },
+        "total_tokens": 10991,
+        "attribution": {
+          "items": {
+            "msg_02ca15a959c881e9016b34bf66b65087d0bd9509faa29b695b": {
+              "input_tokens": 9520,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9520,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_02ca15a959c881e9016b34bf6beaf887d09a03f144be16ee16": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 113,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 113
+                }
+              ]
+            },
+            "rs_02ca15a959c881e9016b34bf676fb087d0a5541f5335d45eca": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 244
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10634,
+        "completion_tokens": 357
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 8.405999999988126,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 25,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10320,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 225,
+        "output_tokens_details": {
+          "reasoning_tokens": 140
+        },
+        "total_tokens": 10545,
+        "attribution": {
+          "items": {
+            "msg_0ca5be941206cdb2016b34bf6f268887d0a9b39e83e0f2e76f": {
+              "input_tokens": 9206,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9206,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0ca5be941206cdb2016b34bf72431887d0bff639972edc118b": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 85,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 85
+                }
+              ]
+            },
+            "rs_0ca5be941206cdb2016b34bf70370887d0b38f13738d247e53": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 140
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10320,
+        "completion_tokens": 225
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 5.7810000000172295,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 26,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10403,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 257,
+        "output_tokens_details": {
+          "reasoning_tokens": 115
+        },
+        "total_tokens": 10660,
+        "attribution": {
+          "items": {
+            "msg_034d86da484461e6016b34bf74e53487d0960529919a8c7154": {
+              "input_tokens": 9289,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9289,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_034d86da484461e6016b34bf7782ec87d08b31eb342e9af692": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 142,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 142
+                }
+              ]
+            },
+            "rs_034d86da484461e6016b34bf7559fc87d0a4f447b3380d67b0": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 115
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10403,
+        "completion_tokens": 257
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 6.312999999994645,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 27,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10498,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 273,
+        "output_tokens_details": {
+          "reasoning_tokens": 132
+        },
+        "total_tokens": 10771,
+        "attribution": {
+          "items": {
+            "msg_0d280e36dbf8ff19016b34bf7b4b4c87d08e3782459b2c07e2": {
+              "input_tokens": 9384,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9384,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0d280e36dbf8ff19016b34bf7e568c87d0ab5fd3594850bd6c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 141,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 141
+                }
+              ]
+            },
+            "rs_0d280e36dbf8ff19016b34bf7bdf4c87d0bfb5c214696f0be9": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 132
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10498,
+        "completion_tokens": 273
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 6.7960000000020955,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 28,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10405,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 368,
+        "output_tokens_details": {
+          "reasoning_tokens": 227
+        },
+        "total_tokens": 10773,
+        "attribution": {
+          "items": {
+            "msg_04a73e4d2f5f0400016b34bf82115087d08f2d89a95d8ac622": {
+              "input_tokens": 9291,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9291,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_04a73e4d2f5f0400016b34bf86840087d0a6b651f5a17043a2": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 141,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 141
+                }
+              ]
+            },
+            "rs_04a73e4d2f5f0400016b34bf825b8087d0a11a3e58d53a908c": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 227
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10405,
+        "completion_tokens": 368
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 9.01600000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 29,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10500,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 206,
+        "output_tokens_details": {
+          "reasoning_tokens": 64
+        },
+        "total_tokens": 10706,
+        "attribution": {
+          "items": {
+            "msg_02fc848cfd940be4016b34bf8b32d087d0945bc2be1a7e0c69": {
+              "input_tokens": 9386,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9386,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_02fc848cfd940be4016b34bf8cda2487d0b531ea995d5ec348": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 142,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 142
+                }
+              ]
+            },
+            "rs_02fc848cfd940be4016b34bf8ba0c087d0ba62d615ae5dd1f1": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 64
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10500,
+        "completion_tokens": 206
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 5.375,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 30,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 10583,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 192,
+        "output_tokens_details": {
+          "reasoning_tokens": 71
+        },
+        "total_tokens": 10775,
+        "attribution": {
+          "items": {
+            "msg_0f2ee35a3682ffa6016b34bf9073b887d0b7920b04de3fcd05": {
+              "input_tokens": 9469,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9469,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0f2ee35a3682ffa6016b34bf923c1487d0a93a46b05ddc314a": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 121,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 121
+                }
+              ]
+            },
+            "rs_0f2ee35a3682ffa6016b34bf90e28887d0852755746ff244ec": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 71
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1112,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10583,
+        "completion_tokens": 192
+      },
+      "status": "responded",
+      "prompt_hash": "0e5b1e598e032eece889dff3bae894946b45f358a985e3d5788946d465baf98b",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 5.01600000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 311718,
+    "completion_tokens": 17122,
+    "total_tokens": 328840
+  },
+  "budget": {
+    "max_calls": 40,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "hypoevolve",
+  "method_label": "HypoEvolve/paper-reimplementation-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "comparison": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "evolution": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "task_id": "C020",
+  "method_details": {
+    "config": {
+      "population": 3,
+      "offspring": 2,
+      "generations": 2,
+      "crossover_rate": 0.6,
+      "mutation_rate": 0.15,
+      "bt_prior": 0.5,
+      "parent_selection": "tournament"
+    },
+    "generations": [
+      {
+        "generation": 0,
+        "population": [
+          "H0001",
+          "H0002",
+          "H0003"
+        ],
+        "fitness": {
+          "H0001": 79.99999999898776,
+          "H0002": 50.0000000020245,
+          "H0003": 19.99999999898775
+        }
+      },
+      {
+        "generation": 1,
+        "offspring": [
+          "H0004",
+          "H0005"
+        ],
+        "population": [
+          "H0004",
+          "H0005",
+          "H0001"
+        ],
+        "fitness": {
+          "H0001": 68.14908988004758,
+          "H0002": 31.36328901868852,
+          "H0003": 50.487621101263926,
+          "H0004": 94.99569925963493,
+          "H0005": 94.99569925963493
+        }
+      },
+      {
+        "generation": 2,
+        "offspring": [
+          "H0006",
+          "H0007"
+        ],
+        "population": [
+          "H0006",
+          "H0007",
+          "H0004"
+        ],
+        "fitness": {
+          "H0004": 97.31955315555938,
+          "H0005": 89.03727756206702,
+          "H0001": 71.78365768169105,
+          "H0006": 114.03320745022849,
+          "H0007": 114.03320745022849
+        }
+      }
+    ],
+    "fitness_scale": 39.66639962593671
+  },
+  "elapsed_seconds": 366.0,
+  "usage_summary": {
+    "prompt_tokens": 311718,
+    "completion_tokens": 17122,
+    "total_tokens": 328840,
+    "api_calls": 30,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "generation": {
+        "api_calls": 3,
+        "prompt_tokens": 29429,
+        "completion_tokens": 5546,
+        "total_tokens": 34975
+      },
+      "comparison": {
+        "api_calls": 23,
+        "prompt_tokens": 239884,
+        "completion_tokens": 6232,
+        "total_tokens": 246116
+      },
+      "evolution": {
+        "api_calls": 4,
+        "prompt_tokens": 42405,
+        "completion_tokens": 5344,
+        "total_tokens": 47749
+      }
+    },
+    "elapsed_seconds": 366.0,
+    "successful_candidates": 7,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

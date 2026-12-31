@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "method": "evodiverse",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "selected": "H0009",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0009",
+    "tcga": "PAAD",
+    "drug_id": "DC401",
+    "candidate_schema_version": 2,
+    "primary_target": "PTGS2",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "PTGS2",
+      "CLDN18",
+      "SLC7A11",
+      "Ferroptosis"
+    ],
+    "mechanism": "Bromfenac is hypothesized to inhibit PTGS2 and reduce prostaglandin-dependent adaptation to membrane lipid stress. In CLDN18.2-low or CLDN18.2-loss PAAD cells, CLDN18.2 deficiency is expected to reduce SLC7A11, limiting cystine uptake and glutathione-supported detoxification of lipid peroxides. The combined loss of SLC7A11 reserve and PTGS2-dependent adaptation should raise lipid ROS above the ferroptotic threshold, causing selective ferroptotic death.",
+    "prediction": "Compared with vehicle and CLDN18.2-high controls, bromfenac should produce greater PTGS2 pathway inhibition, lipid ROS accumulation, loss of viability, and ferroptosis-associated death in CLDN18.2-low or CLDN18.2-knockout PAAD models; ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should preferentially rescue these models. The hypothesis would be refuted if bromfenac shows no PTGS2 target engagement, has equal activity irrespective of CLDN18.2/SLC7A11 status, fails to increase lipid peroxidation, is not rescued by ferroptosis blockade or SLC7A11 restoration, or remains fully additive with PTGS2 genetic loss.",
+    "rationale": "Bromfenac is proposed here as a PTGS2 inhibitor, but the supplied records do not establish that bromfenac engages PTGS2 in PAAD or that PTGS2 inhibition causes ferroptosis; this drug-to-mechanism link is the key assumption to test rather than an established observation. The PAAD-specific vulnerability is supported by the finding that CLDN18.2 knockdown reduced SLC7A11, increased sensitivity to the ferroptosis inducer RSL3, and increased membrane lipid peroxidation. A separate PAAD study identifies lipid peroxidation and ferroptosis as experimentally relevant determinants of radioresistance through the GSTP1/ALOX5 axis, supporting the relevance of ferroptotic stress in this cancer without proving the bromfenac mechanism. Test the hypothesis in matched CLDN18.2-knockout, CLDN18.2-overexpressing, and control PAAD cells or organoids, using vehicle, bromfenac, and a pharmacologically distinct PTGS2 inhibitor while measuring prostaglandin production, PTGS2 target engagement, lipid ROS, viability, and ferroptosis markers. PTGS2 genetic loss should phenocopy or be non-additive with bromfenac, whereas ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should rescue the phenotype.",
+    "parents": [
+      "H0007",
+      "H0001"
+    ],
+    "operator": "refine",
+    "lineage": {
+      "birth_pool": "cold",
+      "slot": 9
+    },
+    "claimed_targets": [
+      "PTGS2",
+      "CLDN18",
+      "SLC7A11",
+      "Ferroptosis"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:42772182",
+        "claim": "This PAAD study supports the proposed lineage-state vulnerability by reporting that CLDN18.2 knockdown reduced SLC7A11, increased RSL3 sensitivity, and increased membrane lipid peroxidation.",
+        "quote": "CLDN18.2 targeting enhances chemotherapy sensitivity in pancreatic cancer cells and lung cancer organoids."
+      },
+      {
+        "source_id": "PMID:43239924",
+        "claim": "This study supports the relevance of lipid peroxidation and ferroptosis to pancreatic cancer stress resistance, while not establishing bromfenac or PTGS2 as the causal intervention.",
+        "quote": "Unveiling the Radiosensitizing Effect and Mechanism of Wumei Pill on Pancreatic Cancer via Ferroptosis Activation Using Systems Biology."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Bromfenac Tests a CLDN18.2-Loss Ferroptosis Vulnerability in PAAD",
+      "SUMMARY": "Bromfenac may preferentially trigger ferroptotic death in CLDN18.2-low or CLDN18.2-loss pancreatic adenocarcinoma models whose reduced SLC7A11 expression limits lipid-peroxide detoxification.",
+      "HYPOTHESIS": "CLDN18.2-low or CLDN18.2-loss PAAD cells with reduced SLC7A11 will be more sensitive than CLDN18.2-high cells to bromfenac-mediated PTGS2 inhibition, if PTGS2-dependent prostaglandin signaling contributes to their residual lipid-stress adaptation. Bromfenac should therefore increase lipid peroxidation and ferroptotic death preferentially in the CLDN18.2-low state, with rescue by ferroptosis blockade or restoration of SLC7A11.",
+      "RATIONALE": "Bromfenac is proposed here as a PTGS2 inhibitor, but the supplied records do not establish that bromfenac engages PTGS2 in PAAD or that PTGS2 inhibition causes ferroptosis; this drug-to-mechanism link is the key assumption to test rather than an established observation. The PAAD-specific vulnerability is supported by the finding that CLDN18.2 knockdown reduced SLC7A11, increased sensitivity to the ferroptosis inducer RSL3, and increased membrane lipid peroxidation. A separate PAAD study identifies lipid peroxidation and ferroptosis as experimentally relevant determinants of radioresistance through the GSTP1/ALOX5 axis, supporting the relevance of ferroptotic stress in this cancer without proving the bromfenac mechanism. Test the hypothesis in matched CLDN18.2-knockout, CLDN18.2-overexpressing, and control PAAD cells or organoids, using vehicle, bromfenac, and a pharmacologically distinct PTGS2 inhibitor while measuring prostaglandin production, PTGS2 target engagement, lipid ROS, viability, and ferroptosis markers. PTGS2 genetic loss should phenocopy or be non-additive with bromfenac, whereas ferrostatin-1, liproxstatin-1, or SLC7A11 restoration should rescue the phenotype.",
+      "FINAL DRUG": "bromfenac",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "8345601b2bd1b211557389d7f4ef8d3883a631c9b69054a1e110cb179455bee8",
+  "public_context_hash": "4acdc4d30b6cb9ee3e6168ca64ee619fb437d62a461ace0e99a359770f6b68b2",
+  "answer_hash": "0837b1706158991b8814f1f230992ccc3358fdb7d8fbcbfa43188f61f4e19ab2"
+}

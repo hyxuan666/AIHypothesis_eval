@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "method": "generate_rank",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "selected": "H0002",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0002",
+    "tcga": "PAAD",
+    "drug_id": "DC676",
+    "claimed_targets": [
+      "CHRM3 (muscarinic M3 receptor)"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Testing muscarinic M3 blockade in pancreatic adenocarcinoma",
+      "SUMMARY": "Clidinium may inhibit growth of CHRM3-dependent pancreatic adenocarcinoma by blocking tumor-cell muscarinic M3 signaling.",
+      "HYPOTHESIS": "In pancreatic adenocarcinoma models with high CHRM3 expression and measurable M3-dependent signaling, clidinium will reduce proliferative signaling and tumor-cell growth relative to vehicle. This effect will be weaker in CHRM3-low models and will be reversed by restoring downstream signaling independently of M3.",
+      "RATIONALE": "Clidinium is an antimuscarinic drug, making muscarinic receptor blockade a testable route to interrupt a candidate tumor-cell growth dependency. The cancer-specific premise—that a subset of pancreatic adenocarcinomas is functionally dependent on CHRM3—is an assumption to establish rather than a conclusion supported by the supplied records. Test this in CHRM3-high and CHRM3-low pancreatic cancer cell models and patient-derived organoids, first confirming receptor expression and pathway engagement; compare clidinium with vehicle and include CHRM3 loss or downstream pathway rescue as mechanistic controls. A selective reduction in growth in CHRM3-high models, accompanied by reduced M3-linked signaling, would support the hypothesis; no expression-linked response or failure of pathway rescue to affect the response would refute the proposed mechanism. The supplied literature records do not provide direct evidence for clidinium or CHRM3 dependence in pancreatic adenocarcinoma.",
+      "FINAL DRUG": "clidinium",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "97de01730dcf3939842072dd40568cf7418afd73a45375b1e2dcedb51784ab99",
+  "answer_hash": "837d9f1a1049c39e630bcf24eae66a98c9c4982ddefda2b256089ff7e774d6c6"
+}

@@ -1,0 +1,3261 @@
+{
+  "schema_version": 1,
+  "publication_type": "sanitized_derivative",
+  "date": "2026-12-30",
+  "source_run": "runs/hypoevolve-mechanism-pilot-20261230",
+  "includes_legacy_comparison_sources": true,
+  "new_runs": 10,
+  "new_candidates": 41,
+  "legacy_completed_runs": 13,
+  "legacy_candidates": 81,
+  "policy": {
+    "scientific_outputs_and_scores": "preserved",
+    "failed_runs": "included",
+    "private_credentials_endpoints_and_paths": "redacted",
+    "full_source_abstracts": "omitted",
+    "human_blind_keys_and_candidate_forms": "local_only",
+    "protocol_fixture_trees": "local_only",
+    "original_freeze_hashes": "retained as source provenance, not recomputed for redacted inputs",
+    "public_integrity": "verify each public_sha256 in this manifest",
+    "text_line_endings": "LF"
+  },
+  "redaction_counts": {
+    "paths_replaced": 346,
+    "abstract_fields_omitted": 8228,
+    "authentication_fields_redacted": 2821,
+    "endpoints_redacted": 932
+  },
+  "files": [
+    {
+      "path": "audit/batch_before_recovery.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/batch_before_recovery.json",
+      "source_sha256": "139fdc7371b6242413bfd2fd056e67e7085b705bfec588c8866576191dd5e7c4",
+      "public_sha256": "0a8ff0aec976bf270b59d8bf4851f70d8ce1c66c72e8fc95930fb6aa484aa6ac",
+      "source_bytes": 19478,
+      "public_bytes": 14341,
+      "transformed": true
+    },
+    {
+      "path": "audit/budget_preflight.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/budget_preflight.json",
+      "source_sha256": "48039d5864b649350e8c197a5eefd69998c1e902a07a5b733c244ad92e2517e1",
+      "public_sha256": "cde600d6d550bd45980fff389a6e740f340caec3aa6443e733f5b09c33933f88",
+      "source_bytes": 796,
+      "public_bytes": 772,
+      "transformed": true
+    },
+    {
+      "path": "audit/evaluator_format_repair_check.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/evaluator_format_repair_check.json",
+      "source_sha256": "d315910e3dc8697ceb42d9f90ed81c25f9643231ae29f4ad57eeb9cd626664b4",
+      "public_sha256": "b8e95f65e1de31add37ce2155065f78e51ffde1ca470fc17c725a6fc5e8126ad",
+      "source_bytes": 895,
+      "public_bytes": 827,
+      "transformed": true
+    },
+    {
+      "path": "audit/existing_run_audit.md",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/existing_run_audit.md",
+      "source_sha256": "d1ba46425cfa1d87fedb6076f60ca136c830c66768c9bb4ae6102e660fcd4d84",
+      "public_sha256": "5f68a8aadcaa3795bb44b60432d7ae7b5854c9f804db1c14fcb4342c2ccf9dfb",
+      "source_bytes": 1674,
+      "public_bytes": 1694,
+      "transformed": true
+    },
+    {
+      "path": "audit/final_verification.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/final_verification.json",
+      "source_sha256": "51b0f28cc79885d2d94274a374059b976aad1e969ba2208bc9fbb022faa10491",
+      "public_sha256": "1b41b8add5ac968b4accdefc3e9adfe9c11dc9b9a05c4c95e96c722d6b53879d",
+      "source_bytes": 302,
+      "public_bytes": 291,
+      "transformed": true
+    },
+    {
+      "path": "audit/flat_internal_score_replay.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/flat_internal_score_replay.json",
+      "source_sha256": "ce5db80d7e6b5d29608def86e808b28ced9182e887ccda8b2092956d8e95697f",
+      "public_sha256": "66f8ff358aacd3992963b8614de1cdf04581816450ddae2373d5de8365871313",
+      "source_bytes": 3609,
+      "public_bytes": 3169,
+      "transformed": true
+    },
+    {
+      "path": "audit/llm_judgments_before_structure_audit.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/llm_judgments_before_structure_audit.jsonl",
+      "source_sha256": "c4d3b47084346e3673b1ac1b8507f6a33dcacf1349f4574999105828d5a8e857",
+      "public_sha256": "440aa7a0a13a3ac1183e3cc7015eff9500a2efd01027b9b489d10734a5e1ba2f",
+      "source_bytes": 40715,
+      "public_bytes": 39719,
+      "transformed": true
+    },
+    {
+      "path": "audit/old_run_summary.csv",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/old_run_summary.csv",
+      "source_sha256": "eefad6f43246f8d82a8c581f416f83a9cece79d1f775d922c5804e0122f56bd4",
+      "public_sha256": "9e32e0bd00714f128e075f9b80d0c7bdb5b43949857c84a51961b050c8b1559f",
+      "source_bytes": 3316,
+      "public_bytes": 2757,
+      "transformed": true
+    },
+    {
+      "path": "audit/search_cost_recalculation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/audit/search_cost_recalculation.json",
+      "source_sha256": "c60992da6d6ac6b7c9306ff681d73507ba03558d496a2bd26551befd9560f913",
+      "public_sha256": "c81a25b6a0a47ba66f634a03e3cf0364844fa00b88663b9ed13081761e9a50ec",
+      "source_bytes": 996,
+      "public_bytes": 963,
+      "transformed": true
+    },
+    {
+      "path": "batch.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/batch.json",
+      "source_sha256": "c3c4234d6acfd9bb174e425dcdd7b5498598e8d114968eed8806a2663f4fba09",
+      "public_sha256": "e7df71d116fd34b979e67f0436a120edf671cfba70f9ca3f183275b978e9546d",
+      "source_bytes": 22446,
+      "public_bytes": 16565,
+      "transformed": true
+    },
+    {
+      "path": "C003/bioverge/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/bioverge/candidates.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_bytes": 0,
+      "public_bytes": 1,
+      "transformed": true
+    },
+    {
+      "path": "C003/bioverge/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/bioverge/events.jsonl",
+      "source_sha256": "427e1652065f17b935440947ef25b51b49cc87c8e2a763f2e5d3df79e6ad400a",
+      "public_sha256": "e506c542a1a0c06b81e5fc43b3065ec8704133d7a021a6e30e3ec5103b677cfd",
+      "source_bytes": 43200,
+      "public_bytes": 18190,
+      "transformed": true
+    },
+    {
+      "path": "C003/bioverge/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/bioverge/inputs.json",
+      "source_sha256": "25e888e419a6396c1f5b9960ecd25772045df9a40ceec7a814e83472860a2c42",
+      "public_sha256": "8ae5f4b8f7ad66862fe7a844e87454219a8abab53bdc4b3c902cc43c6c8cb290",
+      "source_bytes": 42507,
+      "public_bytes": 17602,
+      "transformed": true
+    },
+    {
+      "path": "C003/bioverge/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/bioverge/result.json",
+      "source_sha256": "7b9a9f1876106b3fd6fe901cbf41c5946cf3ab5ef951dba8054b7c3be241e925",
+      "public_sha256": "e3df8355a5593ee2d307c0b67a2a8f26b1a819ead8197acd39d341f230983168",
+      "source_bytes": 6065,
+      "public_bytes": 5856,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/candidates.jsonl",
+      "source_sha256": "82e2f164a4ae8a93a367c8a9a7cbbfb2e2dbaf2746ea14163a4a2ac8c61534d9",
+      "public_sha256": "b72072274f18a51d98f789c30167add2adcff9296de98f59c5ad133cbca888bd",
+      "source_bytes": 5175,
+      "public_bytes": 5115,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/database_evaluation.json",
+      "source_sha256": "1d7c54847ebfd6137c04c78da7f1f645c0cf4ad3f80604d01abbbf8f087cf4bf",
+      "public_sha256": "a262d2c0c6ff13bc5bd096dd42568fa54458f69558b0069b408172292a153ff3",
+      "source_bytes": 1679,
+      "public_bytes": 1633,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/events.jsonl",
+      "source_sha256": "afcf73499bcb1b0299204f7553e1f8bcff7e68d390413690e1af8a517e022477",
+      "public_sha256": "7348ec8125e11329cf593e8411b8e3843d4a01f4ca9c6de8c891a6522511a311",
+      "source_bytes": 47452,
+      "public_bytes": 22393,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/inputs.json",
+      "source_sha256": "f87a8c2a3f3d1c9ae1bfc1632281ca34261d08da67ecf8d5e05551a1caf17c66",
+      "public_sha256": "a455688f031c8314122884f75d81c9d3b3e0b9f725583af2ffcc20fa1a42d698",
+      "source_bytes": 41867,
+      "public_bytes": 16981,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/llm_evaluation_calls.jsonl",
+      "source_sha256": "7956c1afbb77a6bd60ee00ea94d4b263c0cb74b2202086ff73f492ec8a7001c1",
+      "public_sha256": "9416a32ad3460783233b968fcc6616167dd3eef5bd271e398b4db5fe64742cd0",
+      "source_bytes": 39014,
+      "public_bytes": 13996,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/llm_evaluation_manifest.json",
+      "source_sha256": "d05191985607f67bf59ca7b937e1e3826c73bfdbcb04cfb3a3453a8953178c8a",
+      "public_sha256": "aa4c87449cd928534ed1fdf49a6b51d971b77f370d58989365d817eb0b9fcc55",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/llm_evaluation_summary.json",
+      "source_sha256": "226a954672385b2e11b33463b40d6a2ea5b7c91e47f55e994b12013c303a3e17",
+      "public_sha256": "3049bfc51f0a3bb58334ece8e4a359d465cbb50b060b390383decc593b299f00",
+      "source_bytes": 4460,
+      "public_bytes": 4330,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/llm_judgments.jsonl",
+      "source_sha256": "84f67f261705262e5ad458afd1e364f06a4898238371cc19121ba266efd23090",
+      "public_sha256": "efeb1f7297fef0ea10a2ba0ef9914dffbaba90d7092c3c4d0b81c9d81f8b3880",
+      "source_bytes": 3672,
+      "public_bytes": 3575,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/result.json",
+      "source_sha256": "8dc63c98b2414ce24edcd5b065ebf6b0ecc94832c39a0842ec3b527c6a01b5b4",
+      "public_sha256": "116b82a3ecc8390f7f4cc43f9367587b5577519eb5887da2dda69726ea0d4ddc",
+      "source_bytes": 15683,
+      "public_bytes": 15407,
+      "transformed": true
+    },
+    {
+      "path": "C003/direct/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/direct/selection.json",
+      "source_sha256": "2f4005f3443e23589bd8700072ae04732c634fc7e16405f8dd383cd922506934",
+      "public_sha256": "5b26e308577e84ccd6392cadf655398f5630ee69771ce3778aeb611e70bd65a4",
+      "source_bytes": 6080,
+      "public_bytes": 6023,
+      "transformed": true
+    },
+    {
+      "path": "C003/evodiverse/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/evodiverse/candidates.jsonl",
+      "source_sha256": "d5aa0362f8255492fe2d860fdd5175b70515e980b7ccea3a042106dcfc377632",
+      "public_sha256": "52f9278e49d51038efbafa13242233b4e8079b5a8d83b1b4ed8b66587c22bb36",
+      "source_bytes": 20379,
+      "public_bytes": 20139,
+      "transformed": true
+    },
+    {
+      "path": "C003/evodiverse/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/evodiverse/events.jsonl",
+      "source_sha256": "ec5241f185e3aab32dff92247695911533115a880ad264f7facbc5db98f729d2",
+      "public_sha256": "d4ae37a22f1f810cdd684725b3ecbda56bffafeade9617a08dd632bd51803a40",
+      "source_bytes": 747192,
+      "public_bytes": 395368,
+      "transformed": true
+    },
+    {
+      "path": "C003/evodiverse/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/evodiverse/inputs.json",
+      "source_sha256": "ae743ac107c44638860df2ddb30b0d2dabbd106c6c8a296a3649eb53806460df",
+      "public_sha256": "091303a276d173a8d1fd3b6b3adfdf971cddc32f5defdd6c45cec5cfaff0c7fe",
+      "source_bytes": 42719,
+      "public_bytes": 17804,
+      "transformed": true
+    },
+    {
+      "path": "C003/evodiverse/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/evodiverse/result.json",
+      "source_sha256": "e8d3559a125a103d7cbe3a8bdf0a6081895bc93245e0d5b67b89aa6d78f5b22f",
+      "public_sha256": "a61694ee524d9b850cacc6f5111033cdace978003515c2de17f8a6472f7dc691",
+      "source_bytes": 81706,
+      "public_bytes": 79689,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/candidates.jsonl",
+      "source_sha256": "d2e24289338a068830b643fe3e7f809cc3ab4e49f46084de5edc0e2b3cb6915e",
+      "public_sha256": "7b0f8797896279f3a899d247f62478412c9878fc3c881374ec18e34954512cdc",
+      "source_bytes": 13356,
+      "public_bytes": 13201,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/database_evaluation.json",
+      "source_sha256": "cddd911da5a79353c38fd8b80040d715d858e56c5dc3f0ae0820d1f3cb072751",
+      "public_sha256": "11e48825427351f14dbda4c52964e405055b5d5e9927b54632a53bde927c13d3",
+      "source_bytes": 2188,
+      "public_bytes": 2125,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/events.jsonl",
+      "source_sha256": "693bca3b4d2b4450f990ce737d3c95d4789a89459a0714b6bd3144e76b8e28a9",
+      "public_sha256": "ba443db3ccab8df268465412fcccb65069c6d913d1882afb11203011924c9a09",
+      "source_bytes": 187984,
+      "public_bytes": 87805,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/inputs.json",
+      "source_sha256": "15423451c9d80e503e1b67eb6f06c95fdd3dac8f2726d05754cf44d53dfaf112",
+      "public_sha256": "bc49e5abc809dcceae22ec75dbb5723bc14ed4e0c6c3bd428976c5e51336dd28",
+      "source_bytes": 42430,
+      "public_bytes": 17528,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/llm_evaluation_calls.jsonl",
+      "source_sha256": "87eefb4dfd7ef2a96279cd8950bc1cbd2d98769ac7614d2933c67bf316065d03",
+      "public_sha256": "df2fdaa50ff8e162c6a4705b7cccca8c7fa452d9d75acb22b65669aa6fb6d86e",
+      "source_bytes": 114890,
+      "public_bytes": 39856,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/llm_evaluation_manifest.json",
+      "source_sha256": "5d5ae495e8dfafbd55bff6a07620473a2b7850d2288f3072690cc730f977b98a",
+      "public_sha256": "ddd25f5c4ccc01d30341d77377a485486fa0aeabca13a04c66ebe30d75af7bef",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/llm_evaluation_summary.json",
+      "source_sha256": "6815cea172a1a0cc7b19b8cabf251545ff421b8e127c7191293bcf8196d20249",
+      "public_sha256": "e8c5cc4d4fcf74e7a994dbef213b9cdfc7abbf2df84658c96f98d34343196ebb",
+      "source_bytes": 4496,
+      "public_bytes": 4366,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/llm_judgments.jsonl",
+      "source_sha256": "83dc66ef9a0d1136646166ced24798050ead0446575da788381f96ccd3b470f2",
+      "public_sha256": "736a62de25f964163df9467886884aa979cda02fb48f36c8cd2ed5e427361865",
+      "source_bytes": 10738,
+      "public_bytes": 10443,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/result.json",
+      "source_sha256": "0b6b4db274311ea88e2d7ab89742f70a468c051682f2197c3cfcce45794e83d5",
+      "public_sha256": "f7bd6a3fbe5ad4abd43f66882c386708e09c89a1dc3df8255567bb339be2fdb6",
+      "source_bytes": 33037,
+      "public_bytes": 32317,
+      "transformed": true
+    },
+    {
+      "path": "C003/generate_rank/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/generate_rank/selection.json",
+      "source_sha256": "7cd1dd4115ac45e85445e277f89484b2b7b36c6a674547a514ccebfd8a0b69a6",
+      "public_sha256": "a913a939725d61ff9af12042427ba3bfc527405703ecdeb553f5b12a20009e96",
+      "source_bytes": 5332,
+      "public_bytes": 5280,
+      "transformed": true
+    },
+    {
+      "path": "C003/hypoevolve/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/hypoevolve/candidates.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_bytes": 0,
+      "public_bytes": 1,
+      "transformed": true
+    },
+    {
+      "path": "C003/hypoevolve/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/hypoevolve/events.jsonl",
+      "source_sha256": "086846ebfebe5f6c2e1ea1f6fafff37d1d4acd8e18567ccc85d41dac9fab1544",
+      "public_sha256": "1d936efe7bada5104ee758ff1816b2a8ff1c0dc0056cd7db8281a6258837e9c1",
+      "source_bytes": 43483,
+      "public_bytes": 18472,
+      "transformed": true
+    },
+    {
+      "path": "C003/hypoevolve/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/hypoevolve/inputs.json",
+      "source_sha256": "509e667314a6f801e715d103f7e77d8deaa47d305470d0efb3597c7091ba1022",
+      "public_sha256": "ce24ba36c692798e4b0735a122e9db1a6611c65f3fe796c71cd166087a5bc26c",
+      "source_bytes": 43126,
+      "public_bytes": 18204,
+      "transformed": true
+    },
+    {
+      "path": "C003/hypoevolve/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C003/hypoevolve/result.json",
+      "source_sha256": "fa3fe77d4c9e340ae1b329a5524019a5fe5e4ecf7e456c835227d7a10f4a78ef",
+      "public_sha256": "47e1e3c09337737d2b7d94b5d929bd4310968e75c4e7c1f704787c5b0f3e9431",
+      "source_bytes": 6606,
+      "public_bytes": 6383,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/candidates.jsonl",
+      "source_sha256": "3ef94e0164e36660e7a5e6b802512e7199e4bec4bb097541218081ceb3f1234c",
+      "public_sha256": "c385d476b5dcdcdd919d898c1ad3f0772ae2c36dcbfd1f977b8f9ddb5d9cd59f",
+      "source_bytes": 4837,
+      "public_bytes": 4786,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/database_evaluation.json",
+      "source_sha256": "42f8a4d23c924a4e1c17e74333b6cfcbe5f9fed3204722d2e8ddcfd57bb5c531",
+      "public_sha256": "95f4dcba35958d377a3dbf174ec8e28454b0d37293b606301afebbb8e2c29100",
+      "source_bytes": 1676,
+      "public_bytes": 1630,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/events.jsonl",
+      "source_sha256": "649009870771cf4a816d39efd4ecce89eb365f2b6e8eff13d64925734feb3b06",
+      "public_sha256": "a036280bc5599411aa793dcca2f30b7c398116262147ed7ddbab429158d69add",
+      "source_bytes": 96349,
+      "public_bytes": 41042,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/inputs.json",
+      "source_sha256": "c39501b0f60b3aa22966929e5d026122297b26f5d860c04f6d953a11d859fb51",
+      "public_sha256": "759f1175f102b06c829d099e34e2a8f3ca5d42ee2d315c4d565c81f906d06352",
+      "source_bytes": 45495,
+      "public_bytes": 17967,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/llm_evaluation_calls.jsonl",
+      "source_sha256": "dc4b36e2779104c7f91e8c6e8c3f6c1e91f2fe09c78d2f305bb00fac09666eea",
+      "public_sha256": "8457687cba646162b06f74a0617abb4336e8ee9a495fa71aff7c866ee4779c5f",
+      "source_bytes": 41568,
+      "public_bytes": 13938,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/llm_evaluation_manifest.json",
+      "source_sha256": "3ce9d7fc28cc63bf769a401ca8ff0afe5bc75386b7cdba23bf13129482b6e988",
+      "public_sha256": "5e7d725c1cf9fe7b39cbcf527d7b0551752e9f09eb31a7bfffe5784369dc09e7",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/llm_evaluation_summary.json",
+      "source_sha256": "3dff4f2cd58154f9298d41341d3c2d5d79e6dff82f46f814dc5c0d17b1cc342a",
+      "public_sha256": "6b6e64c53003c758e1642a57add5dc0ebc0fee3aeda2e8a6371017add8c3a9d6",
+      "source_bytes": 4463,
+      "public_bytes": 4333,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/llm_judgments.jsonl",
+      "source_sha256": "fdc411e8c5d23e98d5febdfe6239575c420f8ba30914c503e81f55de94aefb23",
+      "public_sha256": "8d9f8e4693513caa96170874b4e6f005f462dab6106fc40078d2e8ce55c78472",
+      "source_bytes": 3768,
+      "public_bytes": 3672,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/result.json",
+      "source_sha256": "d50696e6c8480e82624a7befacdec365da967c83a59f0367b5898a02830c2337",
+      "public_sha256": "f55890f66c3fe65e7e9f49d9fb6ed85fd8a3af533ad247a98c17de30f302b434",
+      "source_bytes": 21784,
+      "public_bytes": 21368,
+      "transformed": true
+    },
+    {
+      "path": "C020/bioverge/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/bioverge/selection.json",
+      "source_sha256": "f7dc357fa357c4f6af6f50a5185efe49787339e9613739246304ffa2ad29bee3",
+      "public_sha256": "fbe45bc02d68bbf6390bd7fa267d2394e115ccc1c27d31d7986143587afd9d48",
+      "source_bytes": 5656,
+      "public_bytes": 5609,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/candidates.jsonl",
+      "source_sha256": "09ae97e33d97159aa0b792bac8d45cbd6c0408b62bd8ca8344e0aebe24921d88",
+      "public_sha256": "72ef7db4d2e5a91f94e771221f949a832b45f0f106e92d81e3adaeb26e8a949f",
+      "source_bytes": 4463,
+      "public_bytes": 4410,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/database_evaluation.json",
+      "source_sha256": "af653304a76e40ae4d316a06c9aa3fb3fddd9206413b20bfbf3ca0bc16d7acb0",
+      "public_sha256": "12d25dc9fb0aeaf3e95d4f6ff7f38e8f2f0b313718a27e884c514958c60e5b2d",
+      "source_bytes": 1679,
+      "public_bytes": 1633,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/events.jsonl",
+      "source_sha256": "e825aa3589cbec2818685bbb03f945cced45ec342745c848c5fb7f1dcfd634f8",
+      "public_sha256": "b6977725b46e4c45914e02f6f20c0caa801a01d7afc240dff649103190c28379",
+      "source_bytes": 48887,
+      "public_bytes": 21215,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/inputs.json",
+      "source_sha256": "19435beaaed9d81bbc61f0484dd6c6c8597af26fc316a0b879a47e313c8a58e5",
+      "public_sha256": "dae41c6725a61538639851bfe5ce87e0fce644660e249fb7e85529a548e7c990",
+      "source_bytes": 44855,
+      "public_bytes": 17346,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/llm_evaluation_calls.jsonl",
+      "source_sha256": "144e4089324896770277f340fc7fcc08b6462dfccd6ed9905df3ece30ec4f6be",
+      "public_sha256": "758c717c034ac65e46519d1caac8504afe5f46979d1531c26dec96a996298629",
+      "source_bytes": 41312,
+      "public_bytes": 13677,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/llm_evaluation_manifest.json",
+      "source_sha256": "e50698d3f91d209f479539b45b2a2cc127fbe670139ec0fa2c3f7f4c0d3f60df",
+      "public_sha256": "db8dcc3b7434094affb1e9e3388ccb0fbf614845e46678b1ab6b620b2d9d80b1",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/llm_evaluation_summary.json",
+      "source_sha256": "067b48668705b1c9965f26f033b242cd243880bef2a4cae4c9bfd4397d94ff10",
+      "public_sha256": "44d0ac25e6878951fc5af7ad486a3246c0a98bc9ec841f2b5e716aa32218ea91",
+      "source_bytes": 4463,
+      "public_bytes": 4333,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/llm_judgments.jsonl",
+      "source_sha256": "508c37cec10f40e84c05a76df93e96b1de57132d8fc66540479e3c04a08ddbed",
+      "public_sha256": "a8d3a27c5aefb509814bedd4f1dff2cdc760f7c04f4603c9cbc9578715801c61",
+      "source_bytes": 3859,
+      "public_bytes": 3759,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/result.json",
+      "source_sha256": "e6993d5419c285b8f0b0f64a29a671c798835e26ce2982148f0392bc618a4a6f",
+      "public_sha256": "cd7ce1e002f56ca2919a8c035dc0045d010243ddf7e5763c07550da59340654d",
+      "source_bytes": 14189,
+      "public_bytes": 13925,
+      "transformed": true
+    },
+    {
+      "path": "C020/direct/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/direct/selection.json",
+      "source_sha256": "78aa76ba3d030fd5981ff005af02ddee5b085c46f346aad3da05c49099d03272",
+      "public_sha256": "83d88ce1df24689acb0e730dfbff242d03401b425f121756f29f90e853481df6",
+      "source_bytes": 5294,
+      "public_bytes": 5245,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/candidates.jsonl",
+      "source_sha256": "181bcfcb8dd49db1dd31e03cbd7c5f910f20e5ae101445f310c03c620193ca7a",
+      "public_sha256": "4063d8518ce03cc1bb4821cc385ae3ddf714c9d74239efbaa2e3ac1ff1d2dcef",
+      "source_bytes": 53489,
+      "public_bytes": 52832,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/database_evaluation.json",
+      "source_sha256": "5c956801fad3b0451e0840bde05c32964d63897912fe93cd493b44945121762c",
+      "public_sha256": "38a52658010b6f01af5e9e1eecb8fccd1e9643a5d16767d01cf47a7c9eae5258",
+      "source_bytes": 3128,
+      "public_bytes": 3037,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/events.jsonl",
+      "source_sha256": "40d8a7c82aa90007f38ae59e481706026c1f7b91b1e5bfa687a0fb1bb5bcdbc6",
+      "public_sha256": "ca52f35e34a52f9544a296dfffc49ea61e0bf1eca8ccfb6322da959b4e878279",
+      "source_bytes": 1401519,
+      "public_bytes": 734610,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/inputs.json",
+      "source_sha256": "87dd84b17840cdea5ddec4fe8a2739d735a24dd78577da0f5e62c21a91479f2e",
+      "public_sha256": "f2935b965b6d9e310d071b130b7ec0c69e646b27ffb1fe950f16f9c7f10fd854",
+      "source_bytes": 45707,
+      "public_bytes": 18169,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/llm_evaluation_calls.jsonl",
+      "source_sha256": "b00b260965326ffc4b639028ea91be926d4ef9f7037146cc7affe351dd705866",
+      "public_sha256": "4984a1799cf93361e76440240508e3b22471a6c3afc8b5095ba251a3f2d03113",
+      "source_bytes": 468425,
+      "public_bytes": 164274,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/llm_evaluation_manifest.json",
+      "source_sha256": "daae07708a2a09a4785c8b05b911b66817a8a58f4a8ec6dd7aca4f80d817a10c",
+      "public_sha256": "98f5a44075afb0a37aaeb010f7e29362014c6b8882f11eb8cbe0762e3392114e",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/llm_evaluation_summary.json",
+      "source_sha256": "628a78377888ce4946b204a49a6a6a23c0bbe34395532a89ce15840f72136fcc",
+      "public_sha256": "620888d2a37a9cb655ebd0760f2e0a994abddaeb30fdc73ae59f2662e1986923",
+      "source_bytes": 5084,
+      "public_bytes": 4942,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/llm_judgments.jsonl",
+      "source_sha256": "55796c99305c120cfab6398bb29b64f5714d2c44860247a124ecd48333621bb9",
+      "public_sha256": "4d40d8f2dc28cdef07e4870e5f3ce3d98ff461be0bed5f9b190c650a48ebf567",
+      "source_bytes": 44821,
+      "public_bytes": 43713,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/result.json",
+      "source_sha256": "6d84c8b5857b40aa811c28650e11d8577e8bd2b7fe8f3ef8ee0b04e01f9083b7",
+      "public_sha256": "531faa892721ee8e833ba0e4a7c5ef5d8220624426671fa63c191c1dd3cf891a",
+      "source_bytes": 180571,
+      "public_bytes": 176496,
+      "transformed": true
+    },
+    {
+      "path": "C020/evodiverse/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/evodiverse/selection.json",
+      "source_sha256": "fe9dc973a3fb63c0eb5eaf6dc5711ce13e6407347a2b95455530a17653b7ba5d",
+      "public_sha256": "79ae591c5caa0b32ec3ffd6d481353d3876bfbfed9adc5b30ca69a3fee6ec868",
+      "source_bytes": 6508,
+      "public_bytes": 6440,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/candidates.jsonl",
+      "source_sha256": "34311bb9bac95dbae8388ce0d9a8aab4193f3abe87a34fb97db4030cc8f193ab",
+      "public_sha256": "2620b555f328067518ecf9558b7f4436b58bba0299955c6bfbc025c22b168bb8",
+      "source_bytes": 13206,
+      "public_bytes": 13037,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/database_evaluation.json",
+      "source_sha256": "3fdc059abae8c4bd106bc428796bb0f653b1f02709e9d1e12164d07e7a90f225",
+      "public_sha256": "6a1e945c9d995c5460c96f07d1c7941afc6ac7cf880221957704e14291b00f1b",
+      "source_bytes": 2182,
+      "public_bytes": 2119,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/events.jsonl",
+      "source_sha256": "5e01e69e358cfe7d4bdea822b9e8d83fce85c663d3a3d0dcaaf4fe4f1ba322a1",
+      "public_sha256": "5924e42405c6dc7acbe5468b63784fd88c4d1892429bb4a9f55d67222737a39c",
+      "source_bytes": 200073,
+      "public_bytes": 89359,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/inputs.json",
+      "source_sha256": "f8fb6833df868a8fd68a01fe6c21754a47e35af27cb994296685be11dc5e2247",
+      "public_sha256": "baffc72c73959bcec8ce797c3097a1d3f311d45d8bfc52f8f19fc2db23485ee9",
+      "source_bytes": 45418,
+      "public_bytes": 17893,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/llm_evaluation_calls.jsonl",
+      "source_sha256": "ea00ce7e1ff1ace67d44d2deed093f123f64d7d06d9475d242d3d52740d7fe18",
+      "public_sha256": "ad3ea6e9b46c94873ff54441e96fda06cf9d933bf3a91871d6f03f1beb6c3d88",
+      "source_bytes": 124503,
+      "public_bytes": 41595,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/llm_evaluation_manifest.json",
+      "source_sha256": "3a5ca72157b7851e9e32cd2111e4be970b2b3be7d1d400741cf25c7a6253144c",
+      "public_sha256": "603cc9a8a3ed09df0b6803c91663079ea5bddebafc06a3ed22dbf780da721ede",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/llm_evaluation_summary.json",
+      "source_sha256": "d36c4e873a98e6c2f127c8f08debffae23caa2805955127dc91c16f91042846c",
+      "public_sha256": "e5e0a09e210293bc7f1e15c6b2357a56258a99f0a4b6bdbbf097e2a249119ff6",
+      "source_bytes": 4464,
+      "public_bytes": 4334,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/llm_judgments.jsonl",
+      "source_sha256": "e479dfa9a8b0801769ed2d3f2faf9babe2fb5d32ef8853465ce9e2ececd3338e",
+      "public_sha256": "7e7555a93a7470ea727cb5d01557f94a8130e8fafff7f8af9041130588951d70",
+      "source_bytes": 11725,
+      "public_bytes": 11432,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/result.json",
+      "source_sha256": "02a7df3356522a63991e42e82181d3513a3789f4d1f2f5f196be50058c6a12fb",
+      "public_sha256": "bb2411c74d2fb59d2d81185bcf666a88812c9c14d464ce973c013d37de893f12",
+      "source_bytes": 33733,
+      "public_bytes": 32988,
+      "transformed": true
+    },
+    {
+      "path": "C020/generate_rank/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/generate_rank/selection.json",
+      "source_sha256": "b2adf663b95e1ed7daaf57847ec1f72412605ac575c2a3f867e2494cca3da68b",
+      "public_sha256": "f3c8071ef1bc9837fea8ae3425635368358de575f83a6af6bb558352932ebf1a",
+      "source_bytes": 5445,
+      "public_bytes": 5390,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/candidates.jsonl",
+      "source_sha256": "efc62cc0a83f8efd4a1c5900d3e2e11e58eef25bd104abd6a9b1e6dec7d9ba27",
+      "public_sha256": "5b6717b6b04a6b9c11d33922d825d1358227f1c0d91a6cca4477354f2bba81db",
+      "source_bytes": 38228,
+      "public_bytes": 37772,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/database_evaluation.json",
+      "source_sha256": "200cf3e3b6f3e911f25d388a70ed37fb385eebefd4aeebde35e9ee28a34c3709",
+      "public_sha256": "559b3b0f60b9a74436fcf910552047ebd862395227cc1e35b39747dd52b0d5cb",
+      "source_bytes": 2647,
+      "public_bytes": 2571,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/events.jsonl",
+      "source_sha256": "0384052539e00875e7c129e27f1b49ebb2ced4caa8927d73e79bbd7204e9887d",
+      "public_sha256": "df6de46022992c589030977e2bda3aee9ecb39492c6d95c491b0fe9eb65bb523",
+      "source_bytes": 1555680,
+      "public_bytes": 724761,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/inputs.json",
+      "source_sha256": "83324b3dde82b79742f21f486837f020da623dd04fd9b9bf209ce643f8d82780",
+      "public_sha256": "f3d728205c65bddada12ea7c1e26aa4987f0cd34061fed813abd5b6ddd312edb",
+      "source_bytes": 46114,
+      "public_bytes": 18569,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/llm_evaluation_calls.jsonl",
+      "source_sha256": "5953f1d6b0f38e6583f5e71a01ffbee131668168aab7911567131c9123db9b78",
+      "public_sha256": "addeac26e8fe6c34a5bdcf77a65dfc64fc540635f030613c61e78fcc42cbe5f5",
+      "source_bytes": 296290,
+      "public_bytes": 102809,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/llm_evaluation_manifest.json",
+      "source_sha256": "023ad8cc6e4ac50e4524e824b92f3b55d791b4f3833676c297edad595a08c5c6",
+      "public_sha256": "4584d50a87faa717a5e6bc5a85e881e441dc398d6e70fc8ccd685462dacf730e",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/llm_evaluation_summary.json",
+      "source_sha256": "41be767b481577aff9799f2eb3a60013d1d1eade683db59401868e54d62c982b",
+      "public_sha256": "46c74e455e0442e5661179bdb911ca83d6e3ef29d277546c564acd1d702e6b56",
+      "source_bytes": 4467,
+      "public_bytes": 4337,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/llm_judgments.jsonl",
+      "source_sha256": "aa4d039d9181cfb6a855dd21b3c110e0471efd81bb52724ad7463f3c921d7660",
+      "public_sha256": "7742ecf7fb39e9fdc4e23636949e9b19d22aa24ab69be032807a572b4e2f8300",
+      "source_bytes": 28162,
+      "public_bytes": 27479,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/result.json",
+      "source_sha256": "575d58957cc780e5820efa9dba71c5a098b544c3b7dadbc6580fbac47ab2e182",
+      "public_sha256": "e761a0618323c08b3b9cb5f9ad97174b145f2760132c4f6da23e256aadf0bb02",
+      "source_bytes": 143797,
+      "public_bytes": 139638,
+      "transformed": true
+    },
+    {
+      "path": "C020/hypoevolve/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/C020/hypoevolve/selection.json",
+      "source_sha256": "7d4598d3b67b6f4149afa5feb04e59962ff4258efa3e5f1d0fdafd6ce574ad11",
+      "public_sha256": "46dd0bfdd041a6bb149a0f6c6116cf93ca132871b3196de606b95e754ce94586",
+      "source_bytes": 6086,
+      "public_bytes": 6021,
+      "transformed": true
+    },
+    {
+      "path": "evaluation/candidate_scores.csv",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/evaluation/candidate_scores.csv",
+      "source_sha256": "981835c2a9d2c9e837f9bafddaa3cd6e3820ef4074ef26d6fa64d4cc17a5fce5",
+      "public_sha256": "84c68aad9c9b59e895f3d30bad00807ffb9d34eecabbe60fbf54cd9b9ae8d4f7",
+      "source_bytes": 655714,
+      "public_bytes": 655591,
+      "transformed": true
+    },
+    {
+      "path": "evaluation/cost_summary.csv",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/evaluation/cost_summary.csv",
+      "source_sha256": "486dab2ae3518ae9873fb8d12805b3c5b9d0a05fb855685a8baa361ed2758199",
+      "public_sha256": "0a6be7592b9e90d1a8c6418a01ca568c010f19ad11c82b95a768705004f4a0dc",
+      "source_bytes": 24875,
+      "public_bytes": 24820,
+      "transformed": true
+    },
+    {
+      "path": "evaluation/failure_cases.csv",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/evaluation/failure_cases.csv",
+      "source_sha256": "0529f1df5ba120c0c97abc09df8eb9102addbd26030ae0e815925140a9347486",
+      "public_sha256": "f1daaef74cc47f9ca937812a396e9babad32446327f044ceaf58daf257d64c7d",
+      "source_bytes": 25773,
+      "public_bytes": 25305,
+      "transformed": true
+    },
+    {
+      "path": "evaluation/method_summary.csv",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/evaluation/method_summary.csv",
+      "source_sha256": "e9a339e160881095d73b8fe0be143493ca8b2af5f82a6e69c04385a9aade4608",
+      "public_sha256": "6f3e932c5d8b6d9d8a32441dfe2ad6ccf8a5b39249934af7293b52a588076546",
+      "source_bytes": 14590,
+      "public_bytes": 13407,
+      "transformed": true
+    },
+    {
+      "path": "evaluation/target_alignment.csv",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/evaluation/target_alignment.csv",
+      "source_sha256": "30dccbcd8a19623e23291a2aa51ef3e4e307f8e12fb6c1c0996e8df07365991c",
+      "public_sha256": "1db63cbf67a8496c37bd3ab85a3af5e385f5e681d18678dcc96e0763397ca0c8",
+      "source_bytes": 150829,
+      "public_bytes": 150706,
+      "transformed": true
+    },
+    {
+      "path": "human_review/agreement_pending.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/human_review/agreement_pending.json",
+      "source_sha256": "7a49571ab908113eaaff2dea8ea8426ab260c6dbe9560da5e514a18dd6f50afb",
+      "public_sha256": "8d78a2cddbcb197d790da1fd31d0478de2b4bae03f7ab949919dce79c3887b89",
+      "source_bytes": 2315,
+      "public_bytes": 2226,
+      "transformed": true
+    },
+    {
+      "path": "human_review/human_review_rubric.md",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/human_review/human_review_rubric.md",
+      "source_sha256": "b042092e2bc96675131ee55abb48f2c7b88c63e91ccf51aed1d1d4abbe46e7a3",
+      "public_sha256": "28a5ee3f9c542548ef7656a8d411c58392a9fc1a236bddfccb8f61741cb49c6b",
+      "source_bytes": 2814,
+      "public_bytes": 2780,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/bioverge/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/bioverge/database_evaluation.json",
+      "source_sha256": "5d963b4d7dbfa22fb5142eec015eac5b7be49cc2135b531e3f44b14ce78241ad",
+      "public_sha256": "4b6eaf64845b7e8b13373407a80afe2b9444542f066ac6b722bdc48c996b7f24",
+      "source_bytes": 1661,
+      "public_bytes": 1610,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/bioverge/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/bioverge/llm_evaluation_calls.jsonl",
+      "source_sha256": "e76cfefe607378b234fa37cfcd8ec9bc24e54a716e286043dc60f8e91a41ffd6",
+      "public_sha256": "116e7a0d846721ee5ba87e8a3a1c6d233a60860a05b390aaf61b80291796d1f0",
+      "source_bytes": 75065,
+      "public_bytes": 25053,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/bioverge/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/bioverge/llm_evaluation_manifest.json",
+      "source_sha256": "ddf1ace9f8b4bd4d3e634d98cab022aba779ee7321db2e2df0692b38b44c05e5",
+      "public_sha256": "feed9d62799b7aac8b12faa99d51a9275abe9b8d3f4a731cfb2c27791095bc7b",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/bioverge/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/bioverge/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/bioverge/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/bioverge/llm_evaluation_summary.json",
+      "source_sha256": "00dff0086797a796166701a5473f2496c8c59d4f9a9867cb20910aa6f59bb07e",
+      "public_sha256": "950fb9e8a063793e45001b5f6c8c47fd5876ef223a4a9e2f2708299f53e91023",
+      "source_bytes": 4464,
+      "public_bytes": 4334,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/bioverge/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/bioverge/llm_judgments.jsonl",
+      "source_sha256": "b5a573b7c76803653ce24e3ea076251210a26ad0d4a5c0b01e81e2aecc7dc944",
+      "public_sha256": "db7cb07b10ae488ca234b47b8c3ed9fe63c633c8817527f1efcef2cf427b9124",
+      "source_bytes": 6974,
+      "public_bytes": 6782,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/co_scientist/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/co_scientist/database_evaluation.json",
+      "source_sha256": "bf003ef26e539dc09d8bcf754cf90311ecfb5c3d5a507db69dfb3079bde3f156",
+      "public_sha256": "4f8872782f9c70a65ad00e7ac4398d758db30ec9f0463114908752aef84b7a38",
+      "source_bytes": 2063,
+      "public_bytes": 1997,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/co_scientist/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/co_scientist/llm_evaluation_calls.jsonl",
+      "source_sha256": "7aa6d8cf6c23be94e0074afd4f9eeaea7586611bcb3b81e6a4930e131541f764",
+      "public_sha256": "31fffb3bdce6679c71fc69866c4c75145977e329888bc12ca540db6c8f6be8ac",
+      "source_bytes": 188103,
+      "public_bytes": 63062,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/co_scientist/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/co_scientist/llm_evaluation_manifest.json",
+      "source_sha256": "0e5bea2185bb22a28f3eb3feaaab78ca16527ddd0e934638827b42fcddd36e72",
+      "public_sha256": "82803380ccb132ab047a382492fcae4495dd69e2af0a19ec965b9eadb758fa3e",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/co_scientist/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/co_scientist/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/co_scientist/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/co_scientist/llm_evaluation_summary.json",
+      "source_sha256": "251d67605b83510dcfd559769bbb3319d9580593ee560a51f10245671ed3cc88",
+      "public_sha256": "c95e0b56e1ea4b9228371038ac6cc6a1ab98ab38397ed86561f1ae0f3abf8373",
+      "source_bytes": 4464,
+      "public_bytes": 4334,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/co_scientist/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/co_scientist/llm_judgments.jsonl",
+      "source_sha256": "fd94357f047c4c7de0db0f3a67ec1ec3627f09dfeb415f6e6b0737e22a3f50fa",
+      "public_sha256": "43f6f9dc49f02c5ef7b9d083b61602417fb7ddcf8cb7bd4c59c7cd96508605ce",
+      "source_bytes": 18094,
+      "public_bytes": 17601,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/cycleresearcher/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/cycleresearcher/database_evaluation.json",
+      "source_sha256": "a2a7b8e75f69be295c49f9c0d8555c3bc3b934feed2e5e0ae509a45f2c423710",
+      "public_sha256": "da9402ffd2480f5882d439b431de9d97fbfc791b28e63a17d6f7c40502522692",
+      "source_bytes": 2058,
+      "public_bytes": 1995,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/cycleresearcher/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/cycleresearcher/llm_evaluation_calls.jsonl",
+      "source_sha256": "17b8a1ca9bafd8678273dde3f4f1e409cce9f4ba6511c7fe154ad011dd40ffd7",
+      "public_sha256": "480f49eaee40ecae144b0b32c68208ff39a43c32e12575410ca9c7d664e4f37e",
+      "source_bytes": 113296,
+      "public_bytes": 38264,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/cycleresearcher/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/cycleresearcher/llm_evaluation_manifest.json",
+      "source_sha256": "35df37abf6250f24f598cd141973a525af6b479cbac721891239a5974e361080",
+      "public_sha256": "270474bda8919d29d72e00d73133fe3ce1e9db0c4d410e378b6fcf1f4bfce722",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/cycleresearcher/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/cycleresearcher/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/cycleresearcher/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/cycleresearcher/llm_evaluation_summary.json",
+      "source_sha256": "ab3627f34cfdaa35066ad344fc59e3184613f7e460c874a17ef3a6d5d804c674",
+      "public_sha256": "7eca32506359448e8131f510df2dc8b0a8f2bcb8cd2d027f7a5badcfc867d72e",
+      "source_bytes": 4463,
+      "public_bytes": 4333,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/cycleresearcher/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/cycleresearcher/llm_judgments.jsonl",
+      "source_sha256": "8bfe484b423c1b416cbeb1018c9787737ecc0ce6e7b8405f98e146c097aca111",
+      "public_sha256": "7d2abd128489325872a6afb4adc88b93b18e62bf93b40813daa50e184a193bb6",
+      "source_bytes": 11140,
+      "public_bytes": 10847,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/direct/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/direct/database_evaluation.json",
+      "source_sha256": "ef52dad4a544774a6354bd6c6822f99783d95900f6ccaa69788f06ffe8e476da",
+      "public_sha256": "dcafe25c1e51e2b87753aece25b4a3b03a5b7bae4770e791dc6781add43e555a",
+      "source_bytes": 1684,
+      "public_bytes": 1638,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/direct/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/direct/llm_evaluation_calls.jsonl",
+      "source_sha256": "dd8e580d6cd84701ef3a94485e19de81df340a5e5a44435d173ffed97f4a9cda",
+      "public_sha256": "03f15366071c1071c0e7bc1dd57a9d33e68a7c6550342827f38fd67d28fbb6eb",
+      "source_bytes": 39017,
+      "public_bytes": 14000,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/direct/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/direct/llm_evaluation_manifest.json",
+      "source_sha256": "909b979e1893ef489a07f07367d3588370c25731b18d037551ad131dcb6deb5b",
+      "public_sha256": "8eb28e97d1209732652448b6f4c14ef202e8c82b49dc7007cc5b7e925ccad777",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/direct/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/direct/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/direct/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/direct/llm_evaluation_summary.json",
+      "source_sha256": "74106055b13c4f399da70446583c46f3d5e001ccc9c96a70bcf05105334c29a6",
+      "public_sha256": "07c8cf1b530711092d2dd5e24a367592c97b09990f2fe939f443a64e008305e5",
+      "source_bytes": 4460,
+      "public_bytes": 4330,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/direct/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/direct/llm_judgments.jsonl",
+      "source_sha256": "29435efa1795b49e204babc80081ef894092a99da16fc41b57f809ac86d6d0db",
+      "public_sha256": "6e6ad3580949b0569c3c31ee304b77a9f7eab2bc684b5c9cfce26371b15f3104",
+      "source_bytes": 4311,
+      "public_bytes": 4210,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/evodiverse/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/evodiverse/llm_evaluation_calls.jsonl",
+      "source_sha256": "655ea5bbe8d4bf32ec1542f86a38ddbc2b92190fc350815881f925a477fdc439",
+      "public_sha256": "42c53a3726c48ae3d191853dae63bbbb095e1b5619e656216416e58a7dcb8426",
+      "source_bytes": 414274,
+      "public_bytes": 139343,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/evodiverse/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/evodiverse/llm_evaluation_manifest.json",
+      "source_sha256": "ad161a111e2418eff9943b0394ca3c0c423bc56d38bf4187fd9e10312c00d772",
+      "public_sha256": "26f22d3cb0791741c172bf7201afe67cc5345f856f17df864d3a78204f5e0f41",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/evodiverse/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/evodiverse/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/evodiverse/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/evodiverse/llm_evaluation_summary.json",
+      "source_sha256": "ad901799861f14eaffb1c3a8741a702557b6171d394a53fc62c053d0af17621e",
+      "public_sha256": "5903381e2113fe3cefaf5557de084ad489e616ba4954edaa1416d7ef77b4b15d",
+      "source_bytes": 4543,
+      "public_bytes": 4413,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/evodiverse/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/evodiverse/llm_judgments.jsonl",
+      "source_sha256": "70ff71276a18eac7f52ff21eff39595d709901ddc58143c3b58a217ab30774ba",
+      "public_sha256": "d918198069d357be8300db780c8c609faec6d6165797ba4f7eb152e6782135b5",
+      "source_bytes": 36677,
+      "public_bytes": 35695,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/hypoevolve/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/hypoevolve/database_evaluation.json",
+      "source_sha256": "be5eb7923e2669f96501ff550ff191a52f5c2afaa448fa75d57144c951a0350e",
+      "public_sha256": "6a6d17f42a98e475e153aa562d704c71bf0a03a11ca5ef228b9387dc75e486e5",
+      "source_bytes": 2557,
+      "public_bytes": 2481,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/hypoevolve/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/hypoevolve/llm_evaluation_calls.jsonl",
+      "source_sha256": "096f9f8db48c5f5b9e629aa304dffc556164194de77546ab0030f439e6ac7e0e",
+      "public_sha256": "16d88c8a91163b4a550de5dfe8514e5d15e465a9bb649f7ca3395b4ab4574769",
+      "source_bytes": 266374,
+      "public_bytes": 91294,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/hypoevolve/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/hypoevolve/llm_evaluation_manifest.json",
+      "source_sha256": "0c2fc046aeff8d6313d2fdc921f514733582cb2d4ad024326d5ba38d60cf54f6",
+      "public_sha256": "5de27e198d94aaeed7a8235382453521bd2d1e30a3099ab029bbb857d64f3445",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/hypoevolve/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/hypoevolve/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/hypoevolve/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/hypoevolve/llm_evaluation_summary.json",
+      "source_sha256": "a26f9f3ad974b02f2579d73da2b115c5027c7e65e52936a870bf288cb7b92557",
+      "public_sha256": "e9922abd3142b7618391c0821251d9c9e3f447f186938e8759a68c657443857d",
+      "source_bytes": 4494,
+      "public_bytes": 4364,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/hypoevolve/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/hypoevolve/llm_judgments.jsonl",
+      "source_sha256": "3f6170e85080a2b3045dbd17c5c0c6711e16049e2ac9459be29b2825b3e21469",
+      "public_sha256": "800d955b7cc145ef9c7bff3a2fb4ec1ec9d831e5e9b0545eaa0ba4ef61714450",
+      "source_bytes": 26081,
+      "public_bytes": 25394,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/moose_chem/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/moose_chem/database_evaluation.json",
+      "source_sha256": "1a49d0e975134a571b930d3c939281805fb3b8752526752bc4d48419ad2575b3",
+      "public_sha256": "4b544984ebc8de5efdd74f1c3a3401a721d437f9fd496e4b0e8ecd1908708a17",
+      "source_bytes": 4888,
+      "public_bytes": 4737,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/moose_chem/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/moose_chem/llm_evaluation_calls.jsonl",
+      "source_sha256": "c580c9f9bae8ba1b8e0575cd45fbfbffc24c643afb04c67a68ee91dd278a6718",
+      "public_sha256": "27b66c700be6990ed960dacb4d27bfa08593b9b7b1105c84d21296fffe9ab028",
+      "source_bytes": 850837,
+      "public_bytes": 300504,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/moose_chem/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/moose_chem/llm_evaluation_manifest.json",
+      "source_sha256": "5efaf920b0374139d9fe9d0268e3d4bbded5444f47b09aeee7bebb262b40116c",
+      "public_sha256": "69abf1d05e08628430d885d8051299881fa50c0c21cff2a3243647b5371d4329",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/moose_chem/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/moose_chem/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/moose_chem/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/moose_chem/llm_evaluation_summary.json",
+      "source_sha256": "abea4a2df0d5d6031ba6d656d2d3aac8300379aa09e52f4d8664ecc7584fea9c",
+      "public_sha256": "91dc4db80deb12f7c9e32b28011cef691a983d6b2f3341cb3d18da8b3548706c",
+      "source_bytes": 4506,
+      "public_bytes": 4376,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C003/moose_chem/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C003/moose_chem/llm_judgments.jsonl",
+      "source_sha256": "92e5299d0f4031d95078ea6eed8dfe58a9e807fa9fb3aebd310c6302bee5ff50",
+      "public_sha256": "941b663af6c680b1c769966d7e286c24915b128e5d563b3ed46c52f99a8c12a6",
+      "source_bytes": 83750,
+      "public_bytes": 81594,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/bioverge/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/bioverge/database_evaluation.json",
+      "source_sha256": "467cc89640124c2f8f845f656921bc1472ac8da38b7749ca47ea2a5400298883",
+      "public_sha256": "61301aef11cf055b9479d9fe026dfdabe9d871631c41f420e6ad87542e0cd0ef",
+      "source_bytes": 1839,
+      "public_bytes": 1788,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/bioverge/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/bioverge/llm_evaluation_calls.jsonl",
+      "source_sha256": "d023774ac0092c3d901a603099dfe975de04936d6b58ad6b2b72328a024dc4d8",
+      "public_sha256": "25c355f0a9b620689aea4dc0341ef76bc88f7c1b32918558ba9ddf3aa187a753",
+      "source_bytes": 81257,
+      "public_bytes": 25998,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/bioverge/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/bioverge/llm_evaluation_manifest.json",
+      "source_sha256": "8dee3caae445e17e08093c83a1ed6527741ae8bf66fb77af5317a965efd266d9",
+      "public_sha256": "af6ffb8ae84fe9a414064205bf966b77bb3f49ea0c1074a139c8f3c6f6dfb249",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/bioverge/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/bioverge/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/bioverge/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/bioverge/llm_evaluation_summary.json",
+      "source_sha256": "e4fa23e6ecc2ef5c3b8d09716972892ec2a1322df6b45f9af17d40abed21e1ca",
+      "public_sha256": "7cd5b9631a085cd32734dd849d49eb0695072f75764ece68c7e3eeab53892f86",
+      "source_bytes": 4463,
+      "public_bytes": 4333,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/bioverge/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/bioverge/llm_judgments.jsonl",
+      "source_sha256": "6e827533adbd6ac6ebe43e43566d2f8b845926294d1275d4c9b5372a4c09d570",
+      "public_sha256": "91fc81aa98ddc9dc085fdc8aaa2de64972d71c7a4d7b455375fa8f1780dc2158",
+      "source_bytes": 6974,
+      "public_bytes": 6783,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/co_scientist/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/co_scientist/database_evaluation.json",
+      "source_sha256": "162283b915d9d4bce9cf7f259ccaa131e01e10afe405038f6340829b9716fe2c",
+      "public_sha256": "96bd97f0051d9684e9d6aa23c9e8583166727fa06c7e6da7d830bc309ed16447",
+      "source_bytes": 2317,
+      "public_bytes": 2251,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/co_scientist/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/co_scientist/llm_evaluation_calls.jsonl",
+      "source_sha256": "29c930f9ec7303e0d932747bdbcefb572d7ef53a1ed8f109c0f287ed17ac1173",
+      "public_sha256": "fd4d0600439f5bb29307b5c1d39e5668a1833afa800c8cda3c704402641a81d1",
+      "source_bytes": 202242,
+      "public_bytes": 64084,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/co_scientist/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/co_scientist/llm_evaluation_manifest.json",
+      "source_sha256": "8c51f17b25878aa53abe41a6ba87b3021ae7a9ae6af921dda2e71a846b80f162",
+      "public_sha256": "05fce85be6356dbb786432b24065ae00391bb5284bf967e5a10f56dd57661132",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/co_scientist/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/co_scientist/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/co_scientist/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/co_scientist/llm_evaluation_summary.json",
+      "source_sha256": "c412d1870cee15cd9b4d6df6b1fbb62f46812cdb08a3ab8e106efd24cede3dd1",
+      "public_sha256": "e8a5d49bf9c3f1b2af9abf6cbcaa3ac049d152b67bb4951611afa95c9e1b5562",
+      "source_bytes": 4464,
+      "public_bytes": 4334,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/co_scientist/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/co_scientist/llm_judgments.jsonl",
+      "source_sha256": "67813a9cb0b932727e2ab2657b702d3bcf5ad2073edeed5de88502da7f26dba8",
+      "public_sha256": "5295cacdf730f9936e69786a4c142920d0f6c7db780fb8df2380d8a8db11ec50",
+      "source_bytes": 18012,
+      "public_bytes": 17523,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/direct/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/direct/database_evaluation.json",
+      "source_sha256": "5f8b52c6d6e57963f64398b518e6b31b1a9983127002da2520820debfa0dfa15",
+      "public_sha256": "f834915dd92d866cd41b314b8c44efdc568abe1dec0bfda230845c38ba921eba",
+      "source_bytes": 1674,
+      "public_bytes": 1628,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/direct/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/direct/llm_evaluation_calls.jsonl",
+      "source_sha256": "a1a2cd39391cebcecb446d4a0ac3b6ef0c122f73a43e341d54109d0ed35971b8",
+      "public_sha256": "40b6bfe43ab886790f9b052ecf34f07567a7530a55b94980404d87b5d5dc61c7",
+      "source_bytes": 40772,
+      "public_bytes": 13137,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/direct/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/direct/llm_evaluation_manifest.json",
+      "source_sha256": "aeeb179232566f803de540ce1850248b8e82497ce130754e73367f6b0bbd3bb3",
+      "public_sha256": "1d1019b5770e943e81a922f7b47c98aa67a8085649faec16aba1951cc8bbb6fc",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/direct/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/direct/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/direct/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/direct/llm_evaluation_summary.json",
+      "source_sha256": "10c7cf5a566147ba62e30a3f8668acadbbea2f9ad66fcee5c063d33ed392487c",
+      "public_sha256": "d788ec227a7a5f1faea2a3bd3bc9e55457e6ccb9d47dae2d1a83138ece8d4f20",
+      "source_bytes": 4462,
+      "public_bytes": 4332,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/direct/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/direct/llm_judgments.jsonl",
+      "source_sha256": "76854e085397aca957c405f84a08f824d343c569c0613da71cd25237cdfdeb79",
+      "public_sha256": "4d5f003ee6d5609fdd029e27f96c40d00935850c9c16d20e0ecc20760598d19a",
+      "source_bytes": 3769,
+      "public_bytes": 3668,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/evodiverse/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/evodiverse/database_evaluation.json",
+      "source_sha256": "707586004211dfd208312053156571c245656770cd59ced88cc67e70d88b5459",
+      "public_sha256": "1c04e89b14baf392ec97d091673d21d64ee7875f75f230ee9cb12e33d0be3901",
+      "source_bytes": 3300,
+      "public_bytes": 3204,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/evodiverse/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/evodiverse/llm_evaluation_calls.jsonl",
+      "source_sha256": "40bf35f4d8b2ff382d54069bde7ef8f268f38af6b3bdaf837c19674ae6997e86",
+      "public_sha256": "82d71bffa772bbae9a32cf5b48794abe7a8078c9528b6d69b698e59b5256c55f",
+      "source_bytes": 450750,
+      "public_bytes": 146759,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/evodiverse/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/evodiverse/llm_evaluation_manifest.json",
+      "source_sha256": "68d3c148fe03dac9013ac960348f08f78bf0b917b34dbc45fa53d217ea791ca3",
+      "public_sha256": "81d37deae829c1750ddc52cdab150a0b0cc1c48ca5aa222535fa928610a4d636",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/evodiverse/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/evodiverse/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/evodiverse/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/evodiverse/llm_evaluation_summary.json",
+      "source_sha256": "c36c08f1b518a3c93e742ecf1a5b8badc4aa7e3cb951c04ffd86f1e4890321c0",
+      "public_sha256": "3ef2ff885911e7f5b0f519a94300f6849c4841f45a4c733a6bc0da5e77a3be45",
+      "source_bytes": 4504,
+      "public_bytes": 4374,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/evodiverse/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/evodiverse/llm_judgments.jsonl",
+      "source_sha256": "5532225843cb6ac2e69ac9235fe13e4165c2193340450a2072509142458fec46",
+      "public_sha256": "5ebd0f6e7bb48ea92443fb94bab8db9f14f8236049b21704b95571dd286ec5a4",
+      "source_bytes": 41126,
+      "public_bytes": 40041,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/generate_rank/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/generate_rank/database_evaluation.json",
+      "source_sha256": "ae9a918257afd3e43ead7422a5541cd36c9e4e35e99c84174c01c6808511f995",
+      "public_sha256": "41f8629c7a1764602ed529ebb78ea88e43177368474fb27195493222a7f86585",
+      "source_bytes": 2204,
+      "public_bytes": 2141,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/generate_rank/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/generate_rank/llm_evaluation_calls.jsonl",
+      "source_sha256": "afafee491b62bf1e34614e86bb3c28ddc16078fe45b3ec0141a8f838b561f4df",
+      "public_sha256": "4d979d0b9be9ac9bfa0fb49dbe9366dda878fe711760e93e1fea4e2e28848b8e",
+      "source_bytes": 121426,
+      "public_bytes": 38534,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/generate_rank/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/generate_rank/llm_evaluation_manifest.json",
+      "source_sha256": "69642f569fb2230dfc9d6f728ea222de7ed6ff3d664973d70cb2f3b413db0924",
+      "public_sha256": "16656313ba6fd2b850466c708db1cba1c87dc63a226bbd319fdcd8d328612c42",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/generate_rank/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/generate_rank/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/generate_rank/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/generate_rank/llm_evaluation_summary.json",
+      "source_sha256": "e6e58ec91c7e9a53b374746405d177d5a7a59b0d7982f5c996ca2677c7de9bfb",
+      "public_sha256": "0156ca9abf05cc38a9d7a16c62f37b0f22a3ce104ceb5852c7621aa5e0221506",
+      "source_bytes": 4484,
+      "public_bytes": 4354,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/generate_rank/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/generate_rank/llm_judgments.jsonl",
+      "source_sha256": "16cc23722f8d4efd2da55406afb9534ad421033e39445902a6acaaeb23940705",
+      "public_sha256": "5c24d565686405a436f0f7b803b72e94caf1e475410613743f07e63ae0e10068",
+      "source_bytes": 10815,
+      "public_bytes": 10523,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/hypoevolve/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/hypoevolve/database_evaluation.json",
+      "source_sha256": "3eb7a11f90459d45bf948c010aa017d762ee8b54a0fcb88c7ffd8727628d049c",
+      "public_sha256": "25b6afc38adab25e31563316b67165717afe5d1f9d0dd7d8f09faadacbf632dd",
+      "source_bytes": 2665,
+      "public_bytes": 2589,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/hypoevolve/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/hypoevolve/llm_evaluation_calls.jsonl",
+      "source_sha256": "bb0d17e510d2defa3cb753978c82f5cf60783966a68c2cbb03e36dedb09aef54",
+      "public_sha256": "0b0cafacb9d3a186ebbb2ecba6f00345f4dfbbe2cde38655818910c047d81a65",
+      "source_bytes": 286370,
+      "public_bytes": 92927,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/hypoevolve/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/hypoevolve/llm_evaluation_manifest.json",
+      "source_sha256": "9726a210c50303c932f4464bbd0a9491f68986924b603d1381f78b4c193c3de1",
+      "public_sha256": "579983c7df0992647ce0175394ae4f5e0878e73c83d86423f5d9f5df5b44ff7b",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/hypoevolve/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/hypoevolve/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/hypoevolve/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/hypoevolve/llm_evaluation_summary.json",
+      "source_sha256": "4bd73cf36223e60e7ee0787372c0072dd9f2d747903dc9f326112b297711c518",
+      "public_sha256": "1d588848d83f5bf86b7f70001fc7af3d568ab4f8a1a4c87fb5567332e5efad67",
+      "source_bytes": 4494,
+      "public_bytes": 4364,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation/C020/hypoevolve/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation/C020/hypoevolve/llm_judgments.jsonl",
+      "source_sha256": "14475a191270d918dde990036c9cc9bf66189a4a80754977be85c4b6a811b2b6",
+      "public_sha256": "2a9ba709b8a8a4ac83d2d18eb8ef98f3fad6d1d0fd151226ccfade833ad6e584",
+      "source_bytes": 26680,
+      "public_bytes": 25992,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation_recovery/C003/evodiverse/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation_recovery/C003/evodiverse/database_evaluation.json",
+      "source_sha256": "e7b9657d3a7ca22c47c8477e5061373670d031925104ebf85fc2d0c7d5c630d7",
+      "public_sha256": "386a741085df2d4eb838239550457a1c1015e5d01e50b693ba21347d3ab2533d",
+      "source_bytes": 3337,
+      "public_bytes": 3236,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation_recovery/C003/evodiverse/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation_recovery/C003/evodiverse/llm_evaluation_calls.jsonl",
+      "source_sha256": "61745add32c017ddc2b51a536bdb0b00e26e03aaf94ed3931846845e363909d8",
+      "public_sha256": "c660c5ac3534393c7dcee32800853e7d19d22b6619af0d398b3798de997d9b73",
+      "source_bytes": 489371,
+      "public_bytes": 164432,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation_recovery/C003/evodiverse/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation_recovery/C003/evodiverse/llm_evaluation_manifest.json",
+      "source_sha256": "ad161a111e2418eff9943b0394ca3c0c423bc56d38bf4187fd9e10312c00d772",
+      "public_sha256": "26f22d3cb0791741c172bf7201afe67cc5345f856f17df864d3a78204f5e0f41",
+      "source_bytes": 2040,
+      "public_bytes": 2001,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation_recovery/C003/evodiverse/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation_recovery/C003/evodiverse/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation_recovery/C003/evodiverse/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation_recovery/C003/evodiverse/llm_evaluation_summary.json",
+      "source_sha256": "8d763e6f408062906cda59df590092c83e06f5ffd8d61ceade951de1ec512935",
+      "public_sha256": "9a733e02333338ab0cb48fac8cec35cd4856ff522bca7e4eb390c9db02a0c74d",
+      "source_bytes": 4503,
+      "public_bytes": 4373,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation_recovery/C003/evodiverse/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation_recovery/C003/evodiverse/llm_judgments.jsonl",
+      "source_sha256": "d6ce582f0478170a677b88683967c7fe396735c9346345307cfca54768c7f961",
+      "public_sha256": "beeee397b12f54e0fdf0059b0dcab3a133d96e1ac21fa0abf14ab7c5ed7b10d9",
+      "source_bytes": 43777,
+      "public_bytes": 42617,
+      "transformed": true
+    },
+    {
+      "path": "legacy_evaluation_recovery/C003/evodiverse/recovery.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/legacy_evaluation_recovery/C003/evodiverse/recovery.json",
+      "source_sha256": "e453976a634f665a68f13cdaf0e224e74bafa0b25c3f4a49b4a0aeac55866585",
+      "public_sha256": "0116d8a5b7ad44283175f4a2caf16b57e9d1c64f86afbab54c08a7e0b49dd1b6",
+      "source_bytes": 644,
+      "public_bytes": 576,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/candidates.jsonl",
+      "source_sha256": "ae45e6513c66a34d8a2211813ba3ba7b104092897fbba2f0f8840fa55bd3ee96",
+      "public_sha256": "291c07f0f6deeb43e3e623a07e838cdfe2d19523d40e75611c1d1d372638e575",
+      "source_bytes": 4430,
+      "public_bytes": 4374,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/database_evaluation.json",
+      "source_sha256": "b63c36736f552ca641187db8f76ad31d7e21446cdefedc5a65561c1abe40ac69",
+      "public_sha256": "fb6036f3e157abda693af3fdcd500e45369497c345604e8fa136adfd4c06f04f",
+      "source_bytes": 1681,
+      "public_bytes": 1635,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/events.jsonl",
+      "source_sha256": "650b66a420ff2664aee68fe5081dd05df946a1d981478a3ca8ad96c2a248f520",
+      "public_sha256": "43606c2633dfc94e8fe6fd1d0c9236ae00a4d8b5a49c4c7b7c1efaa4fb8f253a",
+      "source_bytes": 89599,
+      "public_bytes": 39525,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/inputs.json",
+      "source_sha256": "fec2e5a4ca3f994e6a5a793056eb92182e62dde0f952f4d47cdae903308a37c1",
+      "public_sha256": "accf36c0c2c7dfba23f4f941882e0b060661b1e1090a623a5b8e4361a2cbd0cf",
+      "source_bytes": 42507,
+      "public_bytes": 17602,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/llm_evaluation_calls.jsonl",
+      "source_sha256": "559f9cd3acc33d4bc22028258b95172898fea813cc6b6f0ab927b6bfdc5575a3",
+      "public_sha256": "0cd989012a17c007e197a05cccdaaafacb2090872b08cf1d2058bb9191160a76",
+      "source_bytes": 37972,
+      "public_bytes": 12962,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/llm_evaluation_manifest.json",
+      "source_sha256": "e6883841c78168f8dca7d2ce09a0d6989efdd78265fae10ee1db370deb7335bf",
+      "public_sha256": "c26de9c105913a573ea87475c8a35d027f647a9d2f95b8402b6957351ff329ec",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/llm_evaluation_summary.json",
+      "source_sha256": "71dcbaed54f1c2e2dd1d342ddeaedfb948d5258a1cad2b218c6668837b5f4e81",
+      "public_sha256": "9d4c4088d44c3ff866f92c3d6adece1ecdcfedd425043b0ae419e2e5fb6b7a53",
+      "source_bytes": 4460,
+      "public_bytes": 4330,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/llm_judgments.jsonl",
+      "source_sha256": "621f47bd0fa91f0d00562af1556b3ec17d0ce3fa4960556ffb6a75802993d395",
+      "public_sha256": "528e114337bf064a569e2db9fbfb7863df7323d7f95f8e6cbef3d221e23ad309",
+      "source_bytes": 3266,
+      "public_bytes": 3171,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/result.json",
+      "source_sha256": "9023497a16dbe041c34640d2ddc00040fcff72e59205f7a3a0c17ab50a7116a0",
+      "public_sha256": "aadb1d585b5db31cd50afadc64da2072db060161819321cd69e10b505679a1d2",
+      "source_bytes": 21191,
+      "public_bytes": 20763,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/bioverge/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/bioverge/selection.json",
+      "source_sha256": "92c0fe1aa9f92842c48c36b79d83c37011c50a61eee9233625e76344f9b5e66d",
+      "public_sha256": "b844945512ff43d52136bce22e66403956565fa0b9bf1f84fa00af5f2b05e4f1",
+      "source_bytes": 5299,
+      "public_bytes": 5246,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/candidates.jsonl",
+      "source_sha256": "94329352281899a1eaefc2488414481fc86c08f870b490acada5662723642b6c",
+      "public_sha256": "219c9ef0af41a088d88bb6350e31d49426dbec15e4f0ee19fb5daa4803d81a47",
+      "source_bytes": 39328,
+      "public_bytes": 38871,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/database_evaluation.json",
+      "source_sha256": "4ba51423cb94220e021cde2cc4d21e9bfd4650e06d83276c81e1604a48af7abf",
+      "public_sha256": "920bed6506ebd465578d5952d2ffcac8e0b6df4dda0444375e29e78dd2f8e022",
+      "source_bytes": 2623,
+      "public_bytes": 2547,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/events.jsonl",
+      "source_sha256": "cb6b8d1a1251af1ae4cce3c85121b922a810ce60f7ea1919193ecf0d71773de9",
+      "public_sha256": "515568f10ea149500700f1a47944137722aeca607a18fe30ae32815e034b6a1c",
+      "source_bytes": 1275117,
+      "public_bytes": 696476,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/inputs.json",
+      "source_sha256": "3e76723e94f132a02945085e7329b350b09a3ae3fae501fec4bb46c8a40f8093",
+      "public_sha256": "3d67cf9d74e80650fdf26d9f2f53f9bee8e9d5affc3654c9af03ba9c3bac331c",
+      "source_bytes": 42719,
+      "public_bytes": 17804,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/llm_evaluation_calls.jsonl",
+      "source_sha256": "4fc87498fa0f4966c2d179b715e8c4552ad733a5711ace16b4a502cce9e2722f",
+      "public_sha256": "a4128058b93101c0fe0ace42fc578b32161a7eb7366654d143ccb729a6cee588",
+      "source_bytes": 275294,
+      "public_bytes": 100140,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/llm_evaluation_manifest.json",
+      "source_sha256": "40388a59471ca2058b7061bd61e5e1c526d11f7cb0c7196bf5398cc0dac08bf9",
+      "public_sha256": "f18449e8fa3e35e29ac5fd2f135a8a2f9d5d6fa9a07f1a4c003c29510ead6166",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/llm_evaluation_summary.json",
+      "source_sha256": "301b8c552c331f2e2468fee043c94c3bf9dee59111fcdffdaa5b591bf46f69f1",
+      "public_sha256": "bc311a61ab58c2e5072432a48274f296a56c461e4e94ff5086abab5f5223aa09",
+      "source_bytes": 4497,
+      "public_bytes": 4367,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/llm_judgments.jsonl",
+      "source_sha256": "48b5380ac754de8ce62ea0bf589c56a39870d726c44db5c008e642bad26878f1",
+      "public_sha256": "591f70c03e6a6f7e758abbd1a8e2ec1ec150109bb710129109c6fb8eec3100eb",
+      "source_bytes": 26249,
+      "public_bytes": 25539,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/result.json",
+      "source_sha256": "12964d8a8cff638e1fc2a4a95d2f294f412e590107a63a5098381ee615c1239d",
+      "public_sha256": "fc01aec6946217c83b2ef7716e28409b75cf2dd2ef4ac958c324021f24437088",
+      "source_bytes": 153614,
+      "public_bytes": 149889,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/evodiverse/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/evodiverse/selection.json",
+      "source_sha256": "84bab79c06aeae952d2ed0c9f719c3db23605eaf8449193f0944876290acdada",
+      "public_sha256": "be6f97ae561d4901f63f2e94046cc0d83acce2e5c7af880bb3db9dc577e0d98b",
+      "source_bytes": 5886,
+      "public_bytes": 5830,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/candidates.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/candidates.jsonl",
+      "source_sha256": "efb417808888e04233057ba678bbc126aad53fbcf337107cec64f14604d37e5d",
+      "public_sha256": "1d67795d16927bdb7b0bcfb12ea01003189162695eeef51449af992145e53789",
+      "source_bytes": 39140,
+      "public_bytes": 38652,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/database_evaluation.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/database_evaluation.json",
+      "source_sha256": "30818e4543186a288fcc4051d8351858c56a5b758d22d61259a1d9037a03cc93",
+      "public_sha256": "41b4ae97460cd9c63b4b1b43c2cad4f19acedce9dc2243982a96cc31f850da9b",
+      "source_bytes": 2646,
+      "public_bytes": 2570,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/events.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/events.jsonl",
+      "source_sha256": "5d103b7c36fad31dd08ee02f4e04f2064a9874bf810b8bec85598c8bc835a9f0",
+      "public_sha256": "8a4793819b553a0b13a60954ba0a2344d30d75232e1111b0f96c75e82b14eab3",
+      "source_bytes": 1473683,
+      "public_bytes": 721228,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/inputs.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/inputs.json",
+      "source_sha256": "bdcce4bb8fcf295196140eceb929a3b70a510bfc9042f7a300d6628fa90bb0f2",
+      "public_sha256": "df86a68ae769e7429a1b57df92c18f1b42645808e77bc4baf23f29a853e88d8a",
+      "source_bytes": 43126,
+      "public_bytes": 18204,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/llm_evaluation_calls.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/llm_evaluation_calls.jsonl",
+      "source_sha256": "b9c6d45766cf6f948c5cfef616815d349cb7a7bfd0863049ad7fac7963bd41f2",
+      "public_sha256": "9b546b66e73ab7e62b1aa888e8d9fcda50b4217a79d8d72dc16a4829bd46e89f",
+      "source_bytes": 278449,
+      "public_bytes": 103271,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/llm_evaluation_manifest.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/llm_evaluation_manifest.json",
+      "source_sha256": "4067e8ad1f34017486afc2da5e868e76260b919e38a2ebe12ef309b15397a7b3",
+      "public_sha256": "51fb43eb3eb6b0e052039b0a393dd7bf7823ea10b80d2a3fd3dd632105513ba2",
+      "source_bytes": 2041,
+      "public_bytes": 2002,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/llm_evaluation_prompt.txt",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/llm_evaluation_prompt.txt",
+      "source_sha256": "118f32255d2ffcade2c6daf43b240102cf9b379ece5f16c16681bd0c8cfdd5a3",
+      "public_sha256": "41fb0b13a54ca74090a70742d8041e444784538377ba981841941fa785c71d60",
+      "source_bytes": 4036,
+      "public_bytes": 4003,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/llm_evaluation_summary.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/llm_evaluation_summary.json",
+      "source_sha256": "bea39ff90424806789a97ece500fa25e0034d06a6a75ca71c434e090950e84c4",
+      "public_sha256": "60ef5932659f15c2ed92666c43bf70812c552cee428c6d64e6f300df17105914",
+      "source_bytes": 4467,
+      "public_bytes": 4337,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/llm_judgments.jsonl",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/llm_judgments.jsonl",
+      "source_sha256": "037652cd9a822a3f0878e4a41fdece21d02b3fa2118ac511c323a8b2484d1f26",
+      "public_sha256": "3ad9db8e2a5cc4b01c5376cc950a5caeeacd32257cfcbbb8b059e5b783643e99",
+      "source_bytes": 29563,
+      "public_bytes": 28843,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/result.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/result.json",
+      "source_sha256": "ef982007b3c7f4eac3f4fb7718d4a927f50a8c2ddfe3a25c2b35499ee40c8525",
+      "public_sha256": "be84fa0e3fadfebd7ac326f61a601d715e3e2b0b43d6bfd594a76df94feb73f5",
+      "source_bytes": 145579,
+      "public_bytes": 141407,
+      "transformed": true
+    },
+    {
+      "path": "recovery/C003/hypoevolve/selection.json",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/recovery/C003/hypoevolve/selection.json",
+      "source_sha256": "75cd7e638131e5e9349b791138a5073f1d3701adcd58926b5ea46c4617a380e0",
+      "public_sha256": "e12227f7679db134fa31132b2370f37bfdc8931f8404f3af2531590f06007dfe",
+      "source_bytes": 7675,
+      "public_bytes": 7597,
+      "transformed": true
+    },
+    {
+      "path": "reports/candidate_lineage.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/candidate_lineage.mmd",
+      "source_sha256": "9d48db503f44e3067754c52c5a8e6c16e5657621e023c967e597aef0f34c2dff",
+      "public_sha256": "76e504a363c216e25b0c35086bb3d04112f822583aefa91fa3bedf2d1772c1d7",
+      "source_bytes": 10480,
+      "public_bytes": 10121,
+      "transformed": true
+    },
+    {
+      "path": "reports/case_dashboard.html",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/case_dashboard.html",
+      "source_sha256": "eb146b091ea6be9b7422b8719cc60ee898e90403b7da596e917d8c593f9aabf9",
+      "public_sha256": "358548b4f39b6dc1d0d0ec5ccc34ee9287c2179594f0e10e12d41bba64a473ea",
+      "source_bytes": 2144445,
+      "public_bytes": 1345423,
+      "transformed": true
+    },
+    {
+      "path": "reports/case_study.md",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/case_study.md",
+      "source_sha256": "2e436bc4ca1be42cedbc76a66bb8e7ddd3a8041e59a6990f5f10add1ea7c98e4",
+      "public_sha256": "46fc054a7582aedd38cce3621fde7218c20c3bab77d41060c3c906fec6abf74e",
+      "source_bytes": 312788,
+      "public_bytes": 311280,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_bioverge.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_bioverge.mmd",
+      "source_sha256": "423038682cf9697bdd0c8a216e602cefd962b8282647c64719cc092ab96c6d0c",
+      "public_sha256": "3cc338d1f7416eb4cbbf0782d292fefea2b78b86199e06f1f07bb8dc2ca0dc9b",
+      "source_bytes": 156,
+      "public_bytes": 152,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_co_scientist.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_co_scientist.mmd",
+      "source_sha256": "ff11a2035177f3301400424118972e9b89af397402944ad9e31ad48a3a4eff46",
+      "public_sha256": "25a279c8c13132d2ebec153a9d8add45f2ead9739f2788c27e44735d6a1c67a2",
+      "source_bytes": 231,
+      "public_bytes": 223,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_cycleresearcher.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_cycleresearcher.mmd",
+      "source_sha256": "28beef990a487ca9b6467fe1e672a59eb4aa7d7db86bd4632eae1a78bf700128",
+      "public_sha256": "21842d9d77a4a6d8b19f7d012f5abc6c78a187df671b223b9e90da85d0531e60",
+      "source_bytes": 143,
+      "public_bytes": 139,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_direct.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_direct.mmd",
+      "source_sha256": "844412c52ba7538e8ac0fbbdc61e26686b736e519b754e44fd503f1699516445",
+      "public_sha256": "04cce43759f4b2161a8ef023efa66ac5bfc43b898bba4bde514f581273dd2f57",
+      "source_bytes": 95,
+      "public_bytes": 93,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_evodiverse.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_evodiverse.mmd",
+      "source_sha256": "c1a74b36fc9e9c4443b05f0e30eeb46d94fcaeb016a990f50cb316ab577294e5",
+      "public_sha256": "78ef06ad039ccf8b3aa621662ea27065de17a5c44e33136831bdfe6903608295",
+      "source_bytes": 599,
+      "public_bytes": 572,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_generate_rank.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_generate_rank.mmd",
+      "source_sha256": "98156b8261ec5175347d67953ddd025bd84d0061123b943f20b858700757a58c",
+      "public_sha256": "a20a136b01e9ca7adedd2e55748ecef97d3ed7d2480d99601441124e4b9d4c80",
+      "source_bytes": 60,
+      "public_bytes": 58,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_hypoevolve.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_hypoevolve.mmd",
+      "source_sha256": "253de046a9e4f7df747adb11e8164ada0df9a4fe6b8ff90e731b1eaae2e60007",
+      "public_sha256": "5a1755d1ad8625bb0d3a47679c1683d3fc1d42b53a9a19a911ba79bcdffb05d1",
+      "source_bytes": 378,
+      "public_bytes": 363,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_moose_chem.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_moose_chem.mmd",
+      "source_sha256": "7e863a9d19859eb4fe3118cee744cc368c727c30e6ebf15e60b183eca9fc9985",
+      "public_sha256": "35c2a0e57ed4f4a3073a7dbd9f14390034b56b259488a7da53b3a9ab6a862e27",
+      "source_bytes": 1364,
+      "public_bytes": 1310,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C003_tree_of_thoughts.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C003_tree_of_thoughts.mmd",
+      "source_sha256": "68eb15b4309f3bb8552653980c819cefc16b1e3bd074987498abf09fb38382f2",
+      "public_sha256": "75344c3d5d7eeee0e4a4309bc451b209a1a8ee9e996872fedb79d6618be54b4d",
+      "source_bytes": 45,
+      "public_bytes": 44,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_bioverge.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_bioverge.mmd",
+      "source_sha256": "423038682cf9697bdd0c8a216e602cefd962b8282647c64719cc092ab96c6d0c",
+      "public_sha256": "3cc338d1f7416eb4cbbf0782d292fefea2b78b86199e06f1f07bb8dc2ca0dc9b",
+      "source_bytes": 156,
+      "public_bytes": 152,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_co_scientist.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_co_scientist.mmd",
+      "source_sha256": "c7adf9c753fe652080d9a3cd440f14126b269d986338792c95382a33f0e6a3bc",
+      "public_sha256": "5a48c82ce847244bf1ed7d3440b4ca4c4339c6f92b7d6980a4cc3bb94aed7348",
+      "source_bytes": 231,
+      "public_bytes": 223,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_cycleresearcher.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_cycleresearcher.mmd",
+      "source_sha256": "00c5e221e6409dbcba688c6cf813d85f1f0023d850d971541fa2d302acb71ee6",
+      "public_sha256": "20ffb2a24897e83bc791b76f7d9514bb85d1b1afffa8bdb65201496b3b8a184d",
+      "source_bytes": 36,
+      "public_bytes": 35,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_direct.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_direct.mmd",
+      "source_sha256": "844412c52ba7538e8ac0fbbdc61e26686b736e519b754e44fd503f1699516445",
+      "public_sha256": "04cce43759f4b2161a8ef023efa66ac5bfc43b898bba4bde514f581273dd2f57",
+      "source_bytes": 95,
+      "public_bytes": 93,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_evodiverse.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_evodiverse.mmd",
+      "source_sha256": "526fa25e1437fe0824b1ca8f55f329a0eb98065d66ff846b4a23303b9e25b584",
+      "public_sha256": "fa004383ab01ec96d37ace3a4a0be0d6eb52bdbf8af022486fd6418020763b3f",
+      "source_bytes": 571,
+      "public_bytes": 545,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_generate_rank.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_generate_rank.mmd",
+      "source_sha256": "90c9e1be9aef268ab83a0211eecdb3b2628ef6eba9d2ceb65172234845b866fe",
+      "public_sha256": "6e3ac42c8e7a1237b1623ec222a8cd0c840e0fddab2f00826dc9ac1978720c2e",
+      "source_bytes": 143,
+      "public_bytes": 139,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_hypoevolve.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_hypoevolve.mmd",
+      "source_sha256": "01d038911cfe78873f32aa46103453d80708e1656bd580f58794488ab3aa0f35",
+      "public_sha256": "1df3c4272a7a988d0d4f689a840482690654d08da6d992f3119b70b891aa8b24",
+      "source_bytes": 378,
+      "public_bytes": 363,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_moose_chem.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_moose_chem.mmd",
+      "source_sha256": "09574084e64d694aeed2fe6c0f73c23e2982116ec4f1d313b21ab2eccffb5cba",
+      "public_sha256": "eb2d24ea09c343b1fce748eff00b45851a86777ba2824ac4e61ab0f724125c3f",
+      "source_bytes": 63,
+      "public_bytes": 62,
+      "transformed": true
+    },
+    {
+      "path": "reports/legacy_v1_gpt6luna_C020_tree_of_thoughts.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/legacy_v1_gpt6luna_C020_tree_of_thoughts.mmd",
+      "source_sha256": "68eb15b4309f3bb8552653980c819cefc16b1e3bd074987498abf09fb38382f2",
+      "public_sha256": "75344c3d5d7eeee0e4a4309bc451b209a1a8ee9e996872fedb79d6618be54b4d",
+      "source_bytes": 45,
+      "public_bytes": 44,
+      "transformed": true
+    },
+    {
+      "path": "reports/mechanism_quality.png",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/mechanism_quality.png",
+      "source_sha256": "fac89c8c8711f9534b12f0d375dd4444cff47098fd48ed6b8b99766be2969401",
+      "public_sha256": "fac89c8c8711f9534b12f0d375dd4444cff47098fd48ed6b8b99766be2969401",
+      "source_bytes": 180915,
+      "public_bytes": 180915,
+      "transformed": false
+    },
+    {
+      "path": "reports/mechanism_quality.svg",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/mechanism_quality.svg",
+      "source_sha256": "fe038a95590fc9785c35f4c5e9aee128fd6569710bdbf9e634d33b0aed012093",
+      "public_sha256": "01b3d3d41f0a10e4555e5082cf475423795704ec491fc770b1eaa8db94915862",
+      "source_bytes": 105295,
+      "public_bytes": 102367,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C003_bioverge.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C003_bioverge.mmd",
+      "source_sha256": "4e68589a5eb693ac182865f6c57cd8a7820e8af8d791e3efb7d8ac6fe95a7904",
+      "public_sha256": "dd3f28dd99b166bc19159a8a5ffcd42a892aadd9263beb1c1c5bea6cd58c1f86",
+      "source_bytes": 106,
+      "public_bytes": 104,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C003_direct.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C003_direct.mmd",
+      "source_sha256": "844412c52ba7538e8ac0fbbdc61e26686b736e519b754e44fd503f1699516445",
+      "public_sha256": "04cce43759f4b2161a8ef023efa66ac5bfc43b898bba4bde514f581273dd2f57",
+      "source_bytes": 95,
+      "public_bytes": 93,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C003_evodiverse.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C003_evodiverse.mmd",
+      "source_sha256": "c4e52580b3d79a76df6bf937394b36d2996008c96aa6d251cd3f7aabd00d6ecf",
+      "public_sha256": "8f98acc227865c785d857d763be044d740102ce3523665965575dd7ac4ada142",
+      "source_bytes": 326,
+      "public_bytes": 313,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C003_generate_rank.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C003_generate_rank.mmd",
+      "source_sha256": "90c9e1be9aef268ab83a0211eecdb3b2628ef6eba9d2ceb65172234845b866fe",
+      "public_sha256": "6e3ac42c8e7a1237b1623ec222a8cd0c840e0fddab2f00826dc9ac1978720c2e",
+      "source_bytes": 143,
+      "public_bytes": 139,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C003_hypoevolve.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C003_hypoevolve.mmd",
+      "source_sha256": "72e62afe6aec17faf4e90ff02b3896624bfe81343b2626e4789848bfbfd7c5c3",
+      "public_sha256": "5bab9a6b0f0e271a8c3527a0266d82a485a8ad5fe3847bf6919f76c2d00fa8ca",
+      "source_bytes": 378,
+      "public_bytes": 363,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C020_bioverge.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C020_bioverge.mmd",
+      "source_sha256": "4e68589a5eb693ac182865f6c57cd8a7820e8af8d791e3efb7d8ac6fe95a7904",
+      "public_sha256": "dd3f28dd99b166bc19159a8a5ffcd42a892aadd9263beb1c1c5bea6cd58c1f86",
+      "source_bytes": 106,
+      "public_bytes": 104,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C020_direct.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C020_direct.mmd",
+      "source_sha256": "844412c52ba7538e8ac0fbbdc61e26686b736e519b754e44fd503f1699516445",
+      "public_sha256": "04cce43759f4b2161a8ef023efa66ac5bfc43b898bba4bde514f581273dd2f57",
+      "source_bytes": 95,
+      "public_bytes": 93,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C020_evodiverse.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C020_evodiverse.mmd",
+      "source_sha256": "bd8a7b1ae284ad1d06b50025cfc21b28c36c58998b5c330ce5e4c4176f90e6d2",
+      "public_sha256": "a7a1420cef8a82374bc84b34fa19a64944a1a9b1bdc534c36c7931b435c4c380",
+      "source_bytes": 480,
+      "public_bytes": 459,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C020_generate_rank.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C020_generate_rank.mmd",
+      "source_sha256": "28beef990a487ca9b6467fe1e672a59eb4aa7d7db86bd4632eae1a78bf700128",
+      "public_sha256": "21842d9d77a4a6d8b19f7d012f5abc6c78a187df671b223b9e90da85d0531e60",
+      "source_bytes": 143,
+      "public_bytes": 139,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_gpt5.6luna_C020_hypoevolve.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_gpt5.6luna_C020_hypoevolve.mmd",
+      "source_sha256": "1e024f24193ccc248005097e9d2f478f8402103893ec1fa9c80618e01eb77114",
+      "public_sha256": "ad4afb8a7ccdb61229d155c328d356f6e4cd92806d4f91457b3e535fdba1b2b3",
+      "source_bytes": 378,
+      "public_bytes": 363,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_initial_failure_C003_bioverge.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_initial_failure_C003_bioverge.mmd",
+      "source_sha256": "09574084e64d694aeed2fe6c0f73c23e2982116ec4f1d313b21ab2eccffb5cba",
+      "public_sha256": "eb2d24ea09c343b1fce748eff00b45851a86777ba2824ac4e61ab0f724125c3f",
+      "source_bytes": 63,
+      "public_bytes": 62,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_initial_failure_C003_evodiverse.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_initial_failure_C003_evodiverse.mmd",
+      "source_sha256": "5b618518db98aad63bc56fd125e0357e919c67b93851d3a8818e45a00f20ce6e",
+      "public_sha256": "3749bd8d2e9ad6405bcb14a95a1dc458aef4b1aa3c5a837504402b32633f8b6a",
+      "source_bytes": 128,
+      "public_bytes": 123,
+      "transformed": true
+    },
+    {
+      "path": "reports/new_v2_initial_failure_C003_hypoevolve.mmd",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/new_v2_initial_failure_C003_hypoevolve.mmd",
+      "source_sha256": "09574084e64d694aeed2fe6c0f73c23e2982116ec4f1d313b21ab2eccffb5cba",
+      "public_sha256": "eb2d24ea09c343b1fce748eff00b45851a86777ba2824ac4e61ab0f724125c3f",
+      "source_bytes": 63,
+      "public_bytes": 62,
+      "transformed": true
+    },
+    {
+      "path": "reports/pilot_comparison.md",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/reports/pilot_comparison.md",
+      "source_sha256": "67e4857fe06d383cf07e174e548f14ba6d4038fc12db88e084fd05777c8de6d9",
+      "public_sha256": "64370dad363d0cb56ac24cce7ac21b0bbe1f315991f2db3e0b027f7d0fa61c00",
+      "source_bytes": 3662,
+      "public_bytes": 3622,
+      "transformed": true
+    },
+    {
+      "path": "开发总结.md",
+      "source": "runs/hypoevolve-mechanism-pilot-20261230/开发总结.md",
+      "source_sha256": "b4bd8ec12c0d4cd4f701e754cd9efa5ae9f9fa0fbfd9c9420a9216fd4a54d528",
+      "public_sha256": "8d771febec9b278a42157ab98743247755860b0cf40e50b7191b8e2ba44563d3",
+      "source_bytes": 12961,
+      "public_bytes": 13054,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/bioverge/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/bioverge/candidates.jsonl",
+      "source_sha256": "d23b5728c96985e6ffddf4b09c548d13da659bab5dee4393afe4e60585c64c18",
+      "public_sha256": "c9f64ce0aabf35042e6cb50a8e4aff2002785266744574250531b077ba6f6f76",
+      "source_bytes": 3399,
+      "public_bytes": 3343,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/bioverge/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/bioverge/evaluation.json",
+      "source_sha256": "bac3ab889432e099ad1ef539d0af0cc393cb9963c3177583ce9f17ff8dbd9cde",
+      "public_sha256": "4b6eaf64845b7e8b13373407a80afe2b9444542f066ac6b722bdc48c996b7f24",
+      "source_bytes": 1663,
+      "public_bytes": 1610,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/bioverge/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/bioverge/events.jsonl",
+      "source_sha256": "46cf141ddad4cb6b136621b6d13f7275afe8ac1dac4e49d3c1b04045fdfc1ed2",
+      "public_sha256": "6bb20e2f92c27fc53718536d8eb69068668d09625f0cb066d5a86bb0bfd915a3",
+      "source_bytes": 181692,
+      "public_bytes": 81341,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/bioverge/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/bioverge/inputs.json",
+      "source_sha256": "52c4b47b926c1ffdb1a85f2104bda8e52a185f00a85e4ad3d4d6f7af36c8eeda",
+      "public_sha256": "02a2391e48886967d15419321f727f81b02c07d49a1025b78933be6c642d4a0e",
+      "source_bytes": 42209,
+      "public_bytes": 17206,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/bioverge/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/bioverge/result.json",
+      "source_sha256": "98d45632668dbea2086d227c8b6a0aca66a8f52adffdd66c2e74fc5ea9248e39",
+      "public_sha256": "a4f7286adb614022be27bf476bed5141715950e5fd748e2db8ffd60e3fec20b7",
+      "source_bytes": 28211,
+      "public_bytes": 27264,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/bioverge/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/bioverge/selection.json",
+      "source_sha256": "87ab63d7cea920814ac1fbc24b3cc691eae15f9e718009f058175cec2debdf8d",
+      "public_sha256": "04a78a81c9f78ebad33f65f80200b31bfe153aa2c30b720bdfb6c0be37f528a8",
+      "source_bytes": 2498,
+      "public_bytes": 2466,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/co_scientist/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/co_scientist/candidates.jsonl",
+      "source_sha256": "7dffb6cd11e6ba32d9190f7cd1d17e74bfacd49784c295c6100311bce5d4e042",
+      "public_sha256": "f614cceb4c06e299738f807f284bdbe33a7ffafcecadb301ab6255a5fc2644e0",
+      "source_bytes": 8382,
+      "public_bytes": 8244,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/co_scientist/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/co_scientist/evaluation.json",
+      "source_sha256": "143c1de6127e011f8551831c6e877cd5184b804b94e32fd22053dc889fd98a20",
+      "public_sha256": "4f8872782f9c70a65ad00e7ac4398d758db30ec9f0463114908752aef84b7a38",
+      "source_bytes": 2065,
+      "public_bytes": 1997,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/co_scientist/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/co_scientist/events.jsonl",
+      "source_sha256": "e60443922ac97ae798d892479d20ca2a60b4e1f57e937b742c8be92f19ecc038",
+      "public_sha256": "b43a8c2b5639e8a6cbbd18ac2def05df91fa65ec26191fa54d2d2902c394cc9d",
+      "source_bytes": 1248897,
+      "public_bytes": 571388,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/co_scientist/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/co_scientist/inputs.json",
+      "source_sha256": "9f0b1c30b795ffd6bed6c0c471c665e6207200dc9f194eed189fbdff430d17bb",
+      "public_sha256": "fa4f09590f101e1a67ceae81dabaa2d365f0171be25098fd9716e1ed53007b45",
+      "source_bytes": 44672,
+      "public_bytes": 19402,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/co_scientist/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/co_scientist/result.json",
+      "source_sha256": "298d36e626a836fa943d82a3f5726b8af8a1c6e9b6aad6fe8682e5584f70ec66",
+      "public_sha256": "589a090df86259d1da61c9199bb7217bf7363ac326639f522683bfcb92fbb1e2",
+      "source_bytes": 117801,
+      "public_bytes": 112606,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/co_scientist/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/co_scientist/selection.json",
+      "source_sha256": "5f7afd70f147b9e5918d7afcba9025f6ca8645e69f3256eab66a2b4539930f3d",
+      "public_sha256": "7c9ef2b1f9d67fbd3c68519d4f4526a74a68fd11f5c29cc0cfe8b2fcce0ae85e",
+      "source_bytes": 2675,
+      "public_bytes": 2644,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/cycleresearcher/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/cycleresearcher/candidates.jsonl",
+      "source_sha256": "af446e3dd34de48f6b738f637cebf704de8f8d7c89985d57455cedc2c0a78a61",
+      "public_sha256": "4e4a788307bcd629a3e1a9a7f1655150b6e44dd765f4b6f36c9ea715a66a9ebc",
+      "source_bytes": 5642,
+      "public_bytes": 5549,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/cycleresearcher/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/cycleresearcher/evaluation.json",
+      "source_sha256": "ebd8ab2887dd9aba9e1aecb9297eabca49ca33690af7564372607b399cd14c3c",
+      "public_sha256": "da9402ffd2480f5882d439b431de9d97fbfc791b28e63a17d6f7c40502522692",
+      "source_bytes": 2060,
+      "public_bytes": 1995,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/cycleresearcher/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/cycleresearcher/events.jsonl",
+      "source_sha256": "c325bb8699a4b50e1adee44b22a945572936a2eddbc77704c46dabd74cd5e290",
+      "public_sha256": "00d577aacf4e243e05c261f3f8c06522aee73f64da27146c1f85c8fa4c91e1f1",
+      "source_bytes": 268994,
+      "public_bytes": 118435,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/cycleresearcher/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/cycleresearcher/inputs.json",
+      "source_sha256": "36f712cc8b51af5880690c256f190f28656e8ecdeaa28f163f4c9ff048125c9a",
+      "public_sha256": "977a00de8dacdf82d536078ebbf429065cc0ce6e74455488e1b17518994d85b6",
+      "source_bytes": 42156,
+      "public_bytes": 17156,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/cycleresearcher/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/cycleresearcher/result.json",
+      "source_sha256": "51c109d751996a2185a1798b066dde91ade037ff323f8b4d012f4e2f71e6cb31",
+      "public_sha256": "00d0655618105b42532e5363082c98906d79580e483373c4d7be2bc9d68e1097",
+      "source_bytes": 40466,
+      "public_bytes": 39088,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/cycleresearcher/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/cycleresearcher/selection.json",
+      "source_sha256": "264669d8fd753b54e387fd257007765a46a72046bbcb2a50414409d8b1b21406",
+      "public_sha256": "029456be0435c9429e6a893d90b1811443d3a0623b334a5b496fe8a3c97555de",
+      "source_bytes": 2773,
+      "public_bytes": 2736,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/direct/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/direct/candidates.jsonl",
+      "source_sha256": "1bae795c13e61ef23c6dc6e3ca63b549b034d482746a4324ea72d4f70d4669d9",
+      "public_sha256": "9193e6956df2a5c4a603f50da97876c2dfb0fad1ccaf9079693acb01b467338c",
+      "source_bytes": 2314,
+      "public_bytes": 2280,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/direct/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/direct/evaluation.json",
+      "source_sha256": "95470e45911f905ebceb120e08fe2802379f0dd8a6c892e5c1c7a9c32a58e859",
+      "public_sha256": "dcafe25c1e51e2b87753aece25b4a3b03a5b7bae4770e791dc6781add43e555a",
+      "source_bytes": 1686,
+      "public_bytes": 1638,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/direct/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/direct/events.jsonl",
+      "source_sha256": "610d180a7a928e943b0a99d2852ff24528936a8daaa20fc79f2b6b48fe76ad3d",
+      "public_sha256": "f32bef43a4a45466ec38bab5a263dbfbb16577d40d206b11b363b5acc810fcb0",
+      "source_bytes": 45470,
+      "public_bytes": 20369,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/direct/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/direct/inputs.json",
+      "source_sha256": "fb07f888a85340bc8f253957f20ba8338272f033135becfbc6e9687048573df5",
+      "public_sha256": "8ac2c198ecd4957ed384ffa4b74e09a688067a005400d6b71933f5bc24503090",
+      "source_bytes": 41494,
+      "public_bytes": 16562,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/direct/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/direct/result.json",
+      "source_sha256": "48f8cda0b4194120f22263ed9f856dbeaa8d406a74f6ccd23db63c4f17b8feb0",
+      "public_sha256": "35b5892500845769c740dc7226029edb21d72bc6792cbac71ea057d3fdc466b7",
+      "source_bytes": 11279,
+      "public_bytes": 10945,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/direct/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/direct/selection.json",
+      "source_sha256": "d8ae062b3bedf2838bb928589adc68e268b0b87951ae830cfbca7cc1fe08f2c6",
+      "public_sha256": "a5ead232996d6717a2645182cb7cb32bff2ab31b4127ca7e553b87bfa8dfa53c",
+      "source_bytes": 3018,
+      "public_bytes": 2979,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/evodiverse/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/evodiverse/candidates.jsonl",
+      "source_sha256": "7ccec3fdc0bef90d4a44f2fed1c44949d9c2c19f1d0fc32d5666ca511960e912",
+      "public_sha256": "cb652b44d7e4318bb5059db68d8666392638e259be27e9f07dce690d08f62540",
+      "source_bytes": 24609,
+      "public_bytes": 24224,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/evodiverse/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/evodiverse/evaluation.json",
+      "source_sha256": "92a78e1274b6a1958b52a910113c966aa37588eccabe323a88bc7675ff06d85a",
+      "public_sha256": "386a741085df2d4eb838239550457a1c1015e5d01e50b693ba21347d3ab2533d",
+      "source_bytes": 3339,
+      "public_bytes": 3236,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/evodiverse/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/evodiverse/events.jsonl",
+      "source_sha256": "d8afd9c6e4fbf702de8afc9bc9fb2efb3df66861fa9d392c8e784ade25482f2e",
+      "public_sha256": "3210d45208506319882c5faad29c0c07a0d0da58fc8897bcc79d15adb70267e8",
+      "source_bytes": 1238535,
+      "public_bytes": 633911,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/evodiverse/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/evodiverse/inputs.json",
+      "source_sha256": "63f4b51d717f1c1bfcc3ff64884ad4b3d641d65501ee9764407549cc0e260ddf",
+      "public_sha256": "1ee0f542a007d2dcf7c8b4e5db77bd9409e6356ada73e62ca817c252b19b6387",
+      "source_bytes": 42421,
+      "public_bytes": 17408,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/evodiverse/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/evodiverse/result.json",
+      "source_sha256": "9f7b572fce9129bd57692899258d19a57e86948bf8d73c556f5667910cebbeb9",
+      "public_sha256": "487980c48583e5c5acfdd8e4a3b940d472a62e097cf10bf8db0a319b330223ea",
+      "source_bytes": 165549,
+      "public_bytes": 160296,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/evodiverse/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/evodiverse/selection.json",
+      "source_sha256": "f4eb1fd39f54c5f255fee9255bad3c1d4d2c74d364c68444bf14012748365572",
+      "public_sha256": "55695a7ca4f76fb4ef2896a9aa4c7fc63d80be787eae97e274b1d73d9fd92a83",
+      "source_bytes": 2881,
+      "public_bytes": 2843,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/generate_rank/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/generate_rank/candidates.jsonl",
+      "source_sha256": "1607bea5ef9d245aeb9bb16dec2a745d768aaeb22f4473b1c2cbdf5ca75461cb",
+      "public_sha256": "a83dc86471f1948690dc6f2b9542ff445f83c0e9e348b6c2f6067809a2892c33",
+      "source_bytes": 3163,
+      "public_bytes": 3109,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/generate_rank/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/generate_rank/events.jsonl",
+      "source_sha256": "ef22acb716e762d2e60176b9070adb7c87572fe8182b9dba71d8ffe05473d3e9",
+      "public_sha256": "28d547fb14285c04a8bce465182e50d0f98f505ddbd449c432634d3e454a1a0d",
+      "source_bytes": 128970,
+      "public_bytes": 53749,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/generate_rank/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/generate_rank/inputs.json",
+      "source_sha256": "6e8281dc2d163f8098ea14778cc078d4111c27b1c5f14ad27a4861b871179555",
+      "public_sha256": "19a3cab94b1eab1d11456c7fb1dbf3ece5864ab196d964c636fb8fcfb14d439f",
+      "source_bytes": 42132,
+      "public_bytes": 17132,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/generate_rank/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/generate_rank/result.json",
+      "source_sha256": "aefbe95df89b9c20a7f783e261a0cb92d88a8db7c2eafecff480801aaea17c58",
+      "public_sha256": "86296d8fbc323831cfd343b1b69f4cd198903af0c72a0754d6a10f484fdca494",
+      "source_bytes": 18449,
+      "public_bytes": 17708,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/hypoevolve/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/hypoevolve/candidates.jsonl",
+      "source_sha256": "c75ef449b27e4a68c2106ac19d4f135660018549229f1cb2c377addf8e8bcdbe",
+      "public_sha256": "db60a024bae53551c467445b6016779018dc6a4c0e4b1a38afc5f3f08026a8b2",
+      "source_bytes": 14298,
+      "public_bytes": 14079,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/hypoevolve/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/hypoevolve/evaluation.json",
+      "source_sha256": "25fb6eb47d2c53ebeacb6187eaf9d2851027328a010055c4d70bc81aa2273040",
+      "public_sha256": "6a6d17f42a98e475e153aa562d704c71bf0a03a11ca5ef228b9387dc75e486e5",
+      "source_bytes": 2559,
+      "public_bytes": 2481,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/hypoevolve/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/hypoevolve/events.jsonl",
+      "source_sha256": "6126c6e5c058d3bbe3de06371f80c37b57db465a4c6bd00adfb342c67841f41d",
+      "public_sha256": "e74e65c0d4a2030c51014ea51a8a681a7d114fb12ab883bf14972968d05dc6c4",
+      "source_bytes": 1369600,
+      "public_bytes": 616610,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/hypoevolve/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/hypoevolve/inputs.json",
+      "source_sha256": "f03bdd223e627234787812024ab5eafa0117cc349503284281b96e5f9eb20f39",
+      "public_sha256": "1b671dc0f7302af18852c694778915f89802282e68329567b7c365645f70cc5f",
+      "source_bytes": 42903,
+      "public_bytes": 17831,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/hypoevolve/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/hypoevolve/result.json",
+      "source_sha256": "8ac0c3851c1c2e3b0c4f7ca98e923a2b064bce9503a9c45fc7977b17834ea3b5",
+      "public_sha256": "74395ab910782644d489930645a6e0f94746870e485aba9d4be12126b00e9e78",
+      "source_bytes": 126412,
+      "public_bytes": 120793,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/hypoevolve/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/hypoevolve/selection.json",
+      "source_sha256": "06e7808b91f3031b34b3ff7034b97dc8367f7444dfede28366e5d08ef59aaca4",
+      "public_sha256": "905289f1a101ac8cd44921be9c68f37e7f611b3072857135bdfcdcac818f52fa",
+      "source_bytes": 2824,
+      "public_bytes": 2786,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/moose_chem/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/moose_chem/candidates.jsonl",
+      "source_sha256": "2ad366e0ec6b25da68f0738c87ca8fc08e70ac4b93e255d05fc9306f812a9b28",
+      "public_sha256": "e85cc4006eb4c802b2ce4202bf6714a0d243ce4c731c0f294320e99349ecb764",
+      "source_bytes": 54905,
+      "public_bytes": 54132,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/moose_chem/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/moose_chem/evaluation.json",
+      "source_sha256": "b1f6359f2763b5554c2e12d0d0d22c01e4e221b3f6d1983d14d5e52c222060a7",
+      "public_sha256": "4b544984ebc8de5efdd74f1c3a3401a721d437f9fd496e4b0e8ecd1908708a17",
+      "source_bytes": 4890,
+      "public_bytes": 4737,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/moose_chem/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/moose_chem/events.jsonl",
+      "source_sha256": "d4990280bd0c3a2c4430a60ef9a7e3e14f7df42a219836121394b671779aef4c",
+      "public_sha256": "3f5ccb7722132e61c1660042704b62210b79fb0fa4a9115b29b6b089c92cba44",
+      "source_bytes": 2847377,
+      "public_bytes": 1297770,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/moose_chem/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/moose_chem/inputs.json",
+      "source_sha256": "03b5174bcb83f37258690f1c90de57da41bc14cb04eb6cdb18a1b8919dc3cb50",
+      "public_sha256": "d0497f65b5e4d02c50629310d457038a490415a8a3c5ce3c40271efdbd13ecc0",
+      "source_bytes": 43479,
+      "public_bytes": 18341,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/moose_chem/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/moose_chem/result.json",
+      "source_sha256": "203690280ce121231e7ef1d7c3e6e9607ac732085be31778b77ec4369cb7c28f",
+      "public_sha256": "4a2ece5b4f300b92e6639410922922c49a10775d6db6a38aa20460c9d5162171",
+      "source_bytes": 305729,
+      "public_bytes": 294408,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/moose_chem/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/moose_chem/selection.json",
+      "source_sha256": "70823eda595e9e4728c694b828f6adf615c4c470b6914b2f6b5822e2e46765ac",
+      "public_sha256": "26f3f93f4b2e10547af8609d0a734d0530a93ebf2864964bb74f1c7072cb450b",
+      "source_bytes": 3145,
+      "public_bytes": 3106,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/tree_of_thoughts/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/tree_of_thoughts/candidates.jsonl",
+      "source_sha256": "a6e01bb6e7ade0ca1cb4118c4ab4f9a5fe17c0a243d2ffba55f2d7015ddad26b",
+      "public_sha256": "f837884d69dc9cdb445f634bf8931912da07aa97c51e79588f6abaf9b808bf73",
+      "source_bytes": 1971,
+      "public_bytes": 1942,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/tree_of_thoughts/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/tree_of_thoughts/events.jsonl",
+      "source_sha256": "2094b4dc6815b496911e9c4555d54b19d0109f6fdc4e208801a893636fff5453",
+      "public_sha256": "b8a21ee5635233794e0bcdb219263958a4e807cedfa6b2240d1fb00db86e7876",
+      "source_bytes": 570264,
+      "public_bytes": 219712,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/tree_of_thoughts/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/tree_of_thoughts/inputs.json",
+      "source_sha256": "e00472eb33f475bb15a7f239305795be6b354bf3d36e199b5de4c342848c93a7",
+      "public_sha256": "7b087d31294ee140f70c6f3d2ce9dba32e723351d230a9c932a138381ed33402",
+      "source_bytes": 43362,
+      "public_bytes": 18228,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C003/tree_of_thoughts/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C003/tree_of_thoughts/result.json",
+      "source_sha256": "a93cf6577ed32a5cb7d29b2db3a245e732e2e5a7400fdb3dad0b23d321b8351d",
+      "public_sha256": "a9d76c1dd93943c5932fa1dcff59f09456454c057af5c46f000f922bb6391d20",
+      "source_bytes": 52461,
+      "public_bytes": 49749,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/bioverge/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/bioverge/candidates.jsonl",
+      "source_sha256": "c614f8fd7b5b9c31b76d8189b9e3d96cb84bed84bf75724f535cb79eaacfbd1a",
+      "public_sha256": "0f2cf51915a339f4cf13e735fb616170b060d7af1776f08332ddaf45dfa1410c",
+      "source_bytes": 3688,
+      "public_bytes": 3632,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/bioverge/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/bioverge/evaluation.json",
+      "source_sha256": "611176f5fcce665dba0a2388ccf0eadba5254ee267b4480e1e659dc34a6c9a55",
+      "public_sha256": "61301aef11cf055b9479d9fe026dfdabe9d871631c41f420e6ad87542e0cd0ef",
+      "source_bytes": 1841,
+      "public_bytes": 1788,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/bioverge/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/bioverge/events.jsonl",
+      "source_sha256": "3ee57de88f72d247af68c8ce7bcfb336ff69036ea30f356f2ab474f2ffcaf7af",
+      "public_sha256": "ccfb5596504ed4243b4f839da4d894937c61ecc0a4685e39a2b485fa77a06726",
+      "source_bytes": 193933,
+      "public_bytes": 83095,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/bioverge/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/bioverge/inputs.json",
+      "source_sha256": "060da1a2fbc958eb94ab50e88e3a2a62f8b1afc2baf452696763450969cec2f3",
+      "public_sha256": "7b0b79b386f02ba4f07d0d9c45f836ea220d0352fb39c92af4904664dbf3d0ac",
+      "source_bytes": 45197,
+      "public_bytes": 17571,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/bioverge/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/bioverge/result.json",
+      "source_sha256": "bec04c79fe59dd471626b1cfc517b4aae3a0da6cc456eae6f38d7ab8f198374d",
+      "public_sha256": "ac1ba17750c159f823c15356f934648a1f0155000736d6690c48add9b63bd3d9",
+      "source_bytes": 28134,
+      "public_bytes": 27193,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/bioverge/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/bioverge/selection.json",
+      "source_sha256": "a1a8d815d8c5d9b7515739e7af011f7d7d65e96e496d375512fe5516cc599d05",
+      "public_sha256": "032e5103ce5b88dc83beac317c1d46c6d4103cd1b7b5603bf784dfbc530f6243",
+      "source_bytes": 2675,
+      "public_bytes": 2643,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/co_scientist/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/co_scientist/candidates.jsonl",
+      "source_sha256": "547ef4a9fb1b56f3d53876572bf2d88ab72f411d2d1147e2d3869ca23fcf39f4",
+      "public_sha256": "9ee9e5cc60115d05db07b192681665b0e5981e7fe774947b78b4d73f391907f2",
+      "source_bytes": 7912,
+      "public_bytes": 7773,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/co_scientist/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/co_scientist/evaluation.json",
+      "source_sha256": "f7bd1a287ef6bf2d1df2a674cea461b6bb47fcfe0ecac7c03451731e227e5677",
+      "public_sha256": "96bd97f0051d9684e9d6aa23c9e8583166727fa06c7e6da7d830bc309ed16447",
+      "source_bytes": 2319,
+      "public_bytes": 2251,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/co_scientist/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/co_scientist/events.jsonl",
+      "source_sha256": "83376b323fc215db10220aef84728c6f545213f60a4a2592c7def1a192ade3ca",
+      "public_sha256": "6df1bfa0401f49389e9fd79b4d9db570cce69565dbcdf4b3b127a3d9bf2202b9",
+      "source_bytes": 1322973,
+      "public_bytes": 574651,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/co_scientist/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/co_scientist/inputs.json",
+      "source_sha256": "20418e3267d590341bfb97f2294013390dfc0720318ec31b960cda09b553b5e0",
+      "public_sha256": "4d19333e0f0d5ba126ef414eb2e476cd556a7304e8e783f77470604bf7d2e727",
+      "source_bytes": 47660,
+      "public_bytes": 19767,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/co_scientist/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/co_scientist/result.json",
+      "source_sha256": "dfca966135176710d26267d4343ddfb830fcc7a54f89858d22b9cd58895acd57",
+      "public_sha256": "13275001282fed4102ca3b2b40a296a08a580404512415df2482045a301d7b87",
+      "source_bytes": 116321,
+      "public_bytes": 111154,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/co_scientist/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/co_scientist/selection.json",
+      "source_sha256": "f9b83fb98c44f812e367525c3aef00f6544e228a825f7e98ecf9e6ca26b9d511",
+      "public_sha256": "9181c459acc69bea99800ba20f9379c82fd5d37f6dfe4c9aaf760586a3ddbe93",
+      "source_bytes": 2334,
+      "public_bytes": 2302,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/cycleresearcher/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/cycleresearcher/candidates.jsonl",
+      "source_sha256": "fdaaa27b6cfafaefd29189049b2efb9cdbd715a5613b4cfa98fdf2eb11393320",
+      "public_sha256": "43cab6c3018a80badb0ef85436b17ff6d7114e7baaee8226d2b4d5c9089ddc60",
+      "source_bytes": 1660,
+      "public_bytes": 1632,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/cycleresearcher/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/cycleresearcher/events.jsonl",
+      "source_sha256": "568b307d2037ff9905efd5eb871cfeea3e26ec56e98be842a772453efe7ac6b5",
+      "public_sha256": "416d8ab4993f61d52c1d898cbbf644d0bddc02511e9b54d8f800e0bc4a566e3c",
+      "source_bytes": 93122,
+      "public_bytes": 37736,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/cycleresearcher/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/cycleresearcher/inputs.json",
+      "source_sha256": "46bfd3ffd23cb8a8baa699ba6ea6084655c8d7b9e211b9dfcc07f1c206537f3c",
+      "public_sha256": "efba863ae0b0824d1ca809705d1b42f3afa115bcbd1c2a0f960c90060eb1644e",
+      "source_bytes": 45144,
+      "public_bytes": 17521,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/cycleresearcher/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/cycleresearcher/result.json",
+      "source_sha256": "db8233a90579fdbdf11f6d542a912d1c9fd1fc1c8d4724fb08068c2d3f080075",
+      "public_sha256": "8e407769a98291c21d4116cc81c2f01b4f9e57d709e0c5cad0038345bdc047bc",
+      "source_bytes": 11525,
+      "public_bytes": 10993,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/direct/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/direct/candidates.jsonl",
+      "source_sha256": "a95b98eabe74aebabdb11f50502ebaadab117d0fbb2124840be6e0351b0facd8",
+      "public_sha256": "13308eae88243d496df82983107ee70b4ae4d7f18ff49fc966a9468552deea9f",
+      "source_bytes": 1723,
+      "public_bytes": 1695,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/direct/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/direct/evaluation.json",
+      "source_sha256": "88b8f483b071914a34e35d1fab811c466d6f58659a3d7d13666f2c7598a5b186",
+      "public_sha256": "f834915dd92d866cd41b314b8c44efdc568abe1dec0bfda230845c38ba921eba",
+      "source_bytes": 1676,
+      "public_bytes": 1628,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/direct/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/direct/events.jsonl",
+      "source_sha256": "6b301ba1c34a8dd91395d97970560035e39dde8a430e11ace0365250311c368e",
+      "public_sha256": "91d74a56220bf4e49cd2a8f3b53db6a78ef6a04352f0011491dad2eec7a6dbcc",
+      "source_bytes": 47061,
+      "public_bytes": 19348,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/direct/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/direct/inputs.json",
+      "source_sha256": "9e363025aa3db8dfbae41e8c0c0022789a1bab799958d0881ab658ac2a4b0aed",
+      "public_sha256": "01863271b950a3747dc3f5e3c6aab49765ea82bd8fd424a8054030175713130f",
+      "source_bytes": 44482,
+      "public_bytes": 16927,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/direct/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/direct/result.json",
+      "source_sha256": "b4319bc1e24f53ae554355185933f495cfc643abf0822dff49e417095d839363",
+      "public_sha256": "f1d265163c86e4f0982b166c5dbedd85106aabb7ab7d4ea118dd80bed28d3b68",
+      "source_bytes": 9840,
+      "public_bytes": 9520,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/direct/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/direct/selection.json",
+      "source_sha256": "7fbbcff307deafd26671e412c2635f6b144c1041087402934fbdc228690bf761",
+      "public_sha256": "73e1e732dab8943d6d4340f01a859acee4912cb23ade91c41a9cb6d33987d739",
+      "source_bytes": 2370,
+      "public_bytes": 2338,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/evodiverse/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/evodiverse/candidates.jsonl",
+      "source_sha256": "afcb5415b95cd1bbbd8961a46cfcf5b3be173b150b910fbb0b8d124f85313c86",
+      "public_sha256": "8a05c8251ae04110aeb32c3a55caab7c2d52fae14db73e8cb1adfd74c99afd20",
+      "source_bytes": 21762,
+      "public_bytes": 21422,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/evodiverse/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/evodiverse/evaluation.json",
+      "source_sha256": "ba27069738dcc5814cfc0ddea839e0bee699e31cca0a3f3ac50c0d52a76ff960",
+      "public_sha256": "1c04e89b14baf392ec97d091673d21d64ee7875f75f230ee9cb12e33d0be3901",
+      "source_bytes": 3302,
+      "public_bytes": 3204,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/evodiverse/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/evodiverse/events.jsonl",
+      "source_sha256": "8a059e1f6d1e24f0ed7be01d1172d27b030ebe1e109b97083bfc12580e7cd4fd",
+      "public_sha256": "3437011a7a51ff2ee722024509f3851cb9c95da319401fe4c54d8791af264399",
+      "source_bytes": 1286606,
+      "public_bytes": 619300,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/evodiverse/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/evodiverse/inputs.json",
+      "source_sha256": "1c2881a57ba00d331a9a480a6ed2d1fa1b1047fc8befd0134b661a81adcdd1ca",
+      "public_sha256": "80487ed9439e3f89fe6c2f7ded969a3ea0c0354da2826de5024b071a0bfd7201",
+      "source_bytes": 45409,
+      "public_bytes": 17773,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/evodiverse/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/evodiverse/result.json",
+      "source_sha256": "355be89908df77809f77e356d959beac8a0fe1e5b41e8d9867bb72b9b7ccae10",
+      "public_sha256": "d84c1d7513016ee982799438ca2fe451fa8ae73164237a59853480e4f47a68f8",
+      "source_bytes": 154666,
+      "public_bytes": 149525,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/evodiverse/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/evodiverse/selection.json",
+      "source_sha256": "e8c78bb2f1ca1b5fc264b93f29447375f3c05b337cb18f4ffc4b76e2cb2116c6",
+      "public_sha256": "c121a91eb8160f88429e9264bfb69eb511cc385ed87104dd0c8a802d56eeba6c",
+      "source_bytes": 3126,
+      "public_bytes": 3085,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/generate_rank/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/generate_rank/candidates.jsonl",
+      "source_sha256": "bc1e313778b762539bde3090b2c4c8a92d4f41e4a5cf03601247f2fe718bee77",
+      "public_sha256": "12f6cc3df9c36aa672d4c773228f20bef8f4e0e8e3f034f5b7823b4250d8010a",
+      "source_bytes": 4939,
+      "public_bytes": 4857,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/generate_rank/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/generate_rank/evaluation.json",
+      "source_sha256": "f0871e43d5e7ceb626c345636ae025df89a7464ab06248885846c287f1a98137",
+      "public_sha256": "41f8629c7a1764602ed529ebb78ea88e43177368474fb27195493222a7f86585",
+      "source_bytes": 2206,
+      "public_bytes": 2141,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/generate_rank/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/generate_rank/events.jsonl",
+      "source_sha256": "520092f6972ba358b6147ea031a0616b5953df3d1698f4ed2769f9763bb4be81",
+      "public_sha256": "00b9f0b1a33ad43a0bea147ce702de0e367e945bd1e55bfc88c539feb2d8645e",
+      "source_bytes": 190293,
+      "public_bytes": 79466,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/generate_rank/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/generate_rank/inputs.json",
+      "source_sha256": "66f4709077f9ec5b8a41cd1e95c0db2df18fb0a16ce1039bfb2e5318354be497",
+      "public_sha256": "f3366b58042bd1c424f2f225eab3ab8aa59b06265d10b7154d256d1460ca03b8",
+      "source_bytes": 45120,
+      "public_bytes": 17497,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/generate_rank/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/generate_rank/result.json",
+      "source_sha256": "5d6850fb1199ce8903b209cec0af19f8c3d3cbc8ebb8bab1f8a3e714c277e376",
+      "public_sha256": "c6e45b0e8d1e9e91b5dcd0a41f29caaf604d46d75e48150a5ab74181353893ff",
+      "source_bytes": 26347,
+      "public_bytes": 25393,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/generate_rank/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/generate_rank/selection.json",
+      "source_sha256": "8d4ce83f9b5fdf6d79dcfbd8dda5552bc78d2c2e79dcbb22bdd1051a09e45d48",
+      "public_sha256": "8bcf64e3829b4c9898e14b1fd4ffac8ef828ff67c7e876e35d9e3f3e2cbe050a",
+      "source_bytes": 2438,
+      "public_bytes": 2407,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/hypoevolve/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/hypoevolve/candidates.jsonl",
+      "source_sha256": "c0909957bc789a11347272e3e08e299b00db12a55666165ecdabd09041182434",
+      "public_sha256": "22e68e28f617e35f06a1dd27719b60edcc7401f985d28a3e9b28a9eef5eb84d5",
+      "source_bytes": 13819,
+      "public_bytes": 13606,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/hypoevolve/evaluation.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/hypoevolve/evaluation.json",
+      "source_sha256": "096cbbb78e809f721b9e8549209de053c0019113a6266d8ff8a7cfb0695e9537",
+      "public_sha256": "25b6afc38adab25e31563316b67165717afe5d1f9d0dd7d8f09faadacbf632dd",
+      "source_bytes": 2667,
+      "public_bytes": 2589,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/hypoevolve/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/hypoevolve/events.jsonl",
+      "source_sha256": "516fd39028520119452675d093877708d3a594943d983f144d20672f44fd742c",
+      "public_sha256": "c72730b86313e93955daf8bdb7f822221d36794cfdd35f535fe9324a81471162",
+      "source_bytes": 1441338,
+      "public_bytes": 609788,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/hypoevolve/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/hypoevolve/inputs.json",
+      "source_sha256": "aca518852cea9d1cd7562180becfe49c9139a93474651b89baf800b2b80a6a3b",
+      "public_sha256": "3403a33015977c4bbb5ac9621919a91efbc0f1c23ec789a772e183a4f9ee4c6b",
+      "source_bytes": 45891,
+      "public_bytes": 18196,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/hypoevolve/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/hypoevolve/result.json",
+      "source_sha256": "e51ba73e2dc069cf8b6b0f13e14d503c80d9b2e13286fc2db4ee718116ecfb89",
+      "public_sha256": "b06c93483748c1370f18118abbf59b190b8ea0cbf37b27cebbd86eb4031b9421",
+      "source_bytes": 123349,
+      "public_bytes": 117786,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/hypoevolve/selection.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/hypoevolve/selection.json",
+      "source_sha256": "8b3d6ab1be0cc7756a20d671ca8bdcd6b9fa1cf876c66ceb37fd52467646db8e",
+      "public_sha256": "31e4839e8c0237f53c6a0e1efb050e4084f56c22b62e784bf1589cb3ecf3a330",
+      "source_bytes": 2951,
+      "public_bytes": 2912,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/moose_chem/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/moose_chem/candidates.jsonl",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "public_sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "source_bytes": 0,
+      "public_bytes": 1,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/moose_chem/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/moose_chem/events.jsonl",
+      "source_sha256": "8c98db81f5bab4ab5346c3f4067bf49dd15860426d4b4ed121e85aecb53c645e",
+      "public_sha256": "998d62a23eb49ba85b732345aba9e9a567054b198964817c99c2ad1297a9d99e",
+      "source_bytes": 104657,
+      "public_bytes": 30853,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/moose_chem/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/moose_chem/inputs.json",
+      "source_sha256": "feb3494c51e69b38aa3336125372f790fe7cfbd4ae7b306ac3d2e44d8088eab9",
+      "public_sha256": "fee70a27c4b1f3cc0566e5cc3c99787e01e068dedbf05ef083be48765284c68d",
+      "source_bytes": 46467,
+      "public_bytes": 18706,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/moose_chem/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/moose_chem/result.json",
+      "source_sha256": "0555f9dc01d0c7d2a7c9caf27bc585939197e8d9c831ccacde1651e6d309231d",
+      "public_sha256": "43e10fceebad4594337382bcc23b93080b9026590d8a3c3cc02fb9b8ad71d054",
+      "source_bytes": 9955,
+      "public_bytes": 9312,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/tree_of_thoughts/candidates.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/tree_of_thoughts/candidates.jsonl",
+      "source_sha256": "b5df98dac67264c53ab669443745d5efb631fd505be2f55741d721890b749248",
+      "public_sha256": "b1f95be1a76c9e32f3adecb1ab6466218777b916fd6d452acbc2c1f0ddba9b5b",
+      "source_bytes": 2088,
+      "public_bytes": 2060,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/tree_of_thoughts/events.jsonl",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/tree_of_thoughts/events.jsonl",
+      "source_sha256": "dc2cd8bafe7a809c7ded6ebc4281f9477c617ce67bd41187d00a76fd33817d4d",
+      "public_sha256": "b1b5dbeb82b0e846701429a790af45758b4eec554402f31a533050368d391397",
+      "source_bytes": 617465,
+      "public_bytes": 230216,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/tree_of_thoughts/inputs.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/tree_of_thoughts/inputs.json",
+      "source_sha256": "8e9326374f86aeba4905770547883d0c9f94b0a53b82afe9f99ddbe4e6b0c31b",
+      "public_sha256": "e334bb6d2949554c6b4e444b0b6ff41fc1be2e86fb4c921f324265f2ba7de492",
+      "source_bytes": 46350,
+      "public_bytes": 18593,
+      "transformed": true
+    },
+    {
+      "path": "legacy_runs/C020/tree_of_thoughts/result.json",
+      "source": "runs/hypoevolve-live-pilot-20261229/C020/tree_of_thoughts/result.json",
+      "source_sha256": "4473092e2d347515a278fc07eba4ae83125e430b5641a0743bbd4702d42c6266",
+      "public_sha256": "4c50019a600c4ec00de1fd451ee532f1b1cf990dbaea19e829f819c0475c1393",
+      "source_bytes": 51582,
+      "public_bytes": 48895,
+      "transformed": true
+    }
+  ]
+}

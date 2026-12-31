@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "method": "hypoevolve",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "input_hash": "4609661994e3786acc2dd7e78c579dc2b617d8530701ba6d7c3d8ad722e30e04",
+  "selected": "H0007",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0007",
+    "tcga": "BRCA",
+    "drug_id": "DC5426",
+    "candidate_schema_version": 2,
+    "primary_target": "JAK1",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "JAK1",
+      "JAK2",
+      "STAT1",
+      "IRF1",
+      "CD274",
+      "IFNGR–JAK–STAT1–IRF1 pathway"
+    ],
+    "mechanism": "In IFN-gamma-responsive breast carcinoma cells, IFN-gamma activates its receptor-associated JAK kinases, leading to STAT1 phosphorylation, STAT1 nuclear activity, and IRF1-dependent transcription of CD274/PD-L1 and other inflammatory resistance genes. Delgocitinib inhibits the relevant JAK activity in tumor cells, thereby reducing IFN-gamma-induced STAT1–IRF1 signaling and PD-L1 expression. Lower tumor-cell PD-L1 should relieve inhibitory signaling toward CD8+ T cells and increase their cytotoxic activity, whereas models lacking functional IFNGR–JAK–STAT1 signaling should show little pathway modulation or sensitization.",
+    "prediction": "Compared with vehicle and IFN-gamma-unresponsive or JAK1/STAT1-deficient BRCA models, delgocitinib-treated IFN-gamma-responsive, PD-L1-inducible tumor cells should show reduced phospho-STAT1, IRF1, and PD-L1 after IFN-gamma exposure and greater lysis by matched CD8+ T cells in co-culture. The hypothesis would be refuted if delgocitinib does not suppress tumor-cell JAK–STAT1–IRF1 signaling at active exposure, fails to reduce inducible PD-L1 or increase CD8+ T-cell killing selectively in responsive models, or if forced IRF1 or PD-L1 expression does not restore immune resistance.",
+    "rationale": "This proposal differs from the parental IL-6/STAT3 growth-dependence models by targeting an inducible immune-resistance state rather than constitutive cytokine-driven proliferation or survival. The supplied breast-cancer study identifies CD8+ T-cell-derived IFN-gamma, STAT1–IRF1 signaling, and CD274/PD-L1 regulation as a breast-cancer mechanism, while the TNBC signaling review places JAK/STAT signaling among pathways involved in immune evasion and therapeutic resistance. Delgocitinib is a JAK-pathway inhibitor, so the proposed causal chain is inhibition of tumor-cell JAK signaling, reduced IFN-gamma-induced STAT1 phosphorylation and IRF1 activity, decreased PD-L1 and related resistance-gene expression, and enhanced immune-cell-mediated tumor killing. The evidence does not establish delgocitinib activity in BRCA or prove that all PD-L1-high tumors are JAK-dependent; those assumptions are directly testable. Experiments should compare IFN-gamma-responsive BRCA organoids or cell lines with IFNGR-, JAK1-, or STAT1-deficient controls, measure phospho-STAT1, IRF1, PD-L1, and chemokine induction after delgocitinib, and assess killing in matched CD8+ T-cell co-cultures. Tumor-cell pretreatment or tumor-selective dosing is important because systemic JAK inhibition could also alter T-cell function. Constitutive IRF1 or PD-L1 rescue, or persistence of T-cell resistance despite confirmed suppression of tumor-cell JAK–STAT1 signaling, would challenge the mechanism.",
+    "parents": [
+      "H0002",
+      "H0003"
+    ],
+    "operator": "inspiration",
+    "lineage": {
+      "generation": 2,
+      "reproduction_parents": [
+        "H0002",
+        "H0003"
+      ],
+      "operators": [
+        "inspiration"
+      ]
+    },
+    "claimed_targets": [
+      "JAK1",
+      "JAK2",
+      "STAT1",
+      "IRF1",
+      "CD274",
+      "IFNGR–JAK–STAT1–IRF1 pathway"
+    ],
+    "support": [
+      {
+        "source_id": "https://europepmc.org/article/PMC/PMC13870055",
+        "claim": "The supplied breast-cancer source directly describes the IFN-gamma–STAT1–IRF1 axis as regulating PD-L1 and inflammatory chemokine responses, supporting the proposed adaptive immune-resistance mechanism.",
+        "quote": "CD8+ T-cell-derived IFN-γ activates STAT1–IRF1 signalling to regulate CD274/PD-L1 and inflammatory chemokine responses in breast cancer"
+      },
+      {
+        "source_id": "PMID:43238197",
+        "claim": "This review identifies JAK/STAT signaling as involved in TNBC immune evasion and treatment resistance, providing disease-context support for testing a JAK-directed intervention.",
+        "quote": "Aberrant activation of multiple kinases signaling networks, including EGFR/HER family, JAK/STAT, PI3K/AKT/mTOR, MAPK/ERK, SRC, and AXL/MET pathways, plays a critical role in TNBC initiation, metastatic progression, metabolic adaptation, immune evasion, and resistance to conventional therapies."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Delgocitinib disruption of IFN-gamma-adaptive immune resistance in breast carcinoma",
+      "SUMMARY": "Delgocitinib may sensitize IFN-gamma-responsive breast carcinoma cells to CD8+ T-cell killing by blocking tumor-cell JAK–STAT1–IRF1 induction of PD-L1 and inflammatory resistance programs.",
+      "HYPOTHESIS": "A subset of BRCA tumors with intact IFNGR–JAK–STAT1 signaling becomes adaptively resistant to cytotoxic lymphocytes because IFN-gamma induces STAT1–IRF1-dependent PD-L1 and chemokine programs in tumor cells. Tumor-cell exposure to delgocitinib will suppress this inducible program and increase CD8+ T-cell-mediated killing more strongly than in IFN-gamma-unresponsive or JAK–STAT1-deficient BRCA models.",
+      "RATIONALE": "This proposal differs from the parental IL-6/STAT3 growth-dependence models by targeting an inducible immune-resistance state rather than constitutive cytokine-driven proliferation or survival. The supplied breast-cancer study identifies CD8+ T-cell-derived IFN-gamma, STAT1–IRF1 signaling, and CD274/PD-L1 regulation as a breast-cancer mechanism, while the TNBC signaling review places JAK/STAT signaling among pathways involved in immune evasion and therapeutic resistance. Delgocitinib is a JAK-pathway inhibitor, so the proposed causal chain is inhibition of tumor-cell JAK signaling, reduced IFN-gamma-induced STAT1 phosphorylation and IRF1 activity, decreased PD-L1 and related resistance-gene expression, and enhanced immune-cell-mediated tumor killing. The evidence does not establish delgocitinib activity in BRCA or prove that all PD-L1-high tumors are JAK-dependent; those assumptions are directly testable. Experiments should compare IFN-gamma-responsive BRCA organoids or cell lines with IFNGR-, JAK1-, or STAT1-deficient controls, measure phospho-STAT1, IRF1, PD-L1, and chemokine induction after delgocitinib, and assess killing in matched CD8+ T-cell co-cultures. Tumor-cell pretreatment or tumor-selective dosing is important because systemic JAK inhibition could also alter T-cell function. Constitutive IRF1 or PD-L1 rescue, or persistence of T-cell resistance despite confirmed suppression of tumor-cell JAK–STAT1 signaling, would challenge the mechanism.",
+      "FINAL DRUG": "delgocitinib",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "cdf7e63b18c986c4fbe6d14968349c772fa2de8fbcf5e1c69488d922edd8ea68",
+  "public_context_hash": "5f04b0b2074a6dabc8df2292e6061b5eb5dde81f78323cbbd95bfca99cf2802f",
+  "answer_hash": "c8e0cb19171d3aaa6c1b773249a011a7f549c7052267736c4063d225ae9dc89d"
+}

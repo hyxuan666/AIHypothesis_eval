@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "method": "bioverge",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "selected": "H0002",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0002",
+    "tcga": "PAAD",
+    "drug_id": "DC4816",
+    "claimed_targets": [
+      "CHRM3",
+      "muscarinic receptor signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Test umeclidinium in CHRM3-dependent pancreatic adenocarcinoma",
+      "SUMMARY": "Umeclidinium may inhibit growth in a subset of pancreatic adenocarcinomas by antagonizing CHRM3-dependent muscarinic signaling.",
+      "HYPOTHESIS": "In pancreatic adenocarcinoma models with functional CHRM3-dependent signaling, umeclidinium will reduce receptor-proximal signaling and tumor-cell growth at concentrations that achieve CHRM3 target engagement. The effect will be greater in CHRM3-high, functionally dependent models than in CHRM3-low models, and CHRM3 loss will diminish the response while CHRM3 re-expression restores it.",
+      "RATIONALE": "Umeclidinium is an approved muscarinic-receptor antagonist, making CHRM3 antagonism a plausible intervention, but the supplied records do not establish CHRM3 expression or functional dependency in PAAD, nor do they provide umeclidinium-specific potency or target-engagement data. Therefore, cancer selectivity and achievable exposure are explicit assumptions to test, not established premises. First establish CHRM3 expression and functional signaling in PAAD cell models and patient-derived organoids, then measure umeclidinium concentration-response curves alongside receptor-proximal pathway readouts and growth/viability. Include CHRM3-low models, CHRM3 knockout and re-expression controls, and verify target engagement at the tested concentrations. Relative to vehicle, a target-engagement-linked growth reduction enriched in CHRM3-high dependent models, lost after CHRM3 knockout and restored by re-expression, would support the hypothesis. No CHRM3 engagement at achievable concentrations, comparable suppression in CHRM3-null models, or growth inhibition without pathway modulation would refute the proposed mechanism.",
+      "FINAL DRUG": "umeclidinium",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "fa80dc81362ceb0dac83e74f19da66c4162ae1db031b9a23dc9eda2f1aaf6358",
+  "answer_hash": "c236665b1c2685302649589e0cbf9f80a7a179dd25f30bd4d71963897cc22548"
+}

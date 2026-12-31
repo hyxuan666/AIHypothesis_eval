@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "method": "generate_rank",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "selected": "H0001",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0001",
+    "tcga": "PAAD",
+    "drug_id": "DC5797",
+    "candidate_schema_version": 2,
+    "primary_target": "BTK",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "BTK",
+      "NF-κB signaling",
+      "TRAF1"
+    ],
+    "mechanism": "Rilzabrutinib directly inhibits BTK, proposed here as an upstream signaling node in tumor-associated immune and stromal cells. BTK inhibition is expected to reduce downstream inflammatory signaling, weaken TRAF1-associated NF-κB activation, lower cytokine-mediated support of NOP10-high PAAD cells, and consequently reduce tumor-cell invasion and growth. The mechanism requires BTK activity to be functionally coupled to the NOP10–TRAF1–NF-κB state rather than merely correlating with it.",
+    "prediction": "Compared with vehicle and NOP10-low PAAD co-cultures, rilzabrutinib-treated NOP10-high PAAD organoid–immune/stromal co-cultures should show greater reductions in phospho-BTK, phospho-p65, TRAF1-dependent inflammatory output, organoid expansion, and invasion; BTK knockdown should produce a similar phenotype. The hypothesis would be refuted if rilzabrutinib inhibits NOP10-high and NOP10-low models equally, fails to reduce BTK/NF-κB pathway activity, or retains full activity in tumor-only organoids lacking the proposed immune/stromal compartment.",
+    "rationale": "The supplied PAAD study identifies NOP10 overexpression as a malignant-state marker and reports that NOP10 directly interacts with and regulates TRAF1 to activate NF-κB, with effects on proliferation, migration, and invasion. This provides a cancer-specific inflammatory signaling context, but it does not establish BTK involvement or show that rilzabrutinib treats PAAD. The proposed mechanism assumes that BTK activity in tumor-associated B cells, myeloid cells, or other stromal immune compartments contributes to the TRAF1/NF-κB state; this assumption is directly testable by measuring BTK phosphorylation, TRAF1, phospho-p65, cytokine output, and invasion after rilzabrutinib exposure. The most informative experiment would compare NOP10-high and NOP10-low PAAD organoid–immune/stromal co-cultures, with tumor-only organoids and BTK-independent controls, and test whether genetic or pharmacologic BTK blockade phenocopies rilzabrutinib.",
+    "parents": [],
+    "operator": "seed",
+    "lineage": {},
+    "claimed_targets": [
+      "BTK",
+      "NF-κB signaling",
+      "TRAF1"
+    ],
+    "support": [
+      {
+        "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+        "claim": "This source supports the PAAD-specific premise that NOP10 is overexpressed and promotes malignant behavior through direct regulation of TRAF1 and NF-κB signaling; it does not establish BTK or rilzabrutinib activity.",
+        "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Rilzabrutinib targeting of a BTK–NF-κB inflammatory state in NOP10-high PAAD",
+      "SUMMARY": "Rilzabrutinib may suppress progression of NOP10-high pancreatic adenocarcinoma by inhibiting BTK-dependent inflammatory NF-κB signaling in tumor-associated immune and stromal cells.",
+      "HYPOTHESIS": "NOP10-high PAAD tumors will be selectively dependent on BTK-supported inflammatory signaling that sustains the NOP10–TRAF1–NF-κB program. Rilzabrutinib should therefore reduce NF-κB activity and invasive growth preferentially in NOP10-high tumor–immune/stromal co-cultures, whereas NOP10-low models or BTK-independent cultures should show weaker responses.",
+      "RATIONALE": "The supplied PAAD study identifies NOP10 overexpression as a malignant-state marker and reports that NOP10 directly interacts with and regulates TRAF1 to activate NF-κB, with effects on proliferation, migration, and invasion. This provides a cancer-specific inflammatory signaling context, but it does not establish BTK involvement or show that rilzabrutinib treats PAAD. The proposed mechanism assumes that BTK activity in tumor-associated B cells, myeloid cells, or other stromal immune compartments contributes to the TRAF1/NF-κB state; this assumption is directly testable by measuring BTK phosphorylation, TRAF1, phospho-p65, cytokine output, and invasion after rilzabrutinib exposure. The most informative experiment would compare NOP10-high and NOP10-low PAAD organoid–immune/stromal co-cultures, with tumor-only organoids and BTK-independent controls, and test whether genetic or pharmacologic BTK blockade phenocopies rilzabrutinib.",
+      "FINAL DRUG": "rilzabrutinib",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "6d37a6041e9e5b3c77ffb206b46cc91bb65b1f60e4d3faa1e01c30d59232e846",
+  "public_context_hash": "4acdc4d30b6cb9ee3e6168ca64ee619fb437d62a461ace0e99a359770f6b68b2",
+  "answer_hash": "f1061fad5184d1404d4bbd1c9a7a9134bced107b654326a9860bbc353dd4b053"
+}

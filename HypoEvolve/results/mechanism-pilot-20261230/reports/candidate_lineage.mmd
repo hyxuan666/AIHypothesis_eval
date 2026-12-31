@@ -1,0 +1,359 @@
+flowchart TD
+    subgraph g0_case["legacy_v1_gpt6luna/C003/bioverge"]
+    g0_n0["H0001 / bioverge_revise"]
+    g0_n1["H0002 / bioverge_revise"]
+    g0_n0 --> g0_n1
+    style g0_n1 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g1_case["legacy_v1_gpt6luna/C003/co_scientist"]
+    g1_n0["H0001 / seed"]
+    g1_n1["H0002 / seed"]
+    g1_n2["H0003 / seed"]
+    g1_n3["H0004 / grounding"]
+    g1_n0 --> g1_n3
+    g1_n4["H0005 / coherence"]
+    g1_n1 --> g1_n4
+    style g1_n3 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g2_case["legacy_v1_gpt6luna/C003/cycleresearcher"]
+    g2_n0["H0001 / seed"]
+    g2_n1["H0002 / seed"]
+    g2_n2["H0003 / seed"]
+    style g2_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g3_case["legacy_v1_gpt6luna/C003/direct"]
+    g3_n0["H0001 / seed"]
+    style g3_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g4_case["legacy_v1_gpt6luna/C003/evodiverse"]
+    g4_n0["H0001 / seed"]
+    g4_n1["H0002 / seed"]
+    g4_n2["H0003 / seed"]
+    g4_n3["H0004 / seed"]
+    g4_n4["H0005 / refine"]
+    g4_n2 --> g4_n4
+    g4_n0 --> g4_n4
+    g4_n5["H0006 / recombine"]
+    g4_n1 --> g4_n5
+    g4_n3 --> g4_n5
+    g4_n6["H0007 / refine"]
+    g4_n2 --> g4_n6
+    g4_n0 --> g4_n6
+    g4_n7["H0008 / recombine"]
+    g4_n5 --> g4_n7
+    g4_n3 --> g4_n7
+    g4_n8["H0009 / refine"]
+    g4_n0 --> g4_n8
+    g4_n3 --> g4_n8
+    g4_n9["H0010 / recombine"]
+    g4_n2 --> g4_n9
+    g4_n5 --> g4_n9
+    g4_n10["H0011 / refine"]
+    g4_n3 --> g4_n10
+    g4_n9 --> g4_n10
+    g4_n11["H0012 / restart"]
+    style g4_n2 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g5_case["legacy_v1_gpt6luna/C003/generate_rank"]
+    g5_n0["H0001 / seed"]
+    g5_n1["H0002 / seed"]
+    end
+
+    subgraph g6_case["legacy_v1_gpt6luna/C003/hypoevolve"]
+    g6_n0["H0001 / seed"]
+    g6_n1["H0002 / seed"]
+    g6_n2["H0003 / seed"]
+    g6_n3["H0004 / combination"]
+    g6_n1 --> g6_n3
+    g6_n0 --> g6_n3
+    g6_n4["H0005 / combination"]
+    g6_n1 --> g6_n4
+    g6_n0 --> g6_n4
+    g6_n5["H0006 / drug_substitution"]
+    g6_n4 --> g6_n5
+    g6_n6["H0007 / inspiration"]
+    g6_n4 --> g6_n6
+    g6_n3 --> g6_n6
+    style g6_n3 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g7_case["legacy_v1_gpt6luna/C003/moose_chem"]
+    g7_n0["H0001 / moose_mutation"]
+    g7_n1["H0002 / moose_mutation"]
+    g7_n0 --> g7_n1
+    g7_n2["H0003 / moose_mutation"]
+    g7_n3["H0004 / moose_mutation"]
+    g7_n2 --> g7_n3
+    g7_n4["H0005 / moose_recombine"]
+    g7_n1 --> g7_n4
+    g7_n3 --> g7_n4
+    g7_n5["H0006 / moose_recombine"]
+    g7_n1 --> g7_n5
+    g7_n3 --> g7_n5
+    g7_n4 --> g7_n5
+    g7_n6["H0007 / moose_mutation"]
+    g7_n7["H0008 / moose_mutation"]
+    g7_n6 --> g7_n7
+    g7_n8["H0009 / moose_mutation"]
+    g7_n9["H0010 / moose_mutation"]
+    g7_n8 --> g7_n9
+    g7_n10["H0011 / moose_recombine"]
+    g7_n7 --> g7_n10
+    g7_n9 --> g7_n10
+    g7_n11["H0012 / moose_recombine"]
+    g7_n7 --> g7_n11
+    g7_n9 --> g7_n11
+    g7_n10 --> g7_n11
+    g7_n12["H0013 / moose_mutation"]
+    g7_n13["H0014 / moose_mutation"]
+    g7_n12 --> g7_n13
+    g7_n14["H0015 / moose_mutation"]
+    g7_n15["H0016 / moose_mutation"]
+    g7_n14 --> g7_n15
+    g7_n16["H0017 / moose_recombine"]
+    g7_n13 --> g7_n16
+    g7_n15 --> g7_n16
+    g7_n17["H0018 / moose_recombine"]
+    g7_n13 --> g7_n17
+    g7_n15 --> g7_n17
+    g7_n16 --> g7_n17
+    g7_n18["H0019 / moose_inter_recombine"]
+    g7_n1 --> g7_n18
+    g7_n9 --> g7_n18
+    g7_n19["H0020 / moose_inter_recombine"]
+    g7_n1 --> g7_n19
+    g7_n9 --> g7_n19
+    g7_n18 --> g7_n19
+    g7_n20["H0021 / moose_inter_recombine"]
+    g7_n1 --> g7_n20
+    g7_n13 --> g7_n20
+    g7_n21["H0022 / moose_inter_recombine"]
+    g7_n1 --> g7_n21
+    g7_n13 --> g7_n21
+    g7_n20 --> g7_n21
+    style g7_n1 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g8_case["legacy_v1_gpt6luna/C003/tree_of_thoughts"]
+    g8_n0["H0001 / tree_complete"]
+    end
+
+    subgraph g9_case["legacy_v1_gpt6luna/C020/bioverge"]
+    g9_n0["H0001 / bioverge_revise"]
+    g9_n1["H0002 / bioverge_revise"]
+    g9_n0 --> g9_n1
+    style g9_n1 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g10_case["legacy_v1_gpt6luna/C020/co_scientist"]
+    g10_n0["H0001 / seed"]
+    g10_n1["H0002 / seed"]
+    g10_n2["H0003 / seed"]
+    g10_n3["H0004 / grounding"]
+    g10_n0 --> g10_n3
+    g10_n4["H0005 / coherence"]
+    g10_n1 --> g10_n4
+    style g10_n4 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g11_case["legacy_v1_gpt6luna/C020/cycleresearcher"]
+    g11_n0["H0001 / seed"]
+    end
+
+    subgraph g12_case["legacy_v1_gpt6luna/C020/direct"]
+    g12_n0["H0001 / seed"]
+    style g12_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g13_case["legacy_v1_gpt6luna/C020/evodiverse"]
+    g13_n0["H0001 / seed"]
+    g13_n1["H0002 / seed"]
+    g13_n2["H0003 / seed"]
+    g13_n3["H0004 / seed"]
+    g13_n4["H0005 / refine"]
+    g13_n2 --> g13_n4
+    g13_n0 --> g13_n4
+    g13_n5["H0006 / recombine"]
+    g13_n1 --> g13_n5
+    g13_n3 --> g13_n5
+    g13_n6["H0007 / refine"]
+    g13_n3 --> g13_n6
+    g13_n0 --> g13_n6
+    g13_n7["H0008 / recombine"]
+    g13_n5 --> g13_n7
+    g13_n4 --> g13_n7
+    g13_n8["H0009 / refine"]
+    g13_n0 --> g13_n8
+    g13_n4 --> g13_n8
+    g13_n9["H0010 / recombine"]
+    g13_n3 --> g13_n9
+    g13_n5 --> g13_n9
+    g13_n10["H0011 / refine"]
+    g13_n0 --> g13_n10
+    g13_n9 --> g13_n10
+    style g13_n1 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g14_case["legacy_v1_gpt6luna/C020/generate_rank"]
+    g14_n0["H0001 / seed"]
+    g14_n1["H0002 / seed"]
+    g14_n2["H0003 / seed"]
+    style g14_n1 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g15_case["legacy_v1_gpt6luna/C020/hypoevolve"]
+    g15_n0["H0001 / seed"]
+    g15_n1["H0002 / seed"]
+    g15_n2["H0003 / seed"]
+    g15_n3["H0004 / combination"]
+    g15_n1 --> g15_n3
+    g15_n0 --> g15_n3
+    g15_n4["H0005 / combination"]
+    g15_n0 --> g15_n4
+    g15_n1 --> g15_n4
+    g15_n5["H0006 / drug_substitution"]
+    g15_n1 --> g15_n5
+    g15_n6["H0007 / inspiration"]
+    g15_n0 --> g15_n6
+    g15_n3 --> g15_n6
+    style g15_n6 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g16_case["legacy_v1_gpt6luna/C020/moose_chem"]
+    empty["没有有效候选；见失败日志"]
+    end
+
+    subgraph g17_case["legacy_v1_gpt6luna/C020/tree_of_thoughts"]
+    g17_n0["H0001 / tree_complete"]
+    end
+
+    subgraph g18_case["new_v2_gpt5.6luna/C003/direct"]
+    g18_n0["H0001 / seed"]
+    style g18_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g19_case["new_v2_gpt5.6luna/C003/generate_rank"]
+    g19_n0["H0001 / seed"]
+    g19_n1["H0002 / seed"]
+    g19_n2["H0003 / seed"]
+    style g19_n1 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g20_case["new_v2_initial_failure/C003/bioverge"]
+    empty["没有有效候选；见失败日志"]
+    end
+
+    subgraph g21_case["new_v2_initial_failure/C003/hypoevolve"]
+    empty["没有有效候选；见失败日志"]
+    end
+
+    subgraph g22_case["new_v2_initial_failure/C003/evodiverse"]
+    g22_n0["H0001 / seed"]
+    g22_n1["H0003 / seed"]
+    g22_n2["H0004 / seed"]
+    g22_n3["H0006 / recombine"]
+    g22_n2 --> g22_n3
+    end
+
+    subgraph g23_case["new_v2_gpt5.6luna/C020/direct"]
+    g23_n0["H0001 / seed"]
+    style g23_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g24_case["new_v2_gpt5.6luna/C020/generate_rank"]
+    g24_n0["H0001 / seed"]
+    g24_n1["H0002 / seed"]
+    g24_n2["H0003 / seed"]
+    style g24_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g25_case["new_v2_gpt5.6luna/C020/bioverge"]
+    g25_n0["H0001 / bioverge_revise"]
+    style g25_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g26_case["new_v2_gpt5.6luna/C020/hypoevolve"]
+    g26_n0["H0001 / seed"]
+    g26_n1["H0002 / seed"]
+    g26_n2["H0003 / seed"]
+    g26_n3["H0004 / combination"]
+    g26_n0 --> g26_n3
+    g26_n1 --> g26_n3
+    g26_n4["H0005 / combination"]
+    g26_n0 --> g26_n4
+    g26_n1 --> g26_n4
+    g26_n5["H0006 / drug_substitution"]
+    g26_n4 --> g26_n5
+    g26_n6["H0007 / inspiration"]
+    g26_n3 --> g26_n6
+    g26_n4 --> g26_n6
+    style g26_n5 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g27_case["new_v2_gpt5.6luna/C020/evodiverse"]
+    g27_n0["H0001 / seed"]
+    g27_n1["H0002 / seed"]
+    g27_n2["H0003 / seed"]
+    g27_n3["H0004 / seed"]
+    g27_n4["H0006 / recombine"]
+    g27_n1 --> g27_n4
+    g27_n3 --> g27_n4
+    g27_n5["H0007 / refine"]
+    g27_n2 --> g27_n5
+    g27_n3 --> g27_n5
+    g27_n6["H0009 / refine"]
+    g27_n5 --> g27_n6
+    g27_n0 --> g27_n6
+    g27_n7["H0010 / recombine"]
+    g27_n3 --> g27_n7
+    g27_n4 --> g27_n7
+    g27_n8["H0011 / refine"]
+    g27_n6 --> g27_n8
+    g27_n0 --> g27_n8
+    g27_n9["H0012 / restart"]
+    style g27_n6 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g28_case["new_v2_gpt5.6luna/C003/bioverge"]
+    g28_n0["H0001 / bioverge_revise"]
+    style g28_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g29_case["new_v2_gpt5.6luna/C003/hypoevolve"]
+    g29_n0["H0001 / seed"]
+    g29_n1["H0002 / seed"]
+    g29_n2["H0003 / seed"]
+    g29_n3["H0004 / combination"]
+    g29_n1 --> g29_n3
+    g29_n0 --> g29_n3
+    g29_n4["H0005 / combination"]
+    g29_n0 --> g29_n4
+    g29_n1 --> g29_n4
+    g29_n5["H0006 / drug_substitution"]
+    g29_n1 --> g29_n5
+    g29_n6["H0007 / inspiration"]
+    g29_n1 --> g29_n6
+    g29_n2 --> g29_n6
+    style g29_n6 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end
+
+    subgraph g30_case["new_v2_gpt5.6luna/C003/evodiverse"]
+    g30_n0["H0001 / seed"]
+    g30_n1["H0003 / seed"]
+    g30_n2["H0004 / seed"]
+    g30_n3["H0005 / refine"]
+    g30_n1 --> g30_n3
+    g30_n0 --> g30_n3
+    g30_n4["H0006 / recombine"]
+    g30_n2 --> g30_n4
+    g30_n5["H0009 / refine"]
+    g30_n0 --> g30_n5
+    g30_n1 --> g30_n5
+    g30_n6["H0012 / restart"]
+    style g30_n0 fill:#c5f0d1,stroke:#166534,stroke-width:3px
+    end

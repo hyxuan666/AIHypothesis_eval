@@ -1,0 +1,114 @@
+{
+  "api_calls": 0,
+  "policy": "offline replay only; no frozen pool or selector changed",
+  "items": [
+    {
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/evodiverse",
+      "call_id": 13,
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "normalized_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "restored_to_frozen_pool": false,
+      "passes_original_scorer_after_packing": true
+    },
+    {
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/evodiverse",
+      "call_id": 15,
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "normalized_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 2,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "restored_to_frozen_pool": false,
+      "passes_original_scorer_after_packing": true
+    },
+    {
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/evodiverse",
+      "call_id": 19,
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "normalized_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "restored_to_frozen_pool": false,
+      "passes_original_scorer_after_packing": true
+    },
+    {
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/evodiverse",
+      "call_id": 21,
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "normalized_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "restored_to_frozen_pool": false,
+      "passes_original_scorer_after_packing": true
+    },
+    {
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/evodiverse",
+      "call_id": 10,
+      "raw_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "normalized_scores": {
+        "task_fit": 3,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "restored_to_frozen_pool": false,
+      "passes_original_scorer_after_packing": true
+    },
+    {
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/evodiverse",
+      "call_id": 16,
+      "raw_scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "normalized_scores": {
+        "task_fit": 2,
+        "mechanistic_coherence": 3,
+        "testability": 4,
+        "evidence_support": 2
+      },
+      "restored_to_frozen_pool": false,
+      "passes_original_scorer_after_packing": true
+    }
+  ]
+}

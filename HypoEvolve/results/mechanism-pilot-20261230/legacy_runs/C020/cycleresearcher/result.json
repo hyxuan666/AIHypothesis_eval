@@ -1,0 +1,276 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Repurposing umeclidinium to test muscarinic M3 dependence in pancreatic adenocarcinoma",
+        "idea": "A subset of pancreatic adenocarcinomas with high CHRM3 expression may use muscarinic M3 signaling to sustain proliferative signaling. Umeclidinium, a muscarinic receptor antagonist, is predicted to reduce growth preferentially in CHRM3-high models, with the effect attenuated when CHRM3 is depleted.",
+        "mechanism": "Umeclidinium antagonizes muscarinic receptors, including M3; if CHRM3-expressing PAAD cells depend on M3 signaling, receptor blockade should reduce downstream proliferative signaling and growth. CHRM3 depletion is expected to diminish the drug-associated effect if this proposed receptor-mediated mechanism is correct.",
+        "principle": "Umeclidinium antagonizes muscarinic receptors, including M3; if CHRM3-expressing PAAD cells depend on M3 signaling, receptor blockade should reduce downstream proliferative signaling and growth. CHRM3 depletion is expected to diminish the drug-associated effect if this proposed receptor-mediated mechanism is correct.",
+        "rationale": "Umeclidinium is an allowed approved drug whose muscarinic-receptor antagonism provides a testable entry point to investigate cholinergic signaling in pancreatic adenocarcinoma. The proposed cancer-specific dependency is an assumption to test, not an established finding in the supplied literature; the supplied records do not establish CHRM3 as a PAAD dependency or demonstrate umeclidinium activity in PAAD. Test this in a panel of patient-derived PAAD organoids stratified by CHRM3 expression, measuring growth and downstream signaling after umeclidinium exposure, alongside CHRM3 knockdown and vehicle controls. A stronger effect in CHRM3-high models and loss of that effect after CHRM3 depletion would support the hypothesis; no expression-linked response or persistence after CHRM3 depletion would argue against it.",
+        "prediction": "Compared with vehicle-treated controls, umeclidinium will reduce growth more in CHRM3-high than in CHRM3-low PAAD organoids; CHRM3 knockdown in CHRM3-high models will attenuate that reduction. Similar responses across expression groups or an unchanged response after CHRM3 knockdown would refute the proposed CHRM3-dependent explanation.",
+        "choice": "umeclidinium",
+        "support": [],
+        "summary": "Test whether muscarinic M3 receptor blockade by umeclidinium suppresses growth in CHRM3-expressing pancreatic adenocarcinoma models.",
+        "targets": [
+          "CHRM3",
+          "muscarinic receptor signaling"
+        ]
+      },
+      "parents": [],
+      "operator": "seed"
+    }
+  },
+  "selected": null,
+  "selection_rule": null,
+  "valid_candidates": 1,
+  "distinct_choices": 1,
+  "submission": null,
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8782,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 896,
+        "output_tokens_details": {
+          "reasoning_tokens": 383
+        },
+        "total_tokens": 9678,
+        "attribution": {
+          "items": {
+            "msg_01d5d0a347b81297016b339a3d5e3087d0a0ef384d45e7ab3b": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_01d5d0a347b81297016b339a4550e087d0aaa743a2e82f051a": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 513,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 513
+                }
+              ]
+            },
+            "rs_01d5d0a347b81297016b339a3ee9f487d08f02defa116594bd": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 383
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1354,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8782,
+        "completion_tokens": 896
+      },
+      "status": "responded",
+      "prompt_hash": "49bfc197b41cf111fe3bac6f8f57aee9c8a70f67f1cbd64b00628712dea0c466",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 18.937999999994645,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "reviewer",
+      "usage": {
+        "input_tokens": 9361,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 470,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9831,
+        "attribution": {
+          "items": {
+            "msg_0d5669135e34ff4f016b339a507db887d0b4edb6c947580a9d": {
+              "input_tokens": 7961,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7961,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0d5669135e34ff4f016b339a50c4d887d0beb2f426c965ebf5": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 470,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 470
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1398,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9361,
+        "completion_tokens": 470
+      },
+      "status": "responded",
+      "prompt_hash": "28874fd2a56d5282b8d4cacba8209cabb9c25fdfbde6ad17fecc400f584a0274",
+      "model_role": "review",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 10.437000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 18143,
+    "completion_tokens": 1366,
+    "total_tokens": 19509
+  },
+  "budget": {
+    "max_calls": 128,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "cycleresearcher",
+  "method_label": "CycleResearcher-inspired/general-llm-controlled-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "review": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "failed",
+  "error": "ValueError: Evidence score must be zero for an uncited idea",
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "task_id": "C020",
+  "method_details": null,
+  "elapsed_seconds": 29.375
+}

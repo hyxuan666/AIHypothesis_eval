@@ -1,0 +1,3156 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Testing muscarinic M3 blockade in CHRM3-high breast carcinoma",
+        "idea": "In breast invasive carcinoma models with high CHRM3 expression and demonstrable M3-receptor signaling, umeclidinium will reduce proliferative signaling and growth by antagonizing CHRM3. This effect should be stronger in CHRM3-high than CHRM3-low models and should be diminished by CHRM3 loss, making receptor dependence a falsifiable part of the hypothesis.",
+        "mechanism": "Umeclidinium antagonizes muscarinic M3 receptors → reduced CHRM3-dependent signaling in receptor-active breast carcinoma cells → reduced proliferative signaling → slower tumor-cell growth. The proposed receptor dependence and growth effect remain to be demonstrated in breast cancer.",
+        "principle": "Umeclidinium antagonizes muscarinic M3 receptors → reduced CHRM3-dependent signaling in receptor-active breast carcinoma cells → reduced proliferative signaling → slower tumor-cell growth. The proposed receptor dependence and growth effect remain to be demonstrated in breast cancer.",
+        "rationale": "Umeclidinium is an approved long-acting muscarinic antagonist with activity at M3 receptors, making CHRM3 a plausible pharmacologic link to test. The supplied literature does not establish CHRM3 as a breast-cancer dependency or show that umeclidinium has antitumor activity; this is therefore a candidate mechanism, not an established treatment effect. Test it across breast cancer models stratified by CHRM3 abundance and functional receptor signaling, with vehicle and CHRM3-knockout controls. Measure proximal signaling and proliferation or viability, and verify that the concentrations tested are pharmacologically relevant. The hypothesis would be weakened or refuted if CHRM3-high models show no selective response, or if CHRM3 loss does not reduce umeclidinium's effect.",
+        "prediction": "Compared with vehicle, pharmacologically relevant umeclidinium exposure will reduce proximal M3 signaling and growth more in CHRM3-high, receptor-active breast cancer models than in CHRM3-low models; CHRM3 knockout will attenuate the response. A lack of preferential response in CHRM3-high models, or persistence of the response after CHRM3 knockout, would refute or substantially weaken the proposed mechanism.",
+        "choice": "umeclidinium",
+        "support": [],
+        "summary": "Umeclidinium may suppress growth in CHRM3-high breast invasive carcinoma by blocking tumor-cell muscarinic M3 signaling.",
+        "targets": [
+          "CHRM3"
+        ]
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0002": {
+      "candidate_id": "H0002",
+      "idea": {
+        "title": "Testing COX inhibition in immune-excluded triple-negative breast cancer",
+        "idea": "In triple-negative breast cancer models with high PTGS2/COX-2 activity and elevated PGE2, bromfenac will reduce PGE2 signaling and increase effector T-cell infiltration or activity. These effects should be greater in PTGS2-high than PTGS2-low models and diminished by restoring PGE2 signaling; failure of that biomarker- and pathway-dependent response would refute the hypothesis.",
+        "mechanism": "Bromfenac inhibits cyclooxygenase activity → reduced COX-derived PGE2 in PTGS2-high TNBC → reduced prostaglandin-associated immune suppression or exclusion → increased effector T-cell activity and reduced tumor growth. The proposed tumor-context dependency and the contribution of PGE2 to the response remain to be established.",
+        "principle": "Bromfenac inhibits cyclooxygenase activity → reduced COX-derived PGE2 in PTGS2-high TNBC → reduced prostaglandin-associated immune suppression or exclusion → increased effector T-cell activity and reduced tumor growth. The proposed tumor-context dependency and the contribution of PGE2 to the response remain to be established.",
+        "rationale": "Bromfenac is an NSAID with cyclooxygenase-inhibitory activity, providing a pharmacologic route to test whether COX-derived prostaglandins support an immune-excluded breast tumor state. The supplied breast-cancer review describes immune exclusion in TNBC, but the supplied records do not establish PTGS2/PGE2 dependence or bromfenac activity in breast cancer; those are premises to test, not demonstrated findings. Compare PTGS2-high and PTGS2-low TNBC models treated with vehicle or pharmacologically relevant bromfenac, measuring PGE2, effector T-cell infiltration or function, and tumor growth. Include a PGE2 add-back or pathway-rescue condition. A lack of preferential response in PTGS2-high models, no reduction in PGE2, or persistence of the proposed immune effect despite PGE2 rescue would weaken or refute the mechanism.",
+        "prediction": "Compared with vehicle, bromfenac will lower PGE2 and increase effector T-cell infiltration or activity, with a larger effect in PTGS2-high than PTGS2-low TNBC models; PGE2 add-back will attenuate these effects. No PTGS2-associated difference, no PGE2 reduction, or failure of PGE2 add-back to attenuate the response would refute or substantially weaken the proposed mechanism.",
+        "choice": "bromfenac",
+        "support": [
+          {
+            "source_id": "PMID:43238195",
+            "claim": "The supplied review identifies immune exclusion as a feature of TNBC, supporting the relevance of testing an immune-modulating mechanism in this subtype; it does not establish COX/PGE2 involvement or bromfenac efficacy.",
+            "quote": "In TNBC, CAFs drive immune exclusion and support survival under DNA damage-targeted therapies."
+          }
+        ],
+        "summary": "Bromfenac may reduce prostaglandin-supported immune exclusion and tumor growth in a subset of triple-negative breast invasive carcinomas.",
+        "targets": [
+          "PTGS2",
+          "COX-derived PGE2 signaling"
+        ]
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0003": {
+      "candidate_id": "H0003",
+      "idea": {
+        "title": "Testing SGLT2 inhibition in SLC5A2-expressing breast carcinoma",
+        "idea": "In breast invasive carcinoma models with functional SLC5A2-mediated glucose uptake, bexagliflozin will reduce glucose uptake and tumor-cell growth. The effect should be greater in SLC5A2-high than SLC5A2-low models and attenuated by SLC5A2 loss, making transporter dependence a falsifiable component of the hypothesis.",
+        "mechanism": "Bexagliflozin inhibits SGLT2 → functional SLC5A2-mediated glucose uptake is reduced in SLC5A2-expressing breast carcinoma cells → reduced glucose availability limits growth in models dependent on that uptake route. Whether breast carcinoma models have this functional dependency, and whether the drug can inhibit it at relevant concentrations, remain to be demonstrated.",
+        "principle": "Bexagliflozin inhibits SGLT2 → functional SLC5A2-mediated glucose uptake is reduced in SLC5A2-expressing breast carcinoma cells → reduced glucose availability limits growth in models dependent on that uptake route. Whether breast carcinoma models have this functional dependency, and whether the drug can inhibit it at relevant concentrations, remain to be demonstrated.",
+        "rationale": "Bexagliflozin is an SGLT2 inhibitor, so SLC5A2 provides a direct pharmacologic link to test rather than assuming that general metabolic stress explains a response. The supplied literature does not establish SLC5A2 as a breast-cancer dependency or show that bexagliflozin has antitumor activity; the proposed expression-defined dependency is an assumption to investigate. First confirm SLC5A2 expression and functional transporter activity in a panel of breast cancer models, then compare pharmacologically relevant bexagliflozin exposure with vehicle in SLC5A2-high and SLC5A2-low models. Measure glucose uptake and growth, and include SLC5A2 knockout or knockdown controls. The hypothesis would be weakened or refuted if SLC5A2-high models do not show preferential effects, if glucose uptake is unchanged, or if SLC5A2 loss does not attenuate the response.",
+        "prediction": "Compared with vehicle, pharmacologically relevant bexagliflozin exposure will reduce glucose uptake and growth more in SLC5A2-high, transporter-active breast carcinoma models than in SLC5A2-low models; SLC5A2 loss will attenuate the effect. No preferential response in SLC5A2-high models, no measurable reduction in glucose uptake, or persistence of the effect after SLC5A2 loss would refute or substantially weaken the hypothesis.",
+        "choice": "bexagliflozin",
+        "support": [],
+        "summary": "Bexagliflozin may impair glucose uptake and growth in breast invasive carcinoma models that express functional SLC5A2.",
+        "targets": [
+          "SLC5A2"
+        ]
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0004": {
+      "candidate_id": "H0004",
+      "idea": {
+        "title": "Testing bromfenac in PTGS2-high, immune-excluded triple-negative breast carcinoma",
+        "idea": "In PTGS2-high triple-negative breast invasive carcinoma models with elevated COX-derived PGE2, bromfenac will lower PGE2 and increase effector T-cell activity, with a stronger response than in PTGS2-low models. Restoring PGE2 signaling will attenuate these effects; absence of preferential activity in PTGS2-high models or failure of PGE2 rescue to reverse the immune response would weaken the hypothesis.",
+        "mechanism": "Bromfenac inhibits cyclooxygenase activity → lower COX-derived PGE2 in PTGS2-high TNBC → reduced PGE2-associated immune suppression or exclusion → increased effector T-cell activity and potentially reduced tumor growth.",
+        "principle": "Bromfenac inhibits cyclooxygenase activity → lower COX-derived PGE2 in PTGS2-high TNBC → reduced PGE2-associated immune suppression or exclusion → increased effector T-cell activity and potentially reduced tumor growth.",
+        "rationale": "Of the supplied parent hypotheses, the bromfenac proposal offers a testable biomarker-stratified mechanism that connects a drug action to an immune-excluded TNBC context; the umeclidinium parent proposes CHRM3 dependence, but the supplied records provide no breast-cancer-specific evidence for CHRM3. The supplied breast-cancer review describes immune exclusion in TNBC, but does not establish PTGS2/PGE2 dependence or bromfenac activity in breast cancer, so these remain assumptions to test. Compare vehicle and pharmacologically relevant bromfenac in PTGS2-high and PTGS2-low TNBC models, measuring PGE2, effector T-cell infiltration or function, and tumor growth; include PGE2 add-back as a pathway-rescue control. No reduction in PGE2, no stronger response in PTGS2-high models, or failure of PGE2 add-back to attenuate the proposed immune effects would refute or substantially weaken the mechanism.",
+        "prediction": "Compared with vehicle and PTGS2-low models, bromfenac-treated PTGS2-high TNBC models will show a larger reduction in PGE2 and a larger increase in effector T-cell infiltration or function. PGE2 add-back will attenuate the immune effects; no PTGS2-associated response difference, no PGE2 reduction, or failure of add-back to attenuate the effects would refute or substantially weaken the hypothesis.",
+        "choice": "bromfenac",
+        "support": [
+          {
+            "source_id": "PMID:43238195",
+            "claim": "This review supports the relevance of immune exclusion as a TNBC context, but does not establish PTGS2/PGE2 dependence or bromfenac efficacy.",
+            "quote": "In TNBC, CAFs drive immune exclusion and support survival under DNA damage-targeted therapies."
+          }
+        ],
+        "summary": "Bromfenac may reduce PGE2-associated immune suppression and tumor growth in PTGS2-high triple-negative breast invasive carcinoma.",
+        "targets": [
+          "PTGS2",
+          "COX-derived PGE2 signaling"
+        ]
+      },
+      "parents": [
+        "H0002",
+        "H0001"
+      ],
+      "operator": "combination",
+      "generation": 1,
+      "reproduction_parents": [
+        "H0002",
+        "H0001"
+      ],
+      "operators": [
+        "combination"
+      ]
+    },
+    "H0005": {
+      "candidate_id": "H0005",
+      "idea": {
+        "title": "Testing bromfenac in PTGS2-high, immune-excluded triple-negative breast cancer",
+        "idea": "In PTGS2-high triple-negative breast cancer models with measurable COX-derived PGE2, bromfenac will reduce PGE2 signaling and increase effector T-cell infiltration or activity, with a larger effect than in PTGS2-low models. Restoring PGE2 signaling will attenuate these effects; absence of PTGS2-associated response or failure of PGE2 rescue to reverse them would weaken the proposed mechanism.",
+        "mechanism": "Bromfenac inhibits cyclooxygenase activity → COX-derived PGE2 decreases in PTGS2-high TNBC → PGE2-associated immune suppression or exclusion is reduced → effector T-cell infiltration or activity increases, potentially slowing tumor growth. The proposed dependence on PTGS2/PGE2 in TNBC remains to be established.",
+        "principle": "Bromfenac inhibits cyclooxygenase activity → COX-derived PGE2 decreases in PTGS2-high TNBC → PGE2-associated immune suppression or exclusion is reduced → effector T-cell infiltration or activity increases, potentially slowing tumor growth. The proposed dependence on PTGS2/PGE2 in TNBC remains to be established.",
+        "rationale": "The supplied breast-cancer review describes immune exclusion in TNBC, making an immune-modulating hypothesis relevant to this subtype, but it does not establish that PTGS2/PGE2 drives that state or that bromfenac is active in breast cancer. Bromfenac's cyclooxygenase-inhibitory activity provides a testable pharmacologic premise, not demonstrated breast-cancer efficacy. Compare vehicle and pharmacologically relevant bromfenac exposure in PTGS2-high and PTGS2-low TNBC models, measuring PGE2, effector T-cell infiltration or function, and tumor growth; include PGE2 add-back or another pathway-rescue condition. Preferential PGE2 reduction and immune effects in PTGS2-high models, attenuated by rescue, would support the hypothesis. No PGE2 reduction, no preferential response, or persistence of the immune effect despite rescue would argue against it.",
+        "prediction": "Compared with vehicle, bromfenac will lower PGE2 and increase effector T-cell infiltration or activity more in PTGS2-high than PTGS2-low TNBC models; PGE2 add-back will attenuate these effects. No preferential effect in PTGS2-high models, no PGE2 decrease, or failure of PGE2 add-back to attenuate the response would refute or substantially weaken the hypothesis.",
+        "choice": "bromfenac",
+        "support": [
+          {
+            "source_id": "PMID:43238195",
+            "claim": "The review supports the relevance of testing immune exclusion in TNBC, but does not establish a COX/PGE2 mechanism or bromfenac efficacy.",
+            "quote": "In TNBC, CAFs drive immune exclusion and support survival under DNA damage-targeted therapies."
+          }
+        ],
+        "summary": "Bromfenac may weaken PGE2-associated immune exclusion in PTGS2-high triple-negative breast invasive carcinoma, a biomarker-defined possibility that can be tested with pathway rescue.",
+        "targets": [
+          "PTGS2",
+          "COX-derived PGE2 signaling"
+        ]
+      },
+      "parents": [
+        "H0002",
+        "H0001"
+      ],
+      "operator": "combination",
+      "generation": 1,
+      "reproduction_parents": [
+        "H0002",
+        "H0001"
+      ],
+      "operators": [
+        "combination"
+      ]
+    },
+    "H0006": {
+      "candidate_id": "H0006",
+      "idea": {
+        "title": "Testing satralizumab in IL6/STAT3-active breast invasive carcinoma",
+        "idea": "In breast invasive carcinoma models with elevated IL6/STAT3 activity, satralizumab-mediated IL6R blockade will reduce STAT3 activation and tumor-cell growth more than in pathway-low models. Restoring downstream STAT3 activity should attenuate the growth effect; no pathway suppression or no preferential response in pathway-high models would weaken the hypothesis.",
+        "mechanism": "Satralizumab blocks IL6R signaling → JAK/STAT3 pathway activity decreases in IL6/STAT3-active breast invasive carcinoma → STAT3-associated tumor-cell growth is reduced. The proposed IL6R dependence and drug activity in this cancer remain to be established.",
+        "principle": "Satralizumab blocks IL6R signaling → JAK/STAT3 pathway activity decreases in IL6/STAT3-active breast invasive carcinoma → STAT3-associated tumor-cell growth is reduced. The proposed IL6R dependence and drug activity in this cancer remain to be established.",
+        "rationale": "This substitutes satralizumab for bromfenac while retaining a testable hypothesis that interrupting a tumor-associated signaling pathway can alter tumor behavior; it does not retain bromfenac's COX/PGE2 mechanism, because the supplied context provides no basis for claiming satralizumab inhibits COX or PGE2. The supplied breast-cancer study identifies STAT3 and IL6 as nodes in a breast cancer-associated network and reports experimental involvement of propionate in JAK2/STAT3 modulation in breast cancer models. That supports pathway relevance, not satralizumab efficacy or IL6R dependence in breast cancer. Test satralizumab versus control in pathway-high and pathway-low models, measuring IL6R pathway engagement, phospho-STAT3, and growth, with a downstream STAT3-restoration condition. Preferential phospho-STAT3 reduction and growth inhibition in pathway-high models, reversed by STAT3 restoration, would support the hypothesis; absent target engagement, absent preferential activity, or persistence of growth inhibition despite restored STAT3 would argue against it.",
+        "prediction": "Compared with control, satralizumab will reduce phospho-STAT3 and tumor-cell growth more in IL6/STAT3-high than pathway-low breast cancer models; restoring downstream STAT3 activity will attenuate the growth effect. Failure to reduce phospho-STAT3, no preferential effect in pathway-high models, or failure of STAT3 restoration to attenuate the effect would refute or substantially weaken the hypothesis.",
+        "choice": "satralizumab",
+        "support": [
+          {
+            "source_id": "PMID:43016947",
+            "claim": "The supplied study identifies IL6 and STAT3 as breast cancer-associated network nodes and reports experimental involvement of JAK2/STAT3 modulation in breast cancer models; it does not establish satralizumab efficacy.",
+            "quote": "The findings indicated that the genes STAT3, HIF1A, and IL6 served as key nodes connecting SCFA signalling and cancer formation."
+          }
+        ],
+        "summary": "Satralizumab may reduce IL6R-mediated STAT3 signaling in IL6/STAT3-active breast invasive carcinoma, a pathway-directed hypothesis testable against IL6/STAT3-low models.",
+        "targets": [
+          "IL6R",
+          "JAK/STAT3 signaling"
+        ]
+      },
+      "parents": [
+        "H0005"
+      ],
+      "operator": "drug_substitution",
+      "generation": 2,
+      "reproduction_parents": [
+        "H0005"
+      ],
+      "operators": [
+        "drug_substitution"
+      ]
+    },
+    "H0007": {
+      "candidate_id": "H0007",
+      "idea": {
+        "title": "Testing COMT inhibition in estrogen-dependent breast cancer",
+        "idea": "In ER-positive breast cancer models with measurable catechol-estrogen turnover, opicapone will inhibit COMT-mediated methylation and increase catechol-estrogen or quinone-associated DNA damage. This effect should be stronger in estrogen-dependent models than in ER-negative models and should diminish when catechol-estrogen production is reduced.",
+        "mechanism": "Opicapone inhibits COMT activity → COMT-mediated methylation of catechol estrogens decreases → catechol-estrogen/quinone-associated DNA damage increases in models with active estrogen metabolism → growth impairment may occur preferentially in ER-positive breast cancer models. The proposed metabolite shift and tumor-selective consequence remain to be demonstrated.",
+        "principle": "Opicapone inhibits COMT activity → COMT-mediated methylation of catechol estrogens decreases → catechol-estrogen/quinone-associated DNA damage increases in models with active estrogen metabolism → growth impairment may occur preferentially in ER-positive breast cancer models. The proposed metabolite shift and tumor-selective consequence remain to be demonstrated.",
+        "rationale": "Opicapone is a COMT inhibitor, so its proposed connection to breast cancer is through estrogen metabolism rather than generic cytotoxicity. Catechol estrogens can be metabolized through COMT-mediated methylation; the proposal is that blocking this route shifts the balance toward reactive metabolites and measurable DNA damage in tumors with active estrogen metabolism. The supplied records establish the relevance of ER-positive disease and endocrine biology, but do not establish COMT dependence, opicapone activity in breast cancer, or this proposed metabolic shift. Test vehicle versus opicapone in ER-positive and ER-negative models while measuring COMT activity, methylated and unmethylated catechol-estrogen metabolites, and DNA-damage markers; include estrogen-depletion or catechol-estrogen-formation blockade as a pathway control. No COMT target engagement, no metabolite shift, or DNA damage that persists despite reducing catechol-estrogen production would weaken or refute the mechanism.",
+        "prediction": "Compared with vehicle, opicapone-treated ER-positive models with measurable catechol-estrogen turnover will show reduced COMT activity, a lower ratio of methylated to unmethylated catechol-estrogen metabolites, and increased DNA-damage markers; these changes will be smaller in ER-negative models and attenuated by reducing catechol-estrogen production. Failure to inhibit COMT or produce the predicted metabolite shift, or persistence of DNA damage after the pathway control, would refute or substantially weaken the hypothesis.",
+        "choice": "opicapone",
+        "support": [
+          {
+            "source_id": "PMID:43238859",
+            "claim": "The review supports the relevance of ER-positive breast cancer and estrogen-receptor biology as context, but does not establish a COMT mechanism or opicapone activity.",
+            "quote": "Somatic mutations in the ligand-binding domain of ESR1 are important drivers of acquired resistance to aromatase inhibitors in estrogen receptor-positive (ER+)/human epidermal growth factor receptor 2-negative (HER2-) metastatic breast cancer (BC)."
+          }
+        ],
+        "summary": "Opicapone may alter catechol-estrogen metabolism in estrogen-receptor-positive breast cancer, creating a testable metabolic vulnerability.",
+        "targets": [
+          "COMT",
+          "catechol-estrogen metabolism"
+        ]
+      },
+      "parents": [
+        "H0005",
+        "H0004"
+      ],
+      "operator": "inspiration",
+      "generation": 2,
+      "reproduction_parents": [
+        "H0005",
+        "H0004"
+      ],
+      "operators": [
+        "inspiration"
+      ]
+    }
+  },
+  "selected": "H0004",
+  "selection_rule": "final retained population Bradley-Terry maximum",
+  "valid_candidates": 7,
+  "distinct_choices": 5,
+  "submission": {
+    "task_id": "C003",
+    "candidate_id": "H0004",
+    "tcga": "BRCA",
+    "drug_id": "DC401",
+    "claimed_targets": [
+      "PTGS2",
+      "COX-derived PGE2 signaling"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43238195",
+        "claim": "This review supports the relevance of immune exclusion as a TNBC context, but does not establish PTGS2/PGE2 dependence or bromfenac efficacy.",
+        "quote": "In TNBC, CAFs drive immune exclusion and support survival under DNA damage-targeted therapies."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Testing bromfenac in PTGS2-high, immune-excluded triple-negative breast carcinoma",
+      "SUMMARY": "Bromfenac may reduce PGE2-associated immune suppression and tumor growth in PTGS2-high triple-negative breast invasive carcinoma.",
+      "HYPOTHESIS": "In PTGS2-high triple-negative breast invasive carcinoma models with elevated COX-derived PGE2, bromfenac will lower PGE2 and increase effector T-cell activity, with a stronger response than in PTGS2-low models. Restoring PGE2 signaling will attenuate these effects; absence of preferential activity in PTGS2-high models or failure of PGE2 rescue to reverse the immune response would weaken the hypothesis.",
+      "RATIONALE": "Of the supplied parent hypotheses, the bromfenac proposal offers a testable biomarker-stratified mechanism that connects a drug action to an immune-excluded TNBC context; the umeclidinium parent proposes CHRM3 dependence, but the supplied records provide no breast-cancer-specific evidence for CHRM3. The supplied breast-cancer review describes immune exclusion in TNBC, but does not establish PTGS2/PGE2 dependence or bromfenac activity in breast cancer, so these remain assumptions to test. Compare vehicle and pharmacologically relevant bromfenac in PTGS2-high and PTGS2-low TNBC models, measuring PGE2, effector T-cell infiltration or function, and tumor growth; include PGE2 add-back as a pathway-rescue control. No reduction in PGE2, no stronger response in PTGS2-high models, or failure of PGE2 add-back to attenuate the proposed immune effects would refute or substantially weaken the mechanism.",
+      "FINAL DRUG": "bromfenac",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 7420,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 976,
+        "output_tokens_details": {
+          "reasoning_tokens": 482
+        },
+        "total_tokens": 8396,
+        "attribution": {
+          "items": {
+            "msg_0f5a57152ed9c467016b3396ef198487d0bbd3ce4c44a54036": {
+              "input_tokens": 6053,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6053,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0f5a57152ed9c467016b3396f8500087d0819a9dc14fb88bcc": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 494,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 494
+                }
+              ]
+            },
+            "rs_0f5a57152ed9c467016b3396ef8bc087d0b18351c7be52ceaa": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 482
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1365,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7420,
+        "completion_tokens": 976
+      },
+      "status": "responded",
+      "prompt_hash": "ab6541d7e519a9768e5e71702b8be0729147179ecbb4b87316bf6ae16d04c546",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 19.593999999997322,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 7925,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1154,
+        "output_tokens_details": {
+          "reasoning_tokens": 502
+        },
+        "total_tokens": 9079,
+        "attribution": {
+          "items": {
+            "msg_029dd54f09d9bdf0016b339702d71487d0b45ab06238722db5": {
+              "input_tokens": 6558,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6558,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_029dd54f09d9bdf0016b33970c33b087d0a2c1e2b6f7f0ba42": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 652,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 652
+                }
+              ]
+            },
+            "rs_029dd54f09d9bdf0016b33970317f487d094959a03eab93472": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 502
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1365,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 7925,
+        "completion_tokens": 1154
+      },
+      "status": "responded",
+      "prompt_hash": "ab6541d7e519a9768e5e71702b8be0729147179ecbb4b87316bf6ae16d04c546",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 22.718999999997322,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 3,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8596,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1002,
+        "output_tokens_details": {
+          "reasoning_tokens": 425
+        },
+        "total_tokens": 9598,
+        "attribution": {
+          "items": {
+            "msg_06d07fb45ed4db40016b339719b37487d196131eb810ea456b": {
+              "input_tokens": 7229,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7229,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_06d07fb45ed4db40016b339721aa3887d1b617108ebf852499": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 577,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 577
+                }
+              ]
+            },
+            "rs_06d07fb45ed4db40016b33971a6c4c87d1bbd1d10e4cc9318c": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 425
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1365,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8596,
+        "completion_tokens": 1002
+      },
+      "status": "responded",
+      "prompt_hash": "ab6541d7e519a9768e5e71702b8be0729147179ecbb4b87316bf6ae16d04c546",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 20.343999999997322,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 4,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8335,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 152,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8487,
+        "attribution": {
+          "items": {
+            "msg_082c808b08f97621016b33972ebab487d1856b328058c35313": {
+              "input_tokens": 7224,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7224,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_082c808b08f97621016b33973030f487d1b6734559bb1f88f7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 152,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 152
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8335,
+        "completion_tokens": 152
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 5.547000000005937,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 5,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8276,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 413,
+        "output_tokens_details": {
+          "reasoning_tokens": 303
+        },
+        "total_tokens": 8689,
+        "attribution": {
+          "items": {
+            "msg_041f36d810ff36b7016b3397338f9c87d1a774db3beeb188d2": {
+              "input_tokens": 7165,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7165,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_041f36d810ff36b7016b339739573887d1b119929914936b31": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 110,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 110
+                }
+              ]
+            },
+            "rs_041f36d810ff36b7016b339736ae4c87d18498862c61d8ff34": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 303
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8276,
+        "completion_tokens": 413
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 9.59299999999348,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 6,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8441,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 146,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8587,
+        "attribution": {
+          "items": {
+            "msg_00f859e4277b6add016b33973d3e0087d28b40afe576b5ecf6": {
+              "input_tokens": 7330,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7330,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_00f859e4277b6add016b3397416d3c87d28b94a3d2230ad740": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 146,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 146
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8441,
+        "completion_tokens": 146
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 6.344000000011874,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 7,
+      "role": "generator:combination",
+      "usage": {
+        "input_tokens": 8728,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 642,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 9370,
+        "attribution": {
+          "items": {
+            "msg_022eac069edeae84016b33974398f487d291ddce42e7cbc4ab": {
+              "input_tokens": 7221,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7221,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_022eac069edeae84016b339744651087d2995ff2503b2a7eeb": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 642,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 642
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1505,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8728,
+        "completion_tokens": 642
+      },
+      "status": "responded",
+      "prompt_hash": "4ef728585e5ead9a17da43171c5fbe056c238dba2d84105f104546089034980f",
+      "model_role": "evolution",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 13.827999999994063,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 8,
+      "role": "generator:combination",
+      "usage": {
+        "input_tokens": 8728,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 776,
+        "output_tokens_details": {
+          "reasoning_tokens": 123
+        },
+        "total_tokens": 9504,
+        "attribution": {
+          "items": {
+            "msg_063e3a77cad97292016b339751665c87d19212b161041ff43b": {
+              "input_tokens": 7221,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7221,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_063e3a77cad97292016b3397540e5487d1b4ef139b46d2fb15": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 653,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 653
+                }
+              ]
+            },
+            "rs_063e3a77cad97292016b339751c99487d1bcf320e009cf2e98": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 123
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1505,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8728,
+        "completion_tokens": 776
+      },
+      "status": "responded",
+      "prompt_hash": "4ef728585e5ead9a17da43171c5fbe056c238dba2d84105f104546089034980f",
+      "model_role": "evolution",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 16.343999999997322,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 9,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8335,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 131,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8466,
+        "attribution": {
+          "items": {
+            "msg_0c9c414a54c1378b016b339761d4c487d2bfea8f3c3a0742a6": {
+              "input_tokens": 7224,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7224,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0c9c414a54c1378b016b3397623f9087d2ab9af3cf4fffddff": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 131,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 131
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8335,
+        "completion_tokens": 131
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.625,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 10,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8276,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 385,
+        "output_tokens_details": {
+          "reasoning_tokens": 287
+        },
+        "total_tokens": 8661,
+        "attribution": {
+          "items": {
+            "msg_0b9397cf59f4b46c016b339767040c87d1b6d00037120a025c": {
+              "input_tokens": 7165,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7165,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0b9397cf59f4b46c016b33976ca54487d1982d4807b1ed2c7e": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 98,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 98
+                }
+              ]
+            },
+            "rs_0b9397cf59f4b46c016b3397676cd487d189138b3a312ac4c4": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 287
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8276,
+        "completion_tokens": 385
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 10.062000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 11,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8307,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 147,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8454,
+        "attribution": {
+          "items": {
+            "msg_001d91966ed21d6c016b339770957c87d28b8b330b66640572": {
+              "input_tokens": 7196,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7196,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_001d91966ed21d6c016b339772ad9887d2ac124a485b0420cc": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 147,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 147
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8307,
+        "completion_tokens": 147
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 6.39100000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 12,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8337,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 230,
+        "output_tokens_details": {
+          "reasoning_tokens": 106
+        },
+        "total_tokens": 8567,
+        "attribution": {
+          "items": {
+            "msg_0a107137ef40bbdd016b339777875087d1bd21ed902dd49921": {
+              "input_tokens": 7226,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7226,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0a107137ef40bbdd016b33977b47ec87d19566e1391c744afc": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 124,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 124
+                }
+              ]
+            },
+            "rs_0a107137ef40bbdd016b33977941a487d19ce889bc0f53b3fd": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 106
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8337,
+        "completion_tokens": 230
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 8.577999999994063,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 13,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8441,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 134,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8575,
+        "attribution": {
+          "items": {
+            "msg_00fbf208b77e5764016b33977fc26087d18bc0f4181aaad4a6": {
+              "input_tokens": 7330,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7330,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_00fbf208b77e5764016b339780276087d19b1ac1d56f1769da": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 134,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 134
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8441,
+        "completion_tokens": 134
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.937999999994645,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 14,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8472,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 114,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8586,
+        "attribution": {
+          "items": {
+            "msg_042ef770b251fc3a016b339784de8887d1a3399ff3f6e1ee3a": {
+              "input_tokens": 7361,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7361,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_042ef770b251fc3a016b3397852cbc87d1a1cc10799dbc206d": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 114,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 114
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8472,
+        "completion_tokens": 114
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.672000000005937,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 15,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8502,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 195,
+        "output_tokens_details": {
+          "reasoning_tokens": 99
+        },
+        "total_tokens": 8697,
+        "attribution": {
+          "items": {
+            "msg_0db6a98a48fe1a14016b33978a103487d19707b5ffe1eb6152": {
+              "input_tokens": 7391,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7391,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0db6a98a48fe1a14016b33978c3d7087d199735c64c20040a3": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 96,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 96
+                }
+              ]
+            },
+            "rs_0db6a98a48fe1a14016b33978adf9087d1b2c8881b2b2c9fc2": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 99
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8502,
+        "completion_tokens": 195
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 6.9060000000026776,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 16,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8413,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 133,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8546,
+        "attribution": {
+          "items": {
+            "msg_0748ab1fda76381f016b3397905d4c87d1ad7b652584420d2e": {
+              "input_tokens": 7302,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7302,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0748ab1fda76381f016b339790bc5c87d18f61d8c02550e968": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 133,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 133
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8413,
+        "completion_tokens": 133
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.98399999999674,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 17,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8443,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 132,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8575,
+        "attribution": {
+          "items": {
+            "msg_083b67867af7f0cc016b339794c99487d18b7940d4e32eb126": {
+              "input_tokens": 7332,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7332,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_083b67867af7f0cc016b339795247887d1960a3f13b13b164a": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 132,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 132
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8443,
+        "completion_tokens": 132
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.39100000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 18,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8474,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 99,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8573,
+        "attribution": {
+          "items": {
+            "msg_0b0dcce21f145b55016b339799d52487d1bf0e74c3a5f5f4c6": {
+              "input_tokens": 7363,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7363,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0b0dcce21f145b55016b33979a843487d18a7df2daab4c6176": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 99,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 99
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8474,
+        "completion_tokens": 99
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.781999999991967,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 19,
+      "role": "generator:drug_substitution",
+      "usage": {
+        "input_tokens": 8135,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 937,
+        "output_tokens_details": {
+          "reasoning_tokens": 261
+        },
+        "total_tokens": 9072,
+        "attribution": {
+          "items": {
+            "msg_0f238bffe69e1a66016b33979ed7f487d1b9b075691069635a": {
+              "input_tokens": 6717,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 6717,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0f238bffe69e1a66016b3397a3f6c487d18b739c7257fc92d5": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 676,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 676
+                }
+              ]
+            },
+            "rs_0f238bffe69e1a66016b33979f265487d18665c34ee4722fc5": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 261
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1416,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8135,
+        "completion_tokens": 937
+      },
+      "status": "responded",
+      "prompt_hash": "88d4b6a975e7470b79593f7ecb65866ff159f8d09c4b4c4deb63805545afc9ee",
+      "model_role": "evolution",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 20.047000000005937,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 20,
+      "role": "generator:inspiration",
+      "usage": {
+        "input_tokens": 8773,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1137,
+        "output_tokens_details": {
+          "reasoning_tokens": 476
+        },
+        "total_tokens": 9910,
+        "attribution": {
+          "items": {
+            "msg_07e8c47e7bdc3b0e016b3397b3348887d194c4d8d47e163223": {
+              "input_tokens": 7360,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7360,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_07e8c47e7bdc3b0e016b3397bc428c87d1acb5cdbcd8c3254a": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 661,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 661
+                }
+              ]
+            },
+            "rs_07e8c47e7bdc3b0e016b3397b39ec887d1911b8f30f1c29e5d": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 476
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1411,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8773,
+        "completion_tokens": 1137
+      },
+      "status": "responded",
+      "prompt_hash": "1c28abb173d8d0a9a96d97cdfc0ac2322a5504d00871a1a9c4a5452e4d95ebf1",
+      "model_role": "evolution",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 24.077999999994063,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 21,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8474,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 100,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8574,
+        "attribution": {
+          "items": {
+            "msg_058afedc4a889460016b3397caa24487d1b1366da9178d0521": {
+              "input_tokens": 7363,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7363,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_058afedc4a889460016b3397cb6c1887d1a73657864173be2f": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 100,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 100
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8474,
+        "completion_tokens": 100
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.7810000000026776,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 22,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8502,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 100,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8602,
+        "attribution": {
+          "items": {
+            "msg_027e0f10a1577bf9016b3397cef97c87d1b50d5ae38447bcbb": {
+              "input_tokens": 7391,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7391,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_027e0f10a1577bf9016b3397cf6b2487d19fcf30ca55ddc3ce": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 100,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 100
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8502,
+        "completion_tokens": 100
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 3.9689999999973224,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 23,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8513,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 134,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8647,
+        "attribution": {
+          "items": {
+            "msg_0b1cd515e1dc9db2016b3397d3605c87d199350cff488ced6f": {
+              "input_tokens": 7402,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7402,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0b1cd515e1dc9db2016b3397d3c1e487d1af882f1beae90800": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 134,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 134
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8513,
+        "completion_tokens": 134
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 5.0,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 24,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8510,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 283,
+        "output_tokens_details": {
+          "reasoning_tokens": 187
+        },
+        "total_tokens": 8793,
+        "attribution": {
+          "items": {
+            "msg_03267e60f458754f016b3397d84b8887d187d62315ffeaf6e8": {
+              "input_tokens": 7399,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7399,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_03267e60f458754f016b3397dc1c3087d1af441c6acd0efd74": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 96,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 96
+                }
+              ]
+            },
+            "rs_03267e60f458754f016b3397d8abe487d1a970276ead605251": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 187
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8510,
+        "completion_tokens": 283
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 7.875,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 25,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8472,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 87,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8559,
+        "attribution": {
+          "items": {
+            "msg_0d4a42143c1adba9016b3397e0574887d1b36ed9abf979cdf4": {
+              "input_tokens": 7361,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7361,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0d4a42143c1adba9016b3397e1aad487d19f6be3f29b0c8bb5": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 87,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 87
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8472,
+        "completion_tokens": 87
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 5.375,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 26,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8483,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 149,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8632,
+        "attribution": {
+          "items": {
+            "msg_0d76115cbe64ba0f016b3397e6125487d1b5442a6b8c0c2464": {
+              "input_tokens": 7372,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7372,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0d76115cbe64ba0f016b3397e6759087d1b7f21e7a19f67398": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 149,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 149
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8483,
+        "completion_tokens": 149
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 5.703000000008615,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 27,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8480,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 438,
+        "output_tokens_details": {
+          "reasoning_tokens": 299
+        },
+        "total_tokens": 8918,
+        "attribution": {
+          "items": {
+            "msg_02d5b109365028df016b3397eac31087d1ac0a515ca354d649": {
+              "input_tokens": 7369,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7369,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_02d5b109365028df016b3397f0884487d19b4d466f51a63550": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 139,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 139
+                }
+              ]
+            },
+            "rs_02d5b109365028df016b3397eb5f4087d1bc98a2cec33da538": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 299
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8480,
+        "completion_tokens": 438
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 10.093999999997322,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 28,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8511,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 140,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8651,
+        "attribution": {
+          "items": {
+            "msg_0effdb9c2ee2fcec016b3397f5882c87d1b82d7838c54dbe3a": {
+              "input_tokens": 7400,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7400,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0effdb9c2ee2fcec016b3397f5f5f887d182c8468695a27b48": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 140,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 140
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8511,
+        "completion_tokens": 140
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 5.10899999999674,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 29,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8508,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 140,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8648,
+        "attribution": {
+          "items": {
+            "msg_07f021f7367611db016b3397f9edd887d1ad2a720b874744f2": {
+              "input_tokens": 7397,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7397,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_07f021f7367611db016b3397fa4ac087d1a376c2b04461b240": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 140,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 140
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8508,
+        "completion_tokens": 140
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.453000000008615,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 30,
+      "role": "pairwise",
+      "usage": {
+        "input_tokens": 8519,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 135,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 8654,
+        "attribution": {
+          "items": {
+            "msg_01a090c1ec302b9f016b3397fe832887d1913fb13932c10e04": {
+              "input_tokens": 7408,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7408,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_01a090c1ec302b9f016b3397fee20087d1a014e6c2c6656ed7": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 135,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 135
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1109,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8519,
+        "completion_tokens": 135
+      },
+      "status": "responded",
+      "prompt_hash": "b40d5e6a9d959e527cac469c0748acd02d2be41dbbd84627ec0ad557c50c8748",
+      "model_role": "comparison",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 4.48399999999674,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 252329,
+    "completion_tokens": 10741,
+    "total_tokens": 263070
+  },
+  "budget": {
+    "max_calls": 128,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "hypoevolve",
+  "method_label": "HypoEvolve/paper-reimplementation-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "comparison": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "evolution": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "c46024bca544ca5b92326f088310b29713c7db9ffbd799589a44ce8c2931f6b5",
+  "task_id": "C003",
+  "method_details": {
+    "config": {
+      "population": 3,
+      "offspring": 2,
+      "generations": 2,
+      "crossover_rate": 0.6,
+      "mutation_rate": 0.15,
+      "bt_prior": 0.5,
+      "parent_selection": "tournament"
+    },
+    "generations": [
+      {
+        "generation": 0,
+        "population": [
+          "H0001",
+          "H0002",
+          "H0003"
+        ],
+        "fitness": {
+          "H0001": 30.000000000000004,
+          "H0002": 90.0,
+          "H0003": 30.000000000000004
+        }
+      },
+      {
+        "generation": 1,
+        "offspring": [
+          "H0004",
+          "H0005"
+        ],
+        "population": [
+          "H0005",
+          "H0004",
+          "H0002"
+        ],
+        "fitness": {
+          "H0001": 46.72970674960269,
+          "H0002": 82.66940807578395,
+          "H0003": 20.600885174613374,
+          "H0004": 94.74878643133754,
+          "H0005": 107.28042565226454
+        }
+      },
+      {
+        "generation": 2,
+        "offspring": [
+          "H0006",
+          "H0007"
+        ],
+        "population": [
+          "H0004",
+          "H0006",
+          "H0002"
+        ],
+        "fitness": {
+          "H0005": 71.9823947055804,
+          "H0004": 117.81668539766619,
+          "H0002": 94.89954005613941,
+          "H0006": 117.81668539766619,
+          "H0007": 71.9823947055804
+        }
+      }
+    ],
+    "fitness_scale": 54.6143536014684
+  },
+  "elapsed_seconds": 275.625
+}

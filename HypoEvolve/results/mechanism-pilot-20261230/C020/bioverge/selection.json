@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "method": "bioverge",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "selected": "H0001",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0001",
+    "tcga": "PAAD",
+    "drug_id": "DC5797",
+    "candidate_schema_version": 2,
+    "primary_target": "BTK",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "BTK",
+      "NF-kB signaling"
+    ],
+    "mechanism": "Rilzabrutinib directly inhibits Bruton's tyrosine kinase (BTK) in tumor-associated macrophages and other myeloid cells. BTK blockade is expected to reduce downstream NF-kB and related inflammatory signaling, shift macrophages away from a tumor-supportive state, and thereby decrease paracrine support for PAAD-cell survival, migration, invasion, and remodeling of the tumor microenvironment. The proposed cancer selectivity derives from the dependence of PAAD on a macrophage-rich, immunosuppressive stroma, not from a claim that BTK inhibition is uniformly effective across cancers.",
+    "prediction": "Compared with vehicle-treated BTK-high PAAD organoid–macrophage co-cultures, rilzabrutinib-treated co-cultures should show reduced macrophage BTK/NF-kB activity, lower macrophage-derived tumor-supportive cytokines, diminished PAAD-cell invasion, and reduced organoid growth; BTK-low co-cultures and PAAD organoids cultured without macrophages should be less sensitive. The hypothesis would be refuted if rilzabrutinib fails to inhibit BTK signaling or macrophage-mediated invasion in BTK-high models, or if its effects are identical in macrophage-free cultures and unrelated to myeloid BTK activity.",
+    "rationale": "Pancreatic adenocarcinoma is characterized by a strongly immunosuppressive and desmoplastic microenvironment in which myeloid cells can support tumor growth, invasion, and treatment resistance. BTK is a direct signaling kinase in B cells and myeloid cells, making it a plausible pharmacologic node for disrupting tumor-associated macrophage activation rather than producing nonspecific tumor-cell cytotoxicity. The supplied PAAD literature supports the importance of microenvironment-linked and inflammatory signaling programs: the Treg-related glucose-metabolism study identifies immune and metabolic features associated with pancreatic carcinoma, while the NOP10 study shows that aberrant signaling can drive PAAD proliferation, migration, and invasion. These observations do not establish BTK dependence, so the proposed mechanism remains testable rather than proven. In patient-derived PAAD organoid–macrophage co-cultures or syngeneic models, rilzabrutinib should reduce macrophage BTK pathway activity, inflammatory tumor-supportive cytokines, cancer-cell invasion, and tumor growth preferentially in BTK-high myeloid contexts. BTK expression and pathway inhibition should provide biomarkers for response.",
+    "parents": [],
+    "operator": "bioverge_revise",
+    "lineage": {},
+    "claimed_targets": [
+      "BTK",
+      "NF-kB signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Rilzabrutinib targets BTK-dependent myeloid support in pancreatic adenocarcinoma",
+      "SUMMARY": "Rilzabrutinib may suppress pancreatic adenocarcinoma by inhibiting BTK-dependent tumor-associated macrophage signaling that sustains an immunosuppressive, invasion-permissive microenvironment.",
+      "HYPOTHESIS": "A BTK-dependent myeloid program is selectively required in a subset of pancreatic adenocarcinomas to maintain tumor-supportive macrophage states, inflammatory signaling, and invasive growth. Pharmacologic BTK inhibition with rilzabrutinib will reduce macrophage-mediated support of pancreatic cancer cells, with the greatest effect in tumors containing BTK-high myeloid cells.",
+      "RATIONALE": "Pancreatic adenocarcinoma is characterized by a strongly immunosuppressive and desmoplastic microenvironment in which myeloid cells can support tumor growth, invasion, and treatment resistance. BTK is a direct signaling kinase in B cells and myeloid cells, making it a plausible pharmacologic node for disrupting tumor-associated macrophage activation rather than producing nonspecific tumor-cell cytotoxicity. The supplied PAAD literature supports the importance of microenvironment-linked and inflammatory signaling programs: the Treg-related glucose-metabolism study identifies immune and metabolic features associated with pancreatic carcinoma, while the NOP10 study shows that aberrant signaling can drive PAAD proliferation, migration, and invasion. These observations do not establish BTK dependence, so the proposed mechanism remains testable rather than proven. In patient-derived PAAD organoid–macrophage co-cultures or syngeneic models, rilzabrutinib should reduce macrophage BTK pathway activity, inflammatory tumor-supportive cytokines, cancer-cell invasion, and tumor growth preferentially in BTK-high myeloid contexts. BTK expression and pathway inhibition should provide biomarkers for response.",
+      "FINAL DRUG": "rilzabrutinib",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "50519f7fca4eb1f9089345aaef959914da955caa4a84249da767c293ca08a41a",
+  "public_context_hash": "4acdc4d30b6cb9ee3e6168ca64ee619fb437d62a461ace0e99a359770f6b68b2",
+  "answer_hash": "d8c42095ce399f66f1b0e54d421237a4eeb40eab9b856bbc1b224a9872bfa704"
+}

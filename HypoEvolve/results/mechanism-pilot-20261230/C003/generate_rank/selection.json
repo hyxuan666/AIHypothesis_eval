@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "method": "generate_rank",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "input_hash": "4609661994e3786acc2dd7e78c579dc2b617d8530701ba6d7c3d8ad722e30e04",
+  "selected": "H0002",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0002",
+    "tcga": "BRCA",
+    "drug_id": "DC5410",
+    "candidate_schema_version": 2,
+    "primary_target": "AR",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "AR",
+      "androgen receptor signaling pathway"
+    ],
+    "mechanism": "Clascoterone binds and antagonizes AR, preventing androgen-dependent AR activation and recruitment of AR co-regulators to chromatin. In AR-high, ER/PR/HER2-negative breast cancer cells, this should suppress an AR transcriptional program involving genes such as FKBP5, KLK3, and NKX3-1, thereby reducing proliferative signaling and increasing cell-cycle arrest or apoptosis. The dependency is expected to be concentrated in the luminal androgen-receptor TNBC subset rather than across all breast invasive carcinomas.",
+    "prediction": "Compared with AR-low TNBC models, AR-high/LAR TNBC cell lines or patient-derived organoids treated with clascoterone should show greater loss of viability, reduced EdU incorporation, and decreased AR target-gene expression; ER-positive or AR-low controls should show substantially weaker effects at matched exposure. The hypothesis would be refuted if clascoterone has no preferential activity in AR-high models, fails to reduce AR transcriptional output, or remains equally cytotoxic after AR knockout or knockdown.",
+    "rationale": "Clascoterone directly antagonizes the androgen receptor (AR), providing a plausible way to target the AR-dependent luminal androgen-receptor subset of TNBC rather than producing nonspecific cytotoxicity across breast cancers. The supplied TNBC review describes TNBC as molecularly heterogeneous and lacking established targets, supporting biomarker-defined rather than unselected treatment; however, it does not establish clascoterone or AR as a breast-cancer therapy, so the proposed repurposing mechanism remains testable and corpus-relative novel. Testability is provided by comparing AR-high/LAR and AR-low TNBC cell lines or organoids: clascoterone should reduce AR target-gene expression, proliferation, and tumor growth preferentially in AR-high models, with weaker effects in AR-low models and loss of selectivity if AR is genetically depleted or transcriptionally inactive.",
+    "parents": [],
+    "operator": "seed",
+    "claimed_targets": [
+      "AR",
+      "androgen receptor signaling pathway"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43238197",
+        "claim": "This supplied review establishes TNBC as a heterogeneous breast-cancer subtype with limited established targets, supporting a biomarker-defined dependency hypothesis rather than an unselected breast-cancer mechanism.",
+        "quote": "Triple-negative breast cancer (TNBC) accounts for approximately 15-20% of all breast cancers and remains one of the most aggressive and therapeutically challenging subtypes."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Clascoterone blockade of androgen-receptor dependence in luminal androgen-receptor triple-negative breast cancer",
+      "SUMMARY": "Clascoterone may selectively suppress androgen-receptor-high luminal androgen-receptor triple-negative breast cancer by inhibiting AR-driven transcription and proliferation.",
+      "HYPOTHESIS": "AR-high, ER-negative, PR-negative, HER2-negative breast cancer cells are preferentially dependent on androgen-receptor signaling for survival and proliferation. Clascoterone-mediated AR antagonism will therefore reduce AR transcriptional activity and viability more strongly in AR-high luminal androgen-receptor TNBC models than in AR-low TNBC models.",
+      "RATIONALE": "Clascoterone directly antagonizes the androgen receptor (AR), providing a plausible way to target the AR-dependent luminal androgen-receptor subset of TNBC rather than producing nonspecific cytotoxicity across breast cancers. The supplied TNBC review describes TNBC as molecularly heterogeneous and lacking established targets, supporting biomarker-defined rather than unselected treatment; however, it does not establish clascoterone or AR as a breast-cancer therapy, so the proposed repurposing mechanism remains testable and corpus-relative novel. Testability is provided by comparing AR-high/LAR and AR-low TNBC cell lines or organoids: clascoterone should reduce AR target-gene expression, proliferation, and tumor growth preferentially in AR-high models, with weaker effects in AR-low models and loss of selectivity if AR is genetically depleted or transcriptionally inactive.",
+      "FINAL DRUG": "clascoterone",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "27f39d33e7a6c7f63d082522f74e82086e3dfb2e84fe936e86d6bf61f68c31bf",
+  "public_context_hash": "5f04b0b2074a6dabc8df2292e6061b5eb5dde81f78323cbbd95bfca99cf2802f",
+  "answer_hash": "3b78f106f762e82463ce2221ad191786c18e6e4e84fcc905dbe6c6a91fe32bd8"
+}

@@ -1,0 +1,238 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Umeclidinium blockade of CHRM3-dependent KRAS signaling in pancreatic adenocarcinoma",
+        "idea": "A subset of pancreatic adenocarcinomas with high CHRM3 expression or cholinergic stimulation is dependent on CHRM3-mediated transactivation of EGFR and downstream MAPK signaling to sustain proliferation and invasion. Umeclidinium should selectively inhibit this dependency, whereas CHRM3-low pancreatic cancer models and nonmalignant pancreatic epithelial controls should be less affected.",
+        "mechanism": "Umeclidinium antagonizes CHRM3 on pancreatic adenocarcinoma cells, preventing acetylcholine-driven muscarinic signaling and associated EGFR transactivation. This should reduce downstream RAS-RAF-MEK-ERK signaling in KRAS-driven PAAD cells, lowering proliferative and invasive transcriptional programs and ultimately impairing tumor-cell growth. The mechanism assumes that a subset of PAAD retains a functionally important CHRM3 input rather than merely expressing the receptor.",
+        "principle": "Umeclidinium antagonizes CHRM3 on pancreatic adenocarcinoma cells, preventing acetylcholine-driven muscarinic signaling and associated EGFR transactivation. This should reduce downstream RAS-RAF-MEK-ERK signaling in KRAS-driven PAAD cells, lowering proliferative and invasive transcriptional programs and ultimately impairing tumor-cell growth. The mechanism assumes that a subset of PAAD retains a functionally important CHRM3 input rather than merely expressing the receptor.",
+        "rationale": "Umeclidinium is a long-acting muscarinic receptor antagonist with primary functional activity at M3 receptors, encoded by CHRM3. Pancreatic adenocarcinoma commonly contains oncogenic KRAS-MAPK signaling, and neural or non-neuronal cholinergic inputs could provide an upstream receptor-mediated signal that reinforces this pathway; the proposed connection between CHRM3 blockade and KRAS-pathway output is mechanistic and remains to be tested rather than being treated as established. The hypothesis is cancer-contextual because it focuses on a lineage-specific epithelial tumor exposed to pancreatic cholinergic signaling, not on generic cytotoxicity. Testing should compare CHRM3-high and CHRM3-low pancreatic adenocarcinoma cell lines and organoids, measure phospho-EGFR, phospho-ERK, proliferation, invasion, and apoptosis after clinically relevant umeclidinium exposure, and determine whether CHRM3 knockout phenocopies the drug effect. Pharmacologic selectivity would be supported by preferential inhibition in CHRM3-high models and by reduced pathway signaling; lack of CHRM3-dependent differential sensitivity would refute the proposed mechanism.",
+        "prediction": "Compared with CHRM3-low PAAD models, CHRM3-high PAAD cells and organoids should show greater umeclidinium-mediated reductions in phospho-EGFR/phospho-ERK, proliferation, and invasion, with CHRM3 knockout producing a similar phenotype; the hypothesis would be refuted if umeclidinium has no CHRM3-expression-dependent activity, fails to suppress EGFR-ERK signaling, or remains equally cytotoxic in CHRM3-low controls.",
+        "choice": "umeclidinium",
+        "support": [],
+        "summary": "Umeclidinium may suppress a cholinergic growth circuit in pancreatic adenocarcinoma by antagonizing the muscarinic M3 receptor, CHRM3.",
+        "targets": [
+          "CHRM3",
+          "EGFR transactivation pathway",
+          "RAS-RAF-MEK-ERK signaling"
+        ],
+        "primary_target": "CHRM3",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed"
+    }
+  },
+  "selected": "H0001",
+  "selection_rule": "single independent proposal",
+  "valid_candidates": 1,
+  "distinct_choices": 1,
+  "submission": {
+    "task_id": "C020",
+    "candidate_id": "H0001",
+    "tcga": "PAAD",
+    "drug_id": "DC4816",
+    "candidate_schema_version": 2,
+    "primary_target": "CHRM3",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "CHRM3",
+      "EGFR transactivation pathway",
+      "RAS-RAF-MEK-ERK signaling"
+    ],
+    "mechanism": "Umeclidinium antagonizes CHRM3 on pancreatic adenocarcinoma cells, preventing acetylcholine-driven muscarinic signaling and associated EGFR transactivation. This should reduce downstream RAS-RAF-MEK-ERK signaling in KRAS-driven PAAD cells, lowering proliferative and invasive transcriptional programs and ultimately impairing tumor-cell growth. The mechanism assumes that a subset of PAAD retains a functionally important CHRM3 input rather than merely expressing the receptor.",
+    "prediction": "Compared with CHRM3-low PAAD models, CHRM3-high PAAD cells and organoids should show greater umeclidinium-mediated reductions in phospho-EGFR/phospho-ERK, proliferation, and invasion, with CHRM3 knockout producing a similar phenotype; the hypothesis would be refuted if umeclidinium has no CHRM3-expression-dependent activity, fails to suppress EGFR-ERK signaling, or remains equally cytotoxic in CHRM3-low controls.",
+    "rationale": "Umeclidinium is a long-acting muscarinic receptor antagonist with primary functional activity at M3 receptors, encoded by CHRM3. Pancreatic adenocarcinoma commonly contains oncogenic KRAS-MAPK signaling, and neural or non-neuronal cholinergic inputs could provide an upstream receptor-mediated signal that reinforces this pathway; the proposed connection between CHRM3 blockade and KRAS-pathway output is mechanistic and remains to be tested rather than being treated as established. The hypothesis is cancer-contextual because it focuses on a lineage-specific epithelial tumor exposed to pancreatic cholinergic signaling, not on generic cytotoxicity. Testing should compare CHRM3-high and CHRM3-low pancreatic adenocarcinoma cell lines and organoids, measure phospho-EGFR, phospho-ERK, proliferation, invasion, and apoptosis after clinically relevant umeclidinium exposure, and determine whether CHRM3 knockout phenocopies the drug effect. Pharmacologic selectivity would be supported by preferential inhibition in CHRM3-high models and by reduced pathway signaling; lack of CHRM3-dependent differential sensitivity would refute the proposed mechanism.",
+    "parents": [],
+    "operator": "seed",
+    "lineage": {},
+    "claimed_targets": [
+      "CHRM3",
+      "EGFR transactivation pathway",
+      "RAS-RAF-MEK-ERK signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Umeclidinium blockade of CHRM3-dependent KRAS signaling in pancreatic adenocarcinoma",
+      "SUMMARY": "Umeclidinium may suppress a cholinergic growth circuit in pancreatic adenocarcinoma by antagonizing the muscarinic M3 receptor, CHRM3.",
+      "HYPOTHESIS": "A subset of pancreatic adenocarcinomas with high CHRM3 expression or cholinergic stimulation is dependent on CHRM3-mediated transactivation of EGFR and downstream MAPK signaling to sustain proliferation and invasion. Umeclidinium should selectively inhibit this dependency, whereas CHRM3-low pancreatic cancer models and nonmalignant pancreatic epithelial controls should be less affected.",
+      "RATIONALE": "Umeclidinium is a long-acting muscarinic receptor antagonist with primary functional activity at M3 receptors, encoded by CHRM3. Pancreatic adenocarcinoma commonly contains oncogenic KRAS-MAPK signaling, and neural or non-neuronal cholinergic inputs could provide an upstream receptor-mediated signal that reinforces this pathway; the proposed connection between CHRM3 blockade and KRAS-pathway output is mechanistic and remains to be tested rather than being treated as established. The hypothesis is cancer-contextual because it focuses on a lineage-specific epithelial tumor exposed to pancreatic cholinergic signaling, not on generic cytotoxicity. Testing should compare CHRM3-high and CHRM3-low pancreatic adenocarcinoma cell lines and organoids, measure phospho-EGFR, phospho-ERK, proliferation, invasion, and apoptosis after clinically relevant umeclidinium exposure, and determine whether CHRM3 knockout phenocopies the drug effect. Pharmacologic selectivity would be supported by preferential inhibition in CHRM3-high models and by reduced pathway signaling; lack of CHRM3-dependent differential sensitivity would refute the proposed mechanism.",
+      "FINAL DRUG": "umeclidinium",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8888,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1664,
+        "output_tokens_details": {
+          "reasoning_tokens": 995
+        },
+        "total_tokens": 10552,
+        "attribution": {
+          "items": {
+            "msg_091d92b86f3bc579016b34bd80ac6887d0b6006f0631cb5553": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_091d92b86f3bc579016b34bd9310f887d0b536b99ad5d22b10": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 669,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 669
+                }
+              ]
+            },
+            "rs_091d92b86f3bc579016b34bd81110887d0831b1279f2b98d88": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_091d92b86f3bc579016b34bd8a5f5887d0b31324d68388605b": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 479
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1460,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8888,
+        "completion_tokens": 1664
+      },
+      "status": "responded",
+      "prompt_hash": "2e23181a293b535ab3478705bfabaf59fc3c5249ba8960729eda381849a020de",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 31.60899999999674,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 8888,
+    "completion_tokens": 1664,
+    "total_tokens": 10552
+  },
+  "budget": {
+    "max_calls": 40,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "direct",
+  "method_label": "Direct/controlled-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "task_id": "C020",
+  "method_details": {
+    "config": {}
+  },
+  "elapsed_seconds": 31.60899999999674,
+  "usage_summary": {
+    "prompt_tokens": 8888,
+    "completion_tokens": 1664,
+    "total_tokens": 10552,
+    "api_calls": 1,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "generation": {
+        "api_calls": 1,
+        "prompt_tokens": 8888,
+        "completion_tokens": 1664,
+        "total_tokens": 10552
+      }
+    },
+    "elapsed_seconds": 31.60899999999674,
+    "successful_candidates": 1,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

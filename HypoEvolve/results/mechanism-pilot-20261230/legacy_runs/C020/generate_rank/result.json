@@ -1,0 +1,544 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Test IL-6R blockade in inflammation-dependent pancreatic adenocarcinoma",
+        "idea": "In pancreatic adenocarcinomas with elevated IL-6R signaling, satralizumab will reduce tumor-cell STAT3 activation and impair organoid growth. The effect will be greater in IL-6-high than IL-6-low models and will be reversed by restoring downstream STAT3 activity.",
+        "mechanism": "Satralizumab blocks IL-6 receptor signaling; reduced IL-6R activity is predicted to lower downstream STAT3 activation in IL-6-pathway-active PAAD cells; reduced STAT3 activity is then predicted to impair tumor-organoid growth.",
+        "principle": "Satralizumab blocks IL-6 receptor signaling; reduced IL-6R activity is predicted to lower downstream STAT3 activation in IL-6-pathway-active PAAD cells; reduced STAT3 activity is then predicted to impair tumor-organoid growth.",
+        "rationale": "Satralizumab is an IL-6 receptor-blocking antibody, making IL-6R-to-STAT3 signaling a plausible intervention point. This is a testable, subset-specific hypothesis rather than an established PAAD dependency: the supplied records do not establish IL-6R dependence or satralizumab activity in PAAD. Test it in patient-derived PAAD organoids stratified by IL-6/IL-6R pathway activity, measuring phospho-STAT3 and growth against an isotype control; include STAT3 rescue to test whether growth effects are mediated through this pathway. A similar response in pathway-low organoids, or growth inhibition without reduced phospho-STAT3, would weaken the proposed mechanism.",
+        "prediction": "Compared with isotype control, satralizumab will reduce phospho-STAT3 and organoid growth more in IL-6/IL-6R-pathway-high PAAD models than in pathway-low models. Failure to reduce phospho-STAT3, equal effects in pathway-low models, or persistence of growth suppression after downstream STAT3 rescue would refute or weaken the proposed causal explanation.",
+        "choice": "satralizumab",
+        "support": [],
+        "summary": "Satralizumab may suppress IL-6R-dependent STAT3 signaling in a subset of pancreatic adenocarcinomas with an active inflammatory program.",
+        "targets": [
+          "IL6R",
+          "STAT3"
+        ]
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0002": {
+      "candidate_id": "H0002",
+      "idea": {
+        "title": "Testing muscarinic M3 blockade in pancreatic adenocarcinoma",
+        "idea": "In pancreatic adenocarcinoma models with high CHRM3 expression and measurable M3-dependent signaling, clidinium will reduce proliferative signaling and tumor-cell growth relative to vehicle. This effect will be weaker in CHRM3-low models and will be reversed by restoring downstream signaling independently of M3.",
+        "mechanism": "Clidinium antagonizes muscarinic receptors, proposed here to include tumor-cell M3 receptors encoded by CHRM3. If CHRM3 signaling sustains growth in a subset of pancreatic adenocarcinomas, receptor blockade should reduce downstream proliferative signaling and thereby decrease tumor-cell growth. This causal chain depends on the unverified assumptions that the relevant models express functional M3 receptors and that clidinium reaches and blocks them at experimentally achievable concentrations.",
+        "principle": "Clidinium antagonizes muscarinic receptors, proposed here to include tumor-cell M3 receptors encoded by CHRM3. If CHRM3 signaling sustains growth in a subset of pancreatic adenocarcinomas, receptor blockade should reduce downstream proliferative signaling and thereby decrease tumor-cell growth. This causal chain depends on the unverified assumptions that the relevant models express functional M3 receptors and that clidinium reaches and blocks them at experimentally achievable concentrations.",
+        "rationale": "Clidinium is an antimuscarinic drug, making muscarinic receptor blockade a testable route to interrupt a candidate tumor-cell growth dependency. The cancer-specific premise—that a subset of pancreatic adenocarcinomas is functionally dependent on CHRM3—is an assumption to establish rather than a conclusion supported by the supplied records. Test this in CHRM3-high and CHRM3-low pancreatic cancer cell models and patient-derived organoids, first confirming receptor expression and pathway engagement; compare clidinium with vehicle and include CHRM3 loss or downstream pathway rescue as mechanistic controls. A selective reduction in growth in CHRM3-high models, accompanied by reduced M3-linked signaling, would support the hypothesis; no expression-linked response or failure of pathway rescue to affect the response would refute the proposed mechanism. The supplied literature records do not provide direct evidence for clidinium or CHRM3 dependence in pancreatic adenocarcinoma.",
+        "prediction": "Compared with vehicle, clidinium will reduce proliferation and organoid growth more strongly in CHRM3-high, M3-signaling-positive pancreatic adenocarcinoma models than in CHRM3-low models, with a corresponding decrease in a prespecified M3-linked signaling readout. The hypothesis would be refuted if CHRM3-high models show no greater response than CHRM3-low models, or if growth inhibition persists without M3 pathway engagement and is not altered by CHRM3 loss or downstream rescue.",
+        "choice": "clidinium",
+        "support": [],
+        "summary": "Clidinium may inhibit growth of CHRM3-dependent pancreatic adenocarcinoma by blocking tumor-cell muscarinic M3 signaling.",
+        "targets": [
+          "CHRM3 (muscarinic M3 receptor)"
+        ]
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0003": {
+      "candidate_id": "H0003",
+      "idea": {
+        "title": "Testing muscarinic blockade against cholinergic growth signaling in PAAD",
+        "idea": "In PAAD models with active muscarinic receptor signaling, clidinium will reduce tumor-cell growth by attenuating receptor-driven pro-growth signaling. The effect should be stronger in muscarinic-signaling-high models than in low-activity models and should be reversible by restoring downstream signaling.",
+        "mechanism": "Clidinium blocks muscarinic acetylcholine receptors → reduces receptor-mediated signaling in PAAD cells with active cholinergic input → attenuates downstream pro-growth signaling → decreases tumor-cell proliferation. The proposed receptor dependence and downstream signaling link require experimental verification.",
+        "principle": "Clidinium blocks muscarinic acetylcholine receptors → reduces receptor-mediated signaling in PAAD cells with active cholinergic input → attenuates downstream pro-growth signaling → decreases tumor-cell proliferation. The proposed receptor dependence and downstream signaling link require experimental verification.",
+        "rationale": "Clidinium is an antimuscarinic drug, making muscarinic receptors a plausible pharmacological entry point for testing whether cholinergic signaling supports growth in PAAD. This is a proposed connection, not evidence that PAAD is uniformly dependent on muscarinic signaling or that clidinium has established antitumor activity. Test it first in PAAD cell lines and patient-derived organoids stratified by muscarinic receptor expression and pathway activity; measure proliferation, viability, and downstream signaling, with matched vehicle controls and a low-activity comparator. A selective effect in pathway-high models, coupled to pathway suppression, would support the hypothesis; no differential response or growth inhibition without pathway suppression would argue against it. The supplied literature records do not establish this drug–mechanism connection.",
+        "prediction": "Compared with vehicle-treated controls, clidinium will reduce proliferation and muscarinic-pathway readouts more strongly in PAAD models with high baseline muscarinic signaling than in low-activity models. The hypothesis would be refuted if pathway-high models show no reproducible clidinium response, or if growth inhibition occurs without suppression of muscarinic-pathway readouts.",
+        "choice": "clidinium",
+        "support": [],
+        "summary": "Clidinium may suppress growth of a cholinergic-signaling-dependent subset of pancreatic adenocarcinomas by blocking muscarinic receptor signaling.",
+        "targets": [
+          "Muscarinic acetylcholine receptors (CHRM1–CHRM5)"
+        ]
+      },
+      "parents": [],
+      "operator": "seed"
+    }
+  },
+  "selected": "H0002",
+  "selection_rule": "listwise ranking of the independent candidate pool",
+  "valid_candidates": 3,
+  "distinct_choices": 2,
+  "submission": {
+    "task_id": "C020",
+    "candidate_id": "H0002",
+    "tcga": "PAAD",
+    "drug_id": "DC676",
+    "claimed_targets": [
+      "CHRM3 (muscarinic M3 receptor)"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Testing muscarinic M3 blockade in pancreatic adenocarcinoma",
+      "SUMMARY": "Clidinium may inhibit growth of CHRM3-dependent pancreatic adenocarcinoma by blocking tumor-cell muscarinic M3 signaling.",
+      "HYPOTHESIS": "In pancreatic adenocarcinoma models with high CHRM3 expression and measurable M3-dependent signaling, clidinium will reduce proliferative signaling and tumor-cell growth relative to vehicle. This effect will be weaker in CHRM3-low models and will be reversed by restoring downstream signaling independently of M3.",
+      "RATIONALE": "Clidinium is an antimuscarinic drug, making muscarinic receptor blockade a testable route to interrupt a candidate tumor-cell growth dependency. The cancer-specific premise—that a subset of pancreatic adenocarcinomas is functionally dependent on CHRM3—is an assumption to establish rather than a conclusion supported by the supplied records. Test this in CHRM3-high and CHRM3-low pancreatic cancer cell models and patient-derived organoids, first confirming receptor expression and pathway engagement; compare clidinium with vehicle and include CHRM3 loss or downstream pathway rescue as mechanistic controls. A selective reduction in growth in CHRM3-high models, accompanied by reduced M3-linked signaling, would support the hypothesis; no expression-linked response or failure of pathway rescue to affect the response would refute the proposed mechanism. The supplied literature records do not provide direct evidence for clidinium or CHRM3 dependence in pancreatic adenocarcinoma.",
+      "FINAL DRUG": "clidinium",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8780,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 879,
+        "output_tokens_details": {
+          "reasoning_tokens": 404
+        },
+        "total_tokens": 9659,
+        "attribution": {
+          "items": {
+            "msg_0043e66c0d690c17016b33960043f887d09981983bd37d8788": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0043e66c0d690c17016b3396081bd487d0b4eaaf85682a3ad9": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 475,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 475
+                }
+              ]
+            },
+            "rs_0043e66c0d690c17016b339600c3cc87d0a6e88fc473ff9b4a": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 404
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1352,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8780,
+        "completion_tokens": 879
+      },
+      "status": "responded",
+      "prompt_hash": "7db843347f4bf0c3a45977baebe5baa14de6ed68786a5ee1d322cdff2b43ac83",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 18.110000000000582,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8780,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1048,
+        "output_tokens_details": {
+          "reasoning_tokens": 469
+        },
+        "total_tokens": 9828,
+        "attribution": {
+          "items": {
+            "msg_0e63015af8f7e55b016b339612845c87d09adc2f0da8b228d2": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0e63015af8f7e55b016b33961b776887d0a25e88f74e44049c": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 579,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 579
+                }
+              ]
+            },
+            "rs_0e63015af8f7e55b016b339612ea9c87d096245c2ebac4506a": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 469
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1352,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8780,
+        "completion_tokens": 1048
+      },
+      "status": "responded",
+      "prompt_hash": "7db843347f4bf0c3a45977baebe5baa14de6ed68786a5ee1d322cdff2b43ac83",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 21.186999999990803,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 3,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8780,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 954,
+        "output_tokens_details": {
+          "reasoning_tokens": 466
+        },
+        "total_tokens": 9734,
+        "attribution": {
+          "items": {
+            "msg_06dd4caf11a876d3016b339627a87487d0ae39bda631390e24": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_06dd4caf11a876d3016b339630c30487d0993468c3c991ddec": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 488,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 488
+                }
+              ]
+            },
+            "rs_06dd4caf11a876d3016b339628489487d0856835de1bcbe3ea": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 466
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1352,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8780,
+        "completion_tokens": 954
+      },
+      "status": "responded",
+      "prompt_hash": "7db843347f4bf0c3a45977baebe5baa14de6ed68786a5ee1d322cdff2b43ac83",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 22.40700000000652,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 4,
+      "role": "ranker",
+      "usage": {
+        "input_tokens": 10180,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 192,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 10372,
+        "attribution": {
+          "items": {
+            "msg_083ffafdcda4d3bf016b33963eb61487d08c7275fa260d3a6d": {
+              "input_tokens": 9079,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 9079,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_083ffafdcda4d3bf016b33963f459087d0ba626702d7e60893": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 192,
+              "content": [
+                {
+                  "input_tokens": 2,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 192
+                }
+              ]
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1099,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 10180,
+        "completion_tokens": 192
+      },
+      "status": "responded",
+      "prompt_hash": "9b30f68fc4ce125489d4aebb49a7d77178a0869734c501c0355dc9ef1b6add72",
+      "model_role": "ranking",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 6.264999999999418,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 36520,
+    "completion_tokens": 3073,
+    "total_tokens": 39593
+  },
+  "budget": {
+    "max_calls": 128,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "generate_rank",
+  "method_label": "Generate-Rank/controlled-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "ranking": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "task_id": "C020",
+  "method_details": {
+    "config": {
+      "candidates": 3
+    },
+    "pool": [
+      "H0001",
+      "H0002",
+      "H0003"
+    ],
+    "direct_selected": "H0001",
+    "ranking": [
+      "H0002",
+      "H0003",
+      "H0001"
+    ],
+    "random_selection_distribution": {
+      "H0001": 0.3333333333333333,
+      "H0002": 0.3333333333333333,
+      "H0003": 0.3333333333333333
+    }
+  },
+  "elapsed_seconds": 67.96899999999732
+}

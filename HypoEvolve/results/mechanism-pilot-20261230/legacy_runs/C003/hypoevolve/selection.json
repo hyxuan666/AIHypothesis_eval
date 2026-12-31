@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "method": "hypoevolve",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "c46024bca544ca5b92326f088310b29713c7db9ffbd799589a44ce8c2931f6b5",
+  "selected": "H0004",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0004",
+    "tcga": "BRCA",
+    "drug_id": "DC401",
+    "claimed_targets": [
+      "PTGS2",
+      "COX-derived PGE2 signaling"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43238195",
+        "claim": "This review supports the relevance of immune exclusion as a TNBC context, but does not establish PTGS2/PGE2 dependence or bromfenac efficacy.",
+        "quote": "In TNBC, CAFs drive immune exclusion and support survival under DNA damage-targeted therapies."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Testing bromfenac in PTGS2-high, immune-excluded triple-negative breast carcinoma",
+      "SUMMARY": "Bromfenac may reduce PGE2-associated immune suppression and tumor growth in PTGS2-high triple-negative breast invasive carcinoma.",
+      "HYPOTHESIS": "In PTGS2-high triple-negative breast invasive carcinoma models with elevated COX-derived PGE2, bromfenac will lower PGE2 and increase effector T-cell activity, with a stronger response than in PTGS2-low models. Restoring PGE2 signaling will attenuate these effects; absence of preferential activity in PTGS2-high models or failure of PGE2 rescue to reverse the immune response would weaken the hypothesis.",
+      "RATIONALE": "Of the supplied parent hypotheses, the bromfenac proposal offers a testable biomarker-stratified mechanism that connects a drug action to an immune-excluded TNBC context; the umeclidinium parent proposes CHRM3 dependence, but the supplied records provide no breast-cancer-specific evidence for CHRM3. The supplied breast-cancer review describes immune exclusion in TNBC, but does not establish PTGS2/PGE2 dependence or bromfenac activity in breast cancer, so these remain assumptions to test. Compare vehicle and pharmacologically relevant bromfenac in PTGS2-high and PTGS2-low TNBC models, measuring PGE2, effector T-cell infiltration or function, and tumor growth; include PGE2 add-back as a pathway-rescue control. No reduction in PGE2, no stronger response in PTGS2-high models, or failure of PGE2 add-back to attenuate the proposed immune effects would refute or substantially weaken the mechanism.",
+      "FINAL DRUG": "bromfenac",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "2eea9cfedc8e616ba6bcb1ace78da7f693cfac93504cfd18b9a0d3e973f832e5",
+  "answer_hash": "d0f05b0fb3553830815eb0b6ac3d20069cad9d905741b610d4f32fae3c7da297"
+}

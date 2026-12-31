@@ -1,0 +1,132 @@
+{
+  "scope": "all",
+  "valid_candidates": 2,
+  "evaluated_candidates": 2,
+  "coverage": 1.0,
+  "pool_complete": true,
+  "status": "complete",
+  "selected": "H0002",
+  "dimensions": {
+    "drug_target_grounding": {
+      "selected": 2,
+      "pool_best": 2,
+      "best_observed": 2,
+      "selection_loss": 0
+    },
+    "target_pathway_coherence": {
+      "selected": 2,
+      "pool_best": 2,
+      "best_observed": 2,
+      "selection_loss": 0
+    },
+    "pathway_cancer_relevance": {
+      "selected": 1,
+      "pool_best": 1,
+      "best_observed": 1,
+      "selection_loss": 0
+    },
+    "causal_reasoning_discipline": {
+      "selected": 4,
+      "pool_best": 4,
+      "best_observed": 4,
+      "selection_loss": 0
+    },
+    "testability_falsifiability": {
+      "selected": 4,
+      "pool_best": 4,
+      "best_observed": 4,
+      "selection_loss": 0
+    },
+    "evidence_support": {
+      "selected": 1,
+      "pool_best": 1,
+      "best_observed": 1,
+      "selection_loss": 0
+    },
+    "conditional_scientific_value": {
+      "selected": 3,
+      "pool_best": 3,
+      "best_observed": 3,
+      "selection_loss": 0
+    },
+    "experimental_feasibility": {
+      "selected": 4,
+      "pool_best": 4,
+      "best_observed": 4,
+      "selection_loss": 0
+    },
+    "mechanism_quality_mean": {
+      "selected": 2.6,
+      "pool_best": 2.6,
+      "best_observed": 2.6,
+      "selection_loss": 0.0
+    }
+  },
+  "selected_mechanism_quality": 2.6,
+  "pool_best_mechanism_quality": 2.6,
+  "mechanism_selection_loss": 0.0,
+  "selected_conditional_scientific_value": 3,
+  "pool_best_conditional_scientific_value": 3,
+  "manifest": {
+    "schema_version": 1,
+    "prompt_version": "hypoevolve-posthoc-mechanism-v1",
+    "prompt_hash": "faeb1b5696d7b7f9a3938601258d582dd7e38dc954702d3e0c7f2f8909d4859c",
+    "request_hash": "14d61cf2f535ff85ca063ccd0afed0b988d628fb4b1f62d73e5fe9e7afcc0678",
+    "request_settings": {
+      "api": "responses",
+      "model": "gpt-6-sol",
+      "known_training_cutoff": null,
+      "training_cutoff_source": null,
+      "temperature": 0,
+      "max_completion_tokens": 4096,
+      "token_parameter": "max_completion_tokens",
+      "json_mode": true,
+      "timeout_seconds": 180,
+      "extra_body": {},
+      "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+      "authentication_configured": true
+    },
+    "source": {
+      "files": {
+        "inputs.json": "060da1a2fbc958eb94ab50e88e3a2a62f8b1afc2baf452696763450969cec2f3",
+        "candidates.jsonl": "c614f8fd7b5b9c31b76d8189b9e3d96cb84bed84bf75724f535cb79eaacfbd1a",
+        "selection.json": "a1a8d815d8c5d9b7515739e7af011f7d7d65e96e496d375512fe5516cc599d05",
+        "result.json": "bec04c79fe59dd471626b1cfc517b4aae3a0da6cc456eae6f38d7ab8f198374d"
+      },
+      "pool_hash": "fa80dc81362ceb0dac83e74f19da66c4162ae1db031b9a23dc9eda2f1aaf6358",
+      "public_context_hash": "54acf0336207cf6dcdeefd7fb6aabb3a730e5b83573fb23f1c17250ea91f0dff",
+      "scientific_content_hash": "3a336c924ebc7064676ad1091d70126b054ccfaac5919c4fe560ea2adc4ec86b",
+      "legacy_hash_limitation": true
+    },
+    "execution_mode": "live",
+    "scope": "all",
+    "source_files": {
+      "HypoEvolve.code.llm_evaluate": "d130b8158a8ec7a4cea8398158b84432a34dd1a831ec7d04887551ad1841a540",
+      "HypoEvolve.code.frozen": "0a666de3d24cbcb1cec8bf833f6c93e9e3218f5325c4283ef58e85f776c0e1e8",
+      "shared.experiments.models": "3204645a4c81bc20cce6724eb4cdcdcf19eeaee384f55dc147f8efe86bcf3f06",
+      "shared.experiments.client": "b0770968893dacf18709758f34e4fb241328379eac19f383808a4c4f5d915526",
+      "shared.experiments.costs": "c64ce00ff988bcbba2c14857d37c8dafbfc06fdccfe70ce181d036d64d6bc4da"
+    }
+  },
+  "usage": {
+    "prompt_tokens": 17897,
+    "completion_tokens": 2634,
+    "total_tokens": 20531,
+    "api_calls": 2,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "posthoc_evaluator": {
+        "api_calls": 2,
+        "prompt_tokens": 17897,
+        "completion_tokens": 2634,
+        "total_tokens": 20531
+      }
+    },
+    "elapsed_seconds": 51.10999999998603,
+    "successful_candidates": 2,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

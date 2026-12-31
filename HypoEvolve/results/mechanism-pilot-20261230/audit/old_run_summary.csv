@@ -1,0 +1,19 @@
+﻿task_id,method,status,candidates,calls,total_tokens,elapsed_seconds,selected,error,run_dir
+C003,bioverge,complete,2,4,34907,51.812000000005355,H0002,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/bioverge
+C003,co_scientist,complete,5,27,239227,214.78100000000268,H0004,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/co_scientist
+C003,cycleresearcher,complete,3,6,50782,94.17199999999139,H0001,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/cycleresearcher
+C003,direct,complete,1,1,8415,20.735000000000582,H0001,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/direct
+C003,evodiverse,complete,12,24,220065,426.875,H0003,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/evodiverse
+C003,generate_rank,failed,2,3,25541,67.20299999999406,,ValueError: Invalid candidate: Expected nonempty text for MECHANISM,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/generate_rank
+C003,hypoevolve,complete,7,30,263070,275.625,H0004,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/hypoevolve
+C003,moose_chem,complete,22,59,542992,767.0779999999941,H0002,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/moose_chem
+C003,tree_of_thoughts,failed,1,14,108226,113.375,,ValueError: Evidence score must be zero for an uncited idea,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/tree_of_thoughts
+C020,bioverge,complete,2,4,40098,44.187000000005355,H0002,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/bioverge
+C020,co_scientist,complete,5,27,276267,203.32799999999406,H0005,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/co_scientist
+C020,cycleresearcher,failed,1,2,19509,29.375,,ValueError: Evidence score must be zero for an uncited idea,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/cycleresearcher
+C020,direct,complete,1,1,9721,19.312000000005355,H0001,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/direct
+C020,evodiverse,complete,11,24,250853,389.1100000000006,H0002,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/evodiverse
+C020,generate_rank,complete,3,4,39593,67.96899999999732,H0002,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/generate_rank
+C020,hypoevolve,complete,7,30,299865,227.89100000000326,H0007,,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/hypoevolve
+C020,moose_chem,failed,0,2,22367,14.546999999991385,,ValueError: Invalid inspiration screening selection,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/moose_chem
+C020,tree_of_thoughts,failed,1,14,127967,104.29700000000594,,ValueError: Evidence score must be zero for an uncited idea,HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/tree_of_thoughts

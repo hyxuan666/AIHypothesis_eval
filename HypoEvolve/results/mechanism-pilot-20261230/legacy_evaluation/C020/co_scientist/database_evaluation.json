@@ -1,0 +1,68 @@
+{
+  "task_id": "C020",
+  "method": "co_scientist",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "execution_mode": "live",
+  "selected": "H0005",
+  "answer_hash": "9b7f55491975e42cc8e0e1941b79fcaea7aa03650dcb90dbfeb78dc28655bfdd",
+  "score_file_hash": "1024e57c4a105fca07f1a3ba8e74e77a7c2ec227f9410e2a30e0bde80e5f3cc6",
+  "metrics": {
+    "depmap_selectivity": {
+      "selected": 0.009166602045297623,
+      "pool_best": 0.009166602045297623,
+      "selection_loss": 0.0,
+      "scorable_candidates": 5,
+      "valid_candidates": 5,
+      "random_mean_among_scorable": 0.009166602045297623,
+      "random_expectation": 0.009166602045297623
+    },
+    "ot_direct": {
+      "selected": 0.07863029040113217,
+      "pool_best": 0.07863029040113217,
+      "selection_loss": 0.0,
+      "scorable_candidates": 5,
+      "valid_candidates": 5,
+      "random_mean_among_scorable": 0.07863029040113217,
+      "random_expectation": 0.07863029040113217
+    },
+    "ot_indirect": {
+      "selected": 0.08146200870250628,
+      "pool_best": 0.08146200870250628,
+      "selection_loss": 0.0,
+      "scorable_candidates": 5,
+      "valid_candidates": 5,
+      "random_mean_among_scorable": 0.08146200870250628,
+      "random_expectation": 0.08146200870250628
+    }
+  },
+  "candidate_scores": {
+    "H0001": {
+      "depmap_selectivity": 0.009166602045297623,
+      "ot_direct": 0.07863029040113217,
+      "ot_indirect": 0.08146200870250628
+    },
+    "H0002": {
+      "depmap_selectivity": 0.009166602045297623,
+      "ot_direct": 0.07863029040113217,
+      "ot_indirect": 0.08146200870250628
+    },
+    "H0003": {
+      "depmap_selectivity": 0.009166602045297623,
+      "ot_direct": 0.07863029040113217,
+      "ot_indirect": 0.08146200870250628
+    },
+    "H0004": {
+      "depmap_selectivity": 0.009166602045297623,
+      "ot_direct": 0.07863029040113217,
+      "ot_indirect": 0.08146200870250628
+    },
+    "H0005": {
+      "depmap_selectivity": 0.009166602045297623,
+      "ot_direct": 0.07863029040113217,
+      "ot_indirect": 0.08146200870250628
+    }
+  },
+  "same_pool_direct": null,
+  "score_direction": "higher is better for all three frozen metrics; missing is null"
+}

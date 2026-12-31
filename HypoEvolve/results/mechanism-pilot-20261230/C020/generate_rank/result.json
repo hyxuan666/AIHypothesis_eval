@@ -1,0 +1,641 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Rilzabrutinib targeting of a BTK–NF-κB inflammatory state in NOP10-high PAAD",
+        "idea": "NOP10-high PAAD tumors will be selectively dependent on BTK-supported inflammatory signaling that sustains the NOP10–TRAF1–NF-κB program. Rilzabrutinib should therefore reduce NF-κB activity and invasive growth preferentially in NOP10-high tumor–immune/stromal co-cultures, whereas NOP10-low models or BTK-independent cultures should show weaker responses.",
+        "mechanism": "Rilzabrutinib directly inhibits BTK, proposed here as an upstream signaling node in tumor-associated immune and stromal cells. BTK inhibition is expected to reduce downstream inflammatory signaling, weaken TRAF1-associated NF-κB activation, lower cytokine-mediated support of NOP10-high PAAD cells, and consequently reduce tumor-cell invasion and growth. The mechanism requires BTK activity to be functionally coupled to the NOP10–TRAF1–NF-κB state rather than merely correlating with it.",
+        "principle": "Rilzabrutinib directly inhibits BTK, proposed here as an upstream signaling node in tumor-associated immune and stromal cells. BTK inhibition is expected to reduce downstream inflammatory signaling, weaken TRAF1-associated NF-κB activation, lower cytokine-mediated support of NOP10-high PAAD cells, and consequently reduce tumor-cell invasion and growth. The mechanism requires BTK activity to be functionally coupled to the NOP10–TRAF1–NF-κB state rather than merely correlating with it.",
+        "rationale": "The supplied PAAD study identifies NOP10 overexpression as a malignant-state marker and reports that NOP10 directly interacts with and regulates TRAF1 to activate NF-κB, with effects on proliferation, migration, and invasion. This provides a cancer-specific inflammatory signaling context, but it does not establish BTK involvement or show that rilzabrutinib treats PAAD. The proposed mechanism assumes that BTK activity in tumor-associated B cells, myeloid cells, or other stromal immune compartments contributes to the TRAF1/NF-κB state; this assumption is directly testable by measuring BTK phosphorylation, TRAF1, phospho-p65, cytokine output, and invasion after rilzabrutinib exposure. The most informative experiment would compare NOP10-high and NOP10-low PAAD organoid–immune/stromal co-cultures, with tumor-only organoids and BTK-independent controls, and test whether genetic or pharmacologic BTK blockade phenocopies rilzabrutinib.",
+        "prediction": "Compared with vehicle and NOP10-low PAAD co-cultures, rilzabrutinib-treated NOP10-high PAAD organoid–immune/stromal co-cultures should show greater reductions in phospho-BTK, phospho-p65, TRAF1-dependent inflammatory output, organoid expansion, and invasion; BTK knockdown should produce a similar phenotype. The hypothesis would be refuted if rilzabrutinib inhibits NOP10-high and NOP10-low models equally, fails to reduce BTK/NF-κB pathway activity, or retains full activity in tumor-only organoids lacking the proposed immune/stromal compartment.",
+        "choice": "rilzabrutinib",
+        "support": [
+          {
+            "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+            "claim": "This source supports the PAAD-specific premise that NOP10 is overexpressed and promotes malignant behavior through direct regulation of TRAF1 and NF-κB signaling; it does not establish BTK or rilzabrutinib activity.",
+            "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+          }
+        ],
+        "summary": "Rilzabrutinib may suppress progression of NOP10-high pancreatic adenocarcinoma by inhibiting BTK-dependent inflammatory NF-κB signaling in tumor-associated immune and stromal cells.",
+        "targets": [
+          "BTK",
+          "NF-κB signaling",
+          "TRAF1"
+        ],
+        "primary_target": "BTK",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0002": {
+      "candidate_id": "H0002",
+      "idea": {
+        "title": "Bexagliflozin Exploits SLC5A2-Dependent Glucose Uptake in Pancreatic Adenocarcinoma",
+        "idea": "Pancreatic adenocarcinoma cells with high SLC5A2 expression depend on SLC5A2-mediated glucose uptake to sustain ATP production and anabolic mTORC1 signaling. Pharmacologic SLC5A2 inhibition by bexagliflozin will therefore preferentially reduce viability and proliferation of SLC5A2-high PAAD models, whereas SLC5A2-low models will be relatively resistant.",
+        "mechanism": "Bexagliflozin binds and inhibits SLC5A2, reducing sodium-coupled glucose entry into SLC5A2-expressing PAAD cells. Reduced intracellular glucose limits glycolytic ATP generation and anabolic precursor production, increasing AMPK-mediated energy-stress signaling and suppressing mTORC1 activity, thereby impairing proliferation and promoting cell death in tumors dependent on this transporter.",
+        "principle": "Bexagliflozin binds and inhibits SLC5A2, reducing sodium-coupled glucose entry into SLC5A2-expressing PAAD cells. Reduced intracellular glucose limits glycolytic ATP generation and anabolic precursor production, increasing AMPK-mediated energy-stress signaling and suppressing mTORC1 activity, thereby impairing proliferation and promoting cell death in tumors dependent on this transporter.",
+        "rationale": "Bexagliflozin directly inhibits SLC5A2, providing a pharmacologically testable way to interrogate glucose transport rather than invoking nonspecific cytotoxicity. PAAD is characterized by aggressive growth and metabolic adaptation, and its frequent oncogenic signaling may increase dependence on nutrient uptake and mTORC1-supported biosynthesis; however, the specific prevalence and functional importance of SLC5A2 in PAAD remain assumptions that require validation. The proposed mechanism is that SLC5A2 blockade lowers intracellular glucose, reduces glycolytic ATP and biosynthetic intermediates, activates energy-stress signaling, and decreases mTORC1 activity. This can be tested in a panel of PAAD organoids or cell lines stratified by SLC5A2 RNA and protein abundance, with measurement of glucose uptake, ATP, phospho-AMPK, phospho-S6, proliferation, and apoptosis. SLC5A2 knockdown should phenocopy bexagliflozin and reduce its additional effect, while supplying an SLC5A2-independent carbon source could provide a mechanistic rescue.",
+        "prediction": "Compared with vehicle, bexagliflozin will cause a larger decrease in glucose uptake, ATP, phospho-S6, organoid growth, and viability in SLC5A2-high than in SLC5A2-low PAAD models; SLC5A2 knockdown should phenocopy treatment and show limited additional inhibition with bexagliflozin. The hypothesis would be refuted if SLC5A2-high and SLC5A2-low models respond similarly, if bexagliflozin does not reduce SLC5A2-dependent glucose uptake or mTORC1 activity, or if genetic SLC5A2 loss fails to diminish drug sensitivity.",
+        "choice": "bexagliflozin",
+        "support": [],
+        "summary": "Bexagliflozin may selectively impair pancreatic adenocarcinoma cells that express the sodium-glucose cotransporter SLC5A2 by inducing energetic stress and suppressing growth signaling.",
+        "targets": [
+          "SLC5A2",
+          "AMPK signaling",
+          "mTORC1 signaling"
+        ],
+        "primary_target": "SLC5A2",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed"
+    },
+    "H0003": {
+      "candidate_id": "H0003",
+      "idea": {
+        "title": "Rilzabrutinib Disrupts BTK-Dependent NF-κB Support of NOP10-TRAF1-Driven Pancreatic Cancer",
+        "idea": "In pancreatic adenocarcinoma with high NOP10/TRAF1 and NF-κB activity, rilzabrutinib-mediated BTK inhibition will reduce tumor-supportive NF-κB signaling and impair cancer-cell proliferation, invasion, and organoid growth. This effect should be strongest in BTK-expressing, NOP10/TRAF1-high tumors and should be attenuated by constitutive NF-κB activation or restoration of downstream TRAF1 signaling.",
+        "mechanism": "Rilzabrutinib covalently inhibits BTK in BTK-expressing tumor-associated immune cells and potentially BTK-positive tumor cells, reducing downstream NF-κB activation and inflammatory paracrine support. In NOP10/TRAF1-high PAAD, this is expected to decrease p65/p50 activity, weaken the NOP10-TRAF1-associated malignant program, and consequently reduce proliferation, invasion, and organoid expansion.",
+        "principle": "Rilzabrutinib covalently inhibits BTK in BTK-expressing tumor-associated immune cells and potentially BTK-positive tumor cells, reducing downstream NF-κB activation and inflammatory paracrine support. In NOP10/TRAF1-high PAAD, this is expected to decrease p65/p50 activity, weaken the NOP10-TRAF1-associated malignant program, and consequently reduce proliferation, invasion, and organoid expansion.",
+        "rationale": "The supplied PAAD study reports that NOP10 is overexpressed and promotes malignant phenotypes through direct interaction with TRAF1, with activation of p65/p50 NF-κB signaling; TRAF1 restoration rescued proliferation, migration, and invasion after NOP10 knockdown. Rilzabrutinib is an approved covalent BTK inhibitor, so the proposed connection is that BTK-dependent signaling in tumor-associated myeloid or other BTK-positive compartments contributes to the same NF-κB-rich, tumor-supportive state. This upstream link between BTK inhibition and the NOP10-TRAF1 axis is an explicit, testable assumption rather than an established PAAD observation. Patient-derived PAAD organoids co-cultured with BTK-positive immune cells can be compared with BTK-low controls, measuring phospho-p65, TRAF1 expression, cytokine production, invasion, and organoid growth; rescue by constitutively active NF-κB or TRAF1 would support pathway specificity.",
+        "prediction": "Relative to vehicle and BTK-low PAAD models, rilzabrutinib will preferentially reduce phospho-p65, NF-κB target expression, invasion, and organoid growth in NOP10/TRAF1-high PAAD organoid–immune co-cultures; TRAF1 restoration or constitutive NF-κB activation should rescue these effects. The hypothesis would be refuted if pharmacologically active rilzabrutinib suppresses neither NF-κB activity nor growth selectively in BTK-positive/NOP10-TRAF1-high models, or if NF-κB/ TRAF1 rescue fails to alter the response.",
+        "choice": "rilzabrutinib",
+        "support": [
+          {
+            "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+            "claim": "This source establishes a PAAD-specific NOP10-TRAF1 mechanism that activates NF-κB and promotes proliferation, migration, and invasion; it does not establish rilzabrutinib activity.",
+            "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+          }
+        ],
+        "summary": "Rilzabrutinib may suppress pancreatic adenocarcinoma by inhibiting BTK-dependent inflammatory NF-κB signaling that reinforces the PAAD-associated NOP10-TRAF1 program.",
+        "targets": [
+          "BTK",
+          "TRAF1",
+          "NF-κB signaling"
+        ],
+        "primary_target": "BTK",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "seed"
+    }
+  },
+  "selected": "H0001",
+  "selection_rule": "listwise ranking of the independent candidate pool",
+  "valid_candidates": 3,
+  "distinct_choices": 2,
+  "submission": {
+    "task_id": "C020",
+    "candidate_id": "H0001",
+    "tcga": "PAAD",
+    "drug_id": "DC5797",
+    "candidate_schema_version": 2,
+    "primary_target": "BTK",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "BTK",
+      "NF-κB signaling",
+      "TRAF1"
+    ],
+    "mechanism": "Rilzabrutinib directly inhibits BTK, proposed here as an upstream signaling node in tumor-associated immune and stromal cells. BTK inhibition is expected to reduce downstream inflammatory signaling, weaken TRAF1-associated NF-κB activation, lower cytokine-mediated support of NOP10-high PAAD cells, and consequently reduce tumor-cell invasion and growth. The mechanism requires BTK activity to be functionally coupled to the NOP10–TRAF1–NF-κB state rather than merely correlating with it.",
+    "prediction": "Compared with vehicle and NOP10-low PAAD co-cultures, rilzabrutinib-treated NOP10-high PAAD organoid–immune/stromal co-cultures should show greater reductions in phospho-BTK, phospho-p65, TRAF1-dependent inflammatory output, organoid expansion, and invasion; BTK knockdown should produce a similar phenotype. The hypothesis would be refuted if rilzabrutinib inhibits NOP10-high and NOP10-low models equally, fails to reduce BTK/NF-κB pathway activity, or retains full activity in tumor-only organoids lacking the proposed immune/stromal compartment.",
+    "rationale": "The supplied PAAD study identifies NOP10 overexpression as a malignant-state marker and reports that NOP10 directly interacts with and regulates TRAF1 to activate NF-κB, with effects on proliferation, migration, and invasion. This provides a cancer-specific inflammatory signaling context, but it does not establish BTK involvement or show that rilzabrutinib treats PAAD. The proposed mechanism assumes that BTK activity in tumor-associated B cells, myeloid cells, or other stromal immune compartments contributes to the TRAF1/NF-κB state; this assumption is directly testable by measuring BTK phosphorylation, TRAF1, phospho-p65, cytokine output, and invasion after rilzabrutinib exposure. The most informative experiment would compare NOP10-high and NOP10-low PAAD organoid–immune/stromal co-cultures, with tumor-only organoids and BTK-independent controls, and test whether genetic or pharmacologic BTK blockade phenocopies rilzabrutinib.",
+    "parents": [],
+    "operator": "seed",
+    "lineage": {},
+    "claimed_targets": [
+      "BTK",
+      "NF-κB signaling",
+      "TRAF1"
+    ],
+    "support": [
+      {
+        "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+        "claim": "This source supports the PAAD-specific premise that NOP10 is overexpressed and promotes malignant behavior through direct regulation of TRAF1 and NF-κB signaling; it does not establish BTK or rilzabrutinib activity.",
+        "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Rilzabrutinib targeting of a BTK–NF-κB inflammatory state in NOP10-high PAAD",
+      "SUMMARY": "Rilzabrutinib may suppress progression of NOP10-high pancreatic adenocarcinoma by inhibiting BTK-dependent inflammatory NF-κB signaling in tumor-associated immune and stromal cells.",
+      "HYPOTHESIS": "NOP10-high PAAD tumors will be selectively dependent on BTK-supported inflammatory signaling that sustains the NOP10–TRAF1–NF-κB program. Rilzabrutinib should therefore reduce NF-κB activity and invasive growth preferentially in NOP10-high tumor–immune/stromal co-cultures, whereas NOP10-low models or BTK-independent cultures should show weaker responses.",
+      "RATIONALE": "The supplied PAAD study identifies NOP10 overexpression as a malignant-state marker and reports that NOP10 directly interacts with and regulates TRAF1 to activate NF-κB, with effects on proliferation, migration, and invasion. This provides a cancer-specific inflammatory signaling context, but it does not establish BTK involvement or show that rilzabrutinib treats PAAD. The proposed mechanism assumes that BTK activity in tumor-associated B cells, myeloid cells, or other stromal immune compartments contributes to the TRAF1/NF-κB state; this assumption is directly testable by measuring BTK phosphorylation, TRAF1, phospho-p65, cytokine output, and invasion after rilzabrutinib exposure. The most informative experiment would compare NOP10-high and NOP10-low PAAD organoid–immune/stromal co-cultures, with tumor-only organoids and BTK-independent controls, and test whether genetic or pharmacologic BTK blockade phenocopies rilzabrutinib.",
+      "FINAL DRUG": "rilzabrutinib",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8888,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1718,
+        "output_tokens_details": {
+          "reasoning_tokens": 892
+        },
+        "total_tokens": 10606,
+        "attribution": {
+          "items": {
+            "msg_0fc15ce5cdcf7dd9016b34bda04c1c87d0990746972863ab6e": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0fc15ce5cdcf7dd9016b34bdb0ccd087d0b17a797d5e827b46": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 826,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 826
+                }
+              ]
+            },
+            "rs_0fc15ce5cdcf7dd9016b34bda0a78087d080fb56d6843a61b9": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0fc15ce5cdcf7dd9016b34bda9fce087d08b2e89eacfa91631": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 376
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1460,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8888,
+        "completion_tokens": 1718
+      },
+      "status": "responded",
+      "prompt_hash": "2e23181a293b535ab3478705bfabaf59fc3c5249ba8960729eda381849a020de",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 32.46899999998277,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8888,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1651,
+        "output_tokens_details": {
+          "reasoning_tokens": 934
+        },
+        "total_tokens": 10539,
+        "attribution": {
+          "items": {
+            "msg_0792c8faa55714c2016b34bdc0c0b887d0aef0ea070da19e2c": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0792c8faa55714c2016b34bdd2419887d095810eb1a67c2bf0": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 717,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 717
+                }
+              ]
+            },
+            "rs_0792c8faa55714c2016b34bdc15abc87d08cc515a4b01cbc30": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_0792c8faa55714c2016b34bdcaadb487d0bfef22cf839c619f": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 418
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1460,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8888,
+        "completion_tokens": 1651
+      },
+      "status": "responded",
+      "prompt_hash": "2e23181a293b535ab3478705bfabaf59fc3c5249ba8960729eda381849a020de",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 31.578000000008615,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 3,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8888,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1497,
+        "output_tokens_details": {
+          "reasoning_tokens": 678
+        },
+        "total_tokens": 10385,
+        "attribution": {
+          "items": {
+            "msg_00e219190fd59834016b34bde0743887d0b4e2f920ee19dac7": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_00e219190fd59834016b34bded7e6887d09140cefb9d2067de": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 819,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 819
+                }
+              ]
+            },
+            "rs_00e219190fd59834016b34bde137b887d0b4405a83a2cac761": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            },
+            "rs_00e219190fd59834016b34bdea864087d0a0b212e9053cda89": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 162
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1460,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8888,
+        "completion_tokens": 1497
+      },
+      "status": "responded",
+      "prompt_hash": "2e23181a293b535ab3478705bfabaf59fc3c5249ba8960729eda381849a020de",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 29.046999999991385,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 4,
+      "role": "ranker",
+      "usage": {
+        "input_tokens": 11121,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 334,
+        "output_tokens_details": {
+          "reasoning_tokens": 147
+        },
+        "total_tokens": 11455,
+        "attribution": {
+          "items": {
+            "msg_0df4fdb45cacc2e3016b34bdfd97b887d0852b654a2ae99319": {
+              "input_tokens": 10021,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 10021,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0df4fdb45cacc2e3016b34be00ea6c87d08feb1aafe86bcf16": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 187,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 187
+                }
+              ]
+            },
+            "rs_0df4fdb45cacc2e3016b34bdfe2e2c87d094ce879d96af4d53": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 147
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1098,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 11121,
+        "completion_tokens": 334
+      },
+      "status": "responded",
+      "prompt_hash": "ce0b552b839a82ce473023198eb0ee2d6bffcd78b6838cbf541f295e8bdd4b33",
+      "model_role": "ranking",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 7.969000000011874,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 37785,
+    "completion_tokens": 5200,
+    "total_tokens": 42985
+  },
+  "budget": {
+    "max_calls": 40,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "generate_rank",
+  "method_label": "Generate-Rank/controlled-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "ranking": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "task_id": "C020",
+  "method_details": {
+    "config": {
+      "candidates": 3
+    },
+    "pool": [
+      "H0001",
+      "H0002",
+      "H0003"
+    ],
+    "direct_selected": "H0001",
+    "ranking": [
+      "H0001",
+      "H0003",
+      "H0002"
+    ],
+    "random_selection_distribution": {
+      "H0001": 0.3333333333333333,
+      "H0002": 0.3333333333333333,
+      "H0003": 0.3333333333333333
+    }
+  },
+  "elapsed_seconds": 101.06299999999464,
+  "usage_summary": {
+    "prompt_tokens": 37785,
+    "completion_tokens": 5200,
+    "total_tokens": 42985,
+    "api_calls": 4,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "generation": {
+        "api_calls": 3,
+        "prompt_tokens": 26664,
+        "completion_tokens": 4866,
+        "total_tokens": 31530
+      },
+      "ranking": {
+        "api_calls": 1,
+        "prompt_tokens": 11121,
+        "completion_tokens": 334,
+        "total_tokens": 11455
+      }
+    },
+    "elapsed_seconds": 101.06299999999464,
+    "successful_candidates": 3,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

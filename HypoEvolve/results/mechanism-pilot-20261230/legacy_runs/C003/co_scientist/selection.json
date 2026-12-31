@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "method": "co_scientist",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "c46024bca544ca5b92326f088310b29713c7db9ffbd799589a44ce8c2931f6b5",
+  "selected": "H0004",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0004",
+    "tcga": "BRCA",
+    "drug_id": "DC4816",
+    "claimed_targets": [
+      "CHRM3"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Testing CHRM3-dependent sensitivity to umeclidinium in breast invasive carcinoma",
+      "SUMMARY": "Test whether breast invasive carcinoma models with functional CHRM3 signaling show greater, CHRM3-dependent sensitivity to umeclidinium than CHRM3-low models.",
+      "HYPOTHESIS": "In a subset of breast invasive carcinoma models with functional tumor-cell CHRM3 signaling, umeclidinium will reduce CHRM3-linked signaling and proliferation more than it does in CHRM3-low models. CHRM3 loss will attenuate these effects, and re-expression will restore them; this proposed dependency is exploratory because the supplied literature does not establish CHRM3 as a breast cancer dependency.",
+      "RATIONALE": "Umeclidinium is a muscarinic receptor antagonist, making tumor-cell CHRM3 blockade a testable single-drug hypothesis. The supplied literature does not establish CHRM3/M3 signaling as a dependency in breast invasive carcinoma or demonstrate anticancer activity of umeclidinium, so neither cancer selectivity nor the proposed drug-target relationship should be treated as established. First verify tumor-cell CHRM3 expression and functional M3 signaling, then assess target engagement and a prespecified CHRM3-linked signaling readout at tested concentrations. Compare multiple CHRM3-high and CHRM3-low breast invasive carcinoma models with vehicle controls and nonmalignant breast-cell controls; use CHRM3 loss and re-expression to test receptor dependence, while checking whether other muscarinic receptors or off-target effects could account for activity. The hypothesis would be refuted or substantially weakened if sensitivity does not reproducibly track with functional CHRM3, if CHRM3 loss leaves the drug effect unchanged, or if effects occur without measurable CHRM3-linked target engagement.",
+      "FINAL DRUG": "umeclidinium",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "6d2386ed1eddb956f09937463f9da954b74cefbad7b11cd9aac93a711abb9dbe",
+  "answer_hash": "e16ec40ab28f6ed6c6bc435454329f0d3b15eda9a25dea982ed8d9df9e733a19"
+}

@@ -1,0 +1,35 @@
+{
+  "source_sha256": "575d58957cc780e5820efa9dba71c5a098b544c3b7dadbc6580fbac47ab2e182",
+  "elapsed_basis": "per_run_wall_seconds",
+  "prompt_tokens": 311718,
+  "completion_tokens": 17122,
+  "total_tokens": 328840,
+  "api_calls": 30,
+  "calls_without_reported_usage": 0,
+  "calls_with_incomplete_usage": 0,
+  "failed_calls": 0,
+  "by_role": {
+    "generation": {
+      "api_calls": 3,
+      "prompt_tokens": 29429,
+      "completion_tokens": 5546,
+      "total_tokens": 34975
+    },
+    "comparison": {
+      "api_calls": 23,
+      "prompt_tokens": 239884,
+      "completion_tokens": 6232,
+      "total_tokens": 246116
+    },
+    "evolution": {
+      "api_calls": 4,
+      "prompt_tokens": 42405,
+      "completion_tokens": 5344,
+      "total_tokens": 47749
+    }
+  },
+  "elapsed_seconds": 366.0,
+  "successful_candidates": 7,
+  "usd": "unavailable",
+  "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+}

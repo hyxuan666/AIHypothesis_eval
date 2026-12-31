@@ -1,0 +1,13 @@
+{
+  "completed_frozen_runs_verified": 23,
+  "candidate_judgments_verified": 122,
+  "complete_pool_coverage": 1,
+  "new_search_returned_models": [
+    "gpt-5.6-luna"
+  ],
+  "same_task_shared_prompt_hash_unique_counts": {
+    "C003": 1,
+    "C020": 1
+  },
+  "fixture_in_real_results": false
+}

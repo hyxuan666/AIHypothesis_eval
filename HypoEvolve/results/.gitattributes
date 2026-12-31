@@ -1,0 +1,5 @@
+# Keep published artifact bytes unchanged so public_sha256 works on every OS.
+* -text
+*.png binary
+# Matplotlib SVG path data includes trailing spaces as token separators.
+*.svg -whitespace

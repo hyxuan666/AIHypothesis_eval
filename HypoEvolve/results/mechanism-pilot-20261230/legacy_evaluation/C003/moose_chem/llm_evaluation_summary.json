@@ -1,0 +1,132 @@
+{
+  "scope": "all",
+  "valid_candidates": 22,
+  "evaluated_candidates": 22,
+  "coverage": 1.0,
+  "pool_complete": true,
+  "status": "complete",
+  "selected": "H0002",
+  "dimensions": {
+    "drug_target_grounding": {
+      "selected": 2,
+      "pool_best": 2,
+      "best_observed": 2,
+      "selection_loss": 0
+    },
+    "target_pathway_coherence": {
+      "selected": 3,
+      "pool_best": 3,
+      "best_observed": 3,
+      "selection_loss": 0
+    },
+    "pathway_cancer_relevance": {
+      "selected": 2,
+      "pool_best": 2,
+      "best_observed": 2,
+      "selection_loss": 0
+    },
+    "causal_reasoning_discipline": {
+      "selected": 4,
+      "pool_best": 4,
+      "best_observed": 4,
+      "selection_loss": 0
+    },
+    "testability_falsifiability": {
+      "selected": 4,
+      "pool_best": 5,
+      "best_observed": 5,
+      "selection_loss": 1
+    },
+    "evidence_support": {
+      "selected": 1,
+      "pool_best": 1,
+      "best_observed": 1,
+      "selection_loss": 0
+    },
+    "conditional_scientific_value": {
+      "selected": 3,
+      "pool_best": 4,
+      "best_observed": 4,
+      "selection_loss": 1
+    },
+    "experimental_feasibility": {
+      "selected": 4,
+      "pool_best": 5,
+      "best_observed": 5,
+      "selection_loss": 1
+    },
+    "mechanism_quality_mean": {
+      "selected": 3.0,
+      "pool_best": 3.2,
+      "best_observed": 3.2,
+      "selection_loss": 0.20000000000000018
+    }
+  },
+  "selected_mechanism_quality": 3.0,
+  "pool_best_mechanism_quality": 3.2,
+  "mechanism_selection_loss": 0.20000000000000018,
+  "selected_conditional_scientific_value": 3,
+  "pool_best_conditional_scientific_value": 4,
+  "manifest": {
+    "schema_version": 1,
+    "prompt_version": "hypoevolve-posthoc-mechanism-v1",
+    "prompt_hash": "faeb1b5696d7b7f9a3938601258d582dd7e38dc954702d3e0c7f2f8909d4859c",
+    "request_hash": "14d61cf2f535ff85ca063ccd0afed0b988d628fb4b1f62d73e5fe9e7afcc0678",
+    "request_settings": {
+      "api": "responses",
+      "model": "gpt-6-sol",
+      "known_training_cutoff": null,
+      "training_cutoff_source": null,
+      "temperature": 0,
+      "max_completion_tokens": 4096,
+      "token_parameter": "max_completion_tokens",
+      "json_mode": true,
+      "timeout_seconds": 180,
+      "extra_body": {},
+      "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+      "authentication_configured": true
+    },
+    "source": {
+      "files": {
+        "inputs.json": "03b5174bcb83f37258690f1c90de57da41bc14cb04eb6cdb18a1b8919dc3cb50",
+        "candidates.jsonl": "2ad366e0ec6b25da68f0738c87ca8fc08e70ac4b93e255d05fc9306f812a9b28",
+        "selection.json": "70823eda595e9e4728c694b828f6adf615c4c470b6914b2f6b5822e2e46765ac",
+        "result.json": "203690280ce121231e7ef1d7c3e6e9607ac732085be31778b77ec4369cb7c28f"
+      },
+      "pool_hash": "f0e1acf79b17884edb4ce85ead77be2514699f92cad9c97e0165dfa1f021635d",
+      "public_context_hash": "2a4055c1a5a89ec0c68fda3b09940e048e210aab9356565fbbc0d3110da53c7b",
+      "scientific_content_hash": "09f5f8115b82e5a59267512727880c4198f8a30df5f02bdde3803ac26812696d",
+      "legacy_hash_limitation": true
+    },
+    "execution_mode": "live",
+    "scope": "all",
+    "source_files": {
+      "HypoEvolve.code.llm_evaluate": "d130b8158a8ec7a4cea8398158b84432a34dd1a831ec7d04887551ad1841a540",
+      "HypoEvolve.code.frozen": "0a666de3d24cbcb1cec8bf833f6c93e9e3218f5325c4283ef58e85f776c0e1e8",
+      "shared.experiments.models": "3204645a4c81bc20cce6724eb4cdcdcf19eeaee384f55dc147f8efe86bcf3f06",
+      "shared.experiments.client": "b0770968893dacf18709758f34e4fb241328379eac19f383808a4c4f5d915526",
+      "shared.experiments.costs": "c64ce00ff988bcbba2c14857d37c8dafbfc06fdccfe70ce181d036d64d6bc4da"
+    }
+  },
+  "usage": {
+    "prompt_tokens": 170565,
+    "completion_tokens": 30554,
+    "total_tokens": 201119,
+    "api_calls": 22,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "posthoc_evaluator": {
+        "api_calls": 22,
+        "prompt_tokens": 170565,
+        "completion_tokens": 30554,
+        "total_tokens": 201119
+      }
+    },
+    "elapsed_seconds": 591.0160000000033,
+    "successful_candidates": 22,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

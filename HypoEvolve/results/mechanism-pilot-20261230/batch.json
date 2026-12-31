@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "purpose": "development_only_not_heldout",
+  "runs": [
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "bioverge",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/bioverge",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/bioverge",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "co_scientist",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/co_scientist",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/co_scientist",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "cycleresearcher",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/cycleresearcher",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/cycleresearcher",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "direct",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/direct",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/direct",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "evodiverse",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/evodiverse",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation_recovery/C003/evodiverse",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "generate_rank",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/generate_rank",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/generate_rank",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "hypoevolve",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/hypoevolve",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/hypoevolve",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "moose_chem",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/moose_chem",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/moose_chem",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C003",
+      "method": "tree_of_thoughts",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C003/tree_of_thoughts",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C003/tree_of_thoughts",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "bioverge",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/bioverge",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/bioverge",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "co_scientist",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/co_scientist",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/co_scientist",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "cycleresearcher",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/cycleresearcher",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/cycleresearcher",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "direct",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/direct",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/direct",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "evodiverse",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/evodiverse",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/evodiverse",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "generate_rank",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/generate_rank",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/generate_rank",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "hypoevolve",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/hypoevolve",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/hypoevolve",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "moose_chem",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/moose_chem",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/moose_chem",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "legacy_v1_gpt6luna",
+      "task_id": "C020",
+      "method": "tree_of_thoughts",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_runs/C020/tree_of_thoughts",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/legacy_evaluation/C020/tree_of_thoughts",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\releases\\v1\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C003",
+      "method": "direct",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/direct",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/direct",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C003",
+      "method": "generate_rank",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/generate_rank",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/generate_rank",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "new_v2_initial_failure",
+      "task_id": "C003",
+      "method": "bioverge",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/bioverge",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/bioverge",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv",
+      "include_in_search": false
+    },
+    {
+      "cohort": "new_v2_initial_failure",
+      "task_id": "C003",
+      "method": "hypoevolve",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/hypoevolve",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/hypoevolve",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv",
+      "include_in_search": false
+    },
+    {
+      "cohort": "new_v2_initial_failure",
+      "task_id": "C003",
+      "method": "evodiverse",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/evodiverse",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C003/evodiverse",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv",
+      "include_in_search": false
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C020",
+      "method": "direct",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/direct",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/direct",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C020",
+      "method": "generate_rank",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/generate_rank",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/generate_rank",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C020",
+      "method": "bioverge",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/bioverge",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/bioverge",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C020",
+      "method": "hypoevolve",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/hypoevolve",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/hypoevolve",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C020",
+      "method": "evodiverse",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/evodiverse",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/C020/evodiverse",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C003",
+      "method": "bioverge",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/bioverge",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/bioverge",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv",
+      "attempt_of": "HypoEvolve/results/mechanism-pilot-20261230/C003/bioverge"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C003",
+      "method": "hypoevolve",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/hypoevolve",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/hypoevolve",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv",
+      "attempt_of": "HypoEvolve/results/mechanism-pilot-20261230/C003/hypoevolve"
+    },
+    {
+      "cohort": "new_v2_gpt5.6luna",
+      "task_id": "C003",
+      "method": "evodiverse",
+      "run_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/evodiverse",
+      "analysis_dir": "HypoEvolve/results/mechanism-pilot-20261230/recovery/C003/evodiverse",
+      "scores": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\offline-evaluation\\v2\\verified_scores.tsv",
+      "crosswalk": "[LOCAL_WORKSPACE]\\HypoEvolve\\data\\evaluation\\target_crosswalk.tsv",
+      "attempt_of": "HypoEvolve/results/mechanism-pilot-20261230/C003/evodiverse"
+    }
+  ],
+  "search_requests": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\mechanism_search_requests.private.json",
+  "evaluator_requests": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\evaluator_requests.private.json",
+  "profile": "[LOCAL_WORKSPACE]\\HypoEvolve\\configs\\mechanism_pilot.json",
+  "evidence": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\evidence-by-task",
+  "hgnc": "[LOCAL_WORKSPACE]\\HypoEvolve\\local\\audit-inputs\\hgnc_complete_set.txt",
+  "limits": {
+    "search_calls": 400,
+    "posthoc_calls": 278,
+    "posthoc_max_candidates": 139
+  },
+  "network_recovery": {
+    "system_proxy_tls_failure": "SSLEOFError",
+    "direct_head_status": 200,
+    "policy": "Bypass system proxy for configured relay hostname in this process only; verified TLS; unchanged endpoint and models."
+  },
+  "format_recovery": {
+    "rule": "Exact task.cancer name to task.tcga only; all other cancer values still fail; raw preserved.",
+    "initial_failed_runs_retained": true
+  }
+}

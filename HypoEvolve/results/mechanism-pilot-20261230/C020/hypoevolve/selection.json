@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "method": "hypoevolve",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "selected": "H0006",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0006",
+    "tcga": "PAAD",
+    "drug_id": "DC5797",
+    "candidate_schema_version": 2,
+    "primary_target": "BTK",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "BTK",
+      "NF-kB signaling",
+      "NOP10-TRAF1 axis"
+    ],
+    "mechanism": "Rilzabrutinib covalently inhibits BTK, blocking BTK-dependent signaling inputs that are proposed to support the NOP10-TRAF1-NF-kB program in a subset of PAAD. Reduced NF-kB activation should lower expression of pro-survival, motility, and invasion-associated genes, leading to reduced PAAD proliferation, migration, invasion, and organoid expansion. The mechanism assumes that BTK is active in the relevant PAAD tumor or microenvironmental compartment and functionally connects to the NOP10-TRAF1-NF-kB state.",
+    "prediction": "Compared with vehicle, rilzabrutinib should preferentially reduce nuclear NF-kB activity, NF-kB target-gene expression, migration, invasion, and organoid growth in NOP10-TRAF1/NF-kB-high PAAD models relative to NF-kB-low models, while producing limited apoptosis in nonmalignant controls; BTK depletion should phenocopy the drug and provide little additional benefit when combined with it. The hypothesis would be refuted if rilzabrutinib has equal activity in BTK-low or NF-kB-low models, fails to reduce BTK/NF-kB pathway biomarkers, or remains fully active after BTK loss and downstream NF-kB rescue.",
+    "rationale": "Rilzabrutinib is a covalent Bruton's tyrosine kinase (BTK) inhibitor, making BTK the proposed direct drug target; the proposed connection to PAAD is that BTK-dependent signaling could contribute to an NF-kB-active tumor state. The supplied PAAD study reports that NOP10 is overexpressed, directly interacts with TRAF1, and activates NF-kB to promote proliferation, migration, and invasion, establishing a cancer-type-relevant signaling context but not BTK dependence or rilzabrutinib activity. Thus, the hypothesis requires that a subset of PAAD cells or tumor-associated immune/stromal cells use BTK to sustain the NOP10-TRAF1-NF-kB program. Testing should compare NF-kB-high and NF-kB-low PAAD cell lines and patient-derived organoids, with or without relevant stromal or immune components, while measuring phospho-NF-kB pathway markers, transcriptional targets, proliferation, migration, invasion, and viability. BTK knockout or knockdown, a structurally unrelated BTK inhibitor, and rescue with constitutively active downstream NF-kB signaling would distinguish target-mediated pathway suppression from nonspecific toxicity.",
+    "parents": [
+      "H0005"
+    ],
+    "operator": "drug_substitution",
+    "lineage": {
+      "generation": 2,
+      "reproduction_parents": [
+        "H0005"
+      ],
+      "operators": [
+        "drug_substitution"
+      ]
+    },
+    "claimed_targets": [
+      "BTK",
+      "NF-kB signaling",
+      "NOP10-TRAF1 axis"
+    ],
+    "support": [
+      {
+        "source_id": "https://europepmc.org/article/PPR/PPR1377699",
+        "claim": "This PAAD study supports the relevance of the NOP10-TRAF1-NF-kB axis to pancreatic cancer progression and provides a cancer-specific pathway context for testing BTK inhibition; it does not establish BTK dependence or rilzabrutinib activity.",
+        "quote": "NOP10 Directly Interacts with TRAF1 to Activate NF-κB Signalling and Promote Pancreatic Cancer Progression"
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Rilzabrutinib targets BTK-linked NF-kB signaling in pancreatic adenocarcinoma",
+      "SUMMARY": "Rilzabrutinib may suppress a BTK-dependent inflammatory NF-kB state in a subset of pancreatic adenocarcinomas with active NOP10-TRAF1 signaling.",
+      "HYPOTHESIS": "In PAAD models with high NOP10-TRAF1 activity and constitutive NF-kB signaling, rilzabrutinib-mediated BTK inhibition will reduce NF-kB activation and thereby impair tumor-cell proliferation, migration, and invasion. This effect should be strongest in NF-kB-high models and should be attenuated by BTK loss or pharmacologic pathway bypass, rather than reflecting nonspecific cytotoxicity.",
+      "RATIONALE": "Rilzabrutinib is a covalent Bruton's tyrosine kinase (BTK) inhibitor, making BTK the proposed direct drug target; the proposed connection to PAAD is that BTK-dependent signaling could contribute to an NF-kB-active tumor state. The supplied PAAD study reports that NOP10 is overexpressed, directly interacts with TRAF1, and activates NF-kB to promote proliferation, migration, and invasion, establishing a cancer-type-relevant signaling context but not BTK dependence or rilzabrutinib activity. Thus, the hypothesis requires that a subset of PAAD cells or tumor-associated immune/stromal cells use BTK to sustain the NOP10-TRAF1-NF-kB program. Testing should compare NF-kB-high and NF-kB-low PAAD cell lines and patient-derived organoids, with or without relevant stromal or immune components, while measuring phospho-NF-kB pathway markers, transcriptional targets, proliferation, migration, invasion, and viability. BTK knockout or knockdown, a structurally unrelated BTK inhibitor, and rescue with constitutively active downstream NF-kB signaling would distinguish target-mediated pathway suppression from nonspecific toxicity.",
+      "FINAL DRUG": "rilzabrutinib",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "e4475ed3bffe1db3121ff2ebe25d3d252912c0937200598b5bfb315171646208",
+  "public_context_hash": "4acdc4d30b6cb9ee3e6168ca64ee619fb437d62a461ace0e99a359770f6b68b2",
+  "answer_hash": "e467c2904756ea4e5b3049aed191f9c5e9913c3949bcb3a02cc9c7eec70d11a8"
+}

@@ -1,0 +1,192 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Flavoxate-mediated blockade of cholinergic growth signaling in pancreatic adenocarcinoma",
+        "idea": "In pancreatic adenocarcinoma models with high CHRM3 expression and measurable acetylcholine-responsive signaling, flavoxate will reduce muscarinic-receptor signaling and suppress tumor-cell growth. The effect will be larger in CHRM3-high than CHRM3-low models and will be attenuated by CHRM3 loss or restoration of downstream signaling.",
+        "mechanism": "Flavoxate antagonizes muscarinic receptors → reduced CHRM3-linked signaling in CHRM3-expressing pancreatic adenocarcinoma cells → reduced proliferative signaling → decreased tumor-cell growth. The cancer-selective premise—that some PAAD models are more dependent on this signaling than other tumors—is an assumption to test.",
+        "principle": "Flavoxate antagonizes muscarinic receptors → reduced CHRM3-linked signaling in CHRM3-expressing pancreatic adenocarcinoma cells → reduced proliferative signaling → decreased tumor-cell growth. The cancer-selective premise—that some PAAD models are more dependent on this signaling than other tumors—is an assumption to test.",
+        "rationale": "Flavoxate is an antimuscarinic drug, making muscarinic signaling a plausible pharmacologic entry point. The proposed cancer-specific rationale is that a subset of pancreatic adenocarcinomas may rely on tumor or microenvironmental cholinergic signaling; this is a hypothesis to test, not an established dependency demonstrated by the supplied records. Test it first by profiling CHRM3 and acetylcholine-responsive signaling across pancreatic cancer cell lines and patient-derived organoids, then compare flavoxate response in CHRM3-high and CHRM3-low models. Confirm target dependence with CHRM3 knockdown and rescue, and measure proliferation alongside pathway readouts. The supplied literature records do not provide direct evidence for flavoxate or CHRM3 in pancreatic adenocarcinoma, so no literature support is asserted.",
+        "prediction": "Compared with vehicle-treated controls, flavoxate will reduce pathway activity and growth more strongly in CHRM3-high than CHRM3-low PAAD organoids or cell lines; CHRM3 knockdown will diminish the drug-associated effect, while CHRM3 restoration in a responsive low-expression model will increase it. The hypothesis would be refuted if CHRM3 abundance does not predict response, target engagement is absent, or CHRM3 perturbation does not alter flavoxate sensitivity.",
+        "choice": "flavoxate",
+        "support": [],
+        "summary": "Flavoxate may inhibit growth of CHRM3-high pancreatic adenocarcinoma by blocking muscarinic signaling that supports tumor-cell proliferation.",
+        "targets": [
+          "CHRM3",
+          "muscarinic acetylcholine receptor signaling"
+        ]
+      },
+      "parents": [],
+      "operator": "seed"
+    }
+  },
+  "selected": "H0001",
+  "selection_rule": "single independent proposal",
+  "valid_candidates": 1,
+  "distinct_choices": 1,
+  "submission": {
+    "task_id": "C020",
+    "candidate_id": "H0001",
+    "tcga": "PAAD",
+    "drug_id": "DC1175",
+    "claimed_targets": [
+      "CHRM3",
+      "muscarinic acetylcholine receptor signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Flavoxate-mediated blockade of cholinergic growth signaling in pancreatic adenocarcinoma",
+      "SUMMARY": "Flavoxate may inhibit growth of CHRM3-high pancreatic adenocarcinoma by blocking muscarinic signaling that supports tumor-cell proliferation.",
+      "HYPOTHESIS": "In pancreatic adenocarcinoma models with high CHRM3 expression and measurable acetylcholine-responsive signaling, flavoxate will reduce muscarinic-receptor signaling and suppress tumor-cell growth. The effect will be larger in CHRM3-high than CHRM3-low models and will be attenuated by CHRM3 loss or restoration of downstream signaling.",
+      "RATIONALE": "Flavoxate is an antimuscarinic drug, making muscarinic signaling a plausible pharmacologic entry point. The proposed cancer-specific rationale is that a subset of pancreatic adenocarcinomas may rely on tumor or microenvironmental cholinergic signaling; this is a hypothesis to test, not an established dependency demonstrated by the supplied records. Test it first by profiling CHRM3 and acetylcholine-responsive signaling across pancreatic cancer cell lines and patient-derived organoids, then compare flavoxate response in CHRM3-high and CHRM3-low models. Confirm target dependence with CHRM3 knockdown and rescue, and measure proliferation alongside pathway readouts. The supplied literature records do not provide direct evidence for flavoxate or CHRM3 in pancreatic adenocarcinoma, so no literature support is asserted.",
+      "FINAL DRUG": "flavoxate",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "generator:seed",
+      "usage": {
+        "input_tokens": 8780,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 941,
+        "output_tokens_details": {
+          "reasoning_tokens": 393
+        },
+        "total_tokens": 9721,
+        "attribution": {
+          "items": {
+            "msg_010154e0af075ac4016b3395eba18887d0ba6ec7b8eab1f516": {
+              "input_tokens": 7426,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7426,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_010154e0af075ac4016b3395f3420c87d085f9e2377eb5aeb9": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 548,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 548
+                }
+              ]
+            },
+            "rs_010154e0af075ac4016b3395ec180487d097708fe85bc31d6b": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 393
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1352,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 8780,
+        "completion_tokens": 941
+      },
+      "status": "responded",
+      "prompt_hash": "7db843347f4bf0c3a45977baebe5baa14de6ed68786a5ee1d322cdff2b43ac83",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      },
+      "requested_model": "gpt-6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-6-luna",
+      "elapsed_seconds": 19.312000000005355,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 8780,
+    "completion_tokens": 941,
+    "total_tokens": 9721
+  },
+  "budget": {
+    "max_calls": 128,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "direct",
+  "method_label": "Direct/controlled-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "base_url": "[REDACTED_PRIVATE_ENDPOINT]",
+        "api_key_env": "[REDACTED_AUTH_CONFIGURATION]",
+        "model": "gpt-6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "headers_env": "[REDACTED_AUTH_CONFIGURATION]"
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "task_id": "C020",
+  "method_details": {
+    "config": {}
+  },
+  "elapsed_seconds": 19.312000000005355
+}

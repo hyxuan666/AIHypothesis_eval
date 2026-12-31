@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "method": "evodiverse",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "2b1b22dedd3b8dfc321a6d60d072967a7b24a83f50a88aeef111aad70185de09",
+  "selected": "H0002",
+  "answer": {
+    "task_id": "C020",
+    "candidate_id": "H0002",
+    "tcga": "PAAD",
+    "drug_id": "DC4493",
+    "claimed_targets": [
+      "PLAU",
+      "PI3K/AKT/mTORC1 signaling",
+      "MMP2",
+      "MMP9",
+      "FSCN1"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43234890",
+        "claim": "Supports the PAAD-specific premise that PLAU is elevated and associated with PI3K/AKT/mTORC1 signaling, MMP2/9, FSCN1, and growth-related phenotypes; it does not establish an effect of the proposed drug.",
+        "quote": "PLAU orchestrates pancreatic cancer progression via PI3K/AKT/mTORC1-mediated upregulation of MMP2/9 and FSCN1."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Testing alclometasone dipropionate against the PLAU–mTORC1 dependency in pancreatic adenocarcinoma",
+      "SUMMARY": "Test whether alclometasone dipropionate suppresses PLAU-high pancreatic adenocarcinoma by attenuating the PLAU-associated PI3K/AKT/mTORC1 program.",
+      "HYPOTHESIS": "In pancreatic adenocarcinoma models with high PLAU expression and active mTORC1 signaling, alclometasone dipropionate will reduce mTORC1 output and downstream MMP2, MMP9, and FSCN1 expression, thereby impairing invasive growth. This effect should be stronger in PLAU-high than PLAU-low models and should be weakened by restoring mTORC1 activity; absence of that pattern would refute the proposed mechanism.",
+      "RATIONALE": "The supplied pancreatic-cancer study links elevated PLAU to advanced disease and reports that PLAU knockdown reduces PI3K/AKT/mTORC1 activity, MMP2/9, FSCN1, and organoid growth. This gives a cancer-relevant dependency axis and measurable readouts, but does not establish that alclometasone dipropionate acts on PLAU or mTORC1; that drug-to-pathway connection is a hypothesis to test, not an established observation. Compare PLAU-high and PLAU-low PAAD cell or organoid models treated with the drug or vehicle, measure p-S6/p-4EBP1, MMP2/9, FSCN1 and invasion, and include a mTORC1-restoration rescue. A lack of preferential response in PLAU-high models, no pathway/readout change, or failure of rescue to attenuate the effect would argue against the mechanism. A distinct alternative is nonspecific glucocorticoid-receptor-mediated growth suppression; testing GR dependence and whether effects track PLAU status rather than GR response can distinguish it. The supplied literature does not establish this drug-repurposing claim.",
+      "FINAL DRUG": "alclometasone dipropionate",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "pool_hash": "0a3341c326b405074c00161a7cbf658b38590c2e0631f5945701fac5561b625e",
+  "answer_hash": "25e12db97f60dd59d37c7b5a543aa60ef2a204e92003bf0d688d0028a0ba28bf"
+}

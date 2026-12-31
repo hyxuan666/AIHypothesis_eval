@@ -1,0 +1,364 @@
+{
+  "archive": {
+    "H0001": {
+      "candidate_id": "H0001",
+      "idea": {
+        "title": "Rilzabrutinib targets BTK-dependent myeloid support in pancreatic adenocarcinoma",
+        "idea": "A BTK-dependent myeloid program is selectively required in a subset of pancreatic adenocarcinomas to maintain tumor-supportive macrophage states, inflammatory signaling, and invasive growth. Pharmacologic BTK inhibition with rilzabrutinib will reduce macrophage-mediated support of pancreatic cancer cells, with the greatest effect in tumors containing BTK-high myeloid cells.",
+        "mechanism": "Rilzabrutinib directly inhibits Bruton's tyrosine kinase (BTK) in tumor-associated macrophages and other myeloid cells. BTK blockade is expected to reduce downstream NF-kB and related inflammatory signaling, shift macrophages away from a tumor-supportive state, and thereby decrease paracrine support for PAAD-cell survival, migration, invasion, and remodeling of the tumor microenvironment. The proposed cancer selectivity derives from the dependence of PAAD on a macrophage-rich, immunosuppressive stroma, not from a claim that BTK inhibition is uniformly effective across cancers.",
+        "principle": "Rilzabrutinib directly inhibits Bruton's tyrosine kinase (BTK) in tumor-associated macrophages and other myeloid cells. BTK blockade is expected to reduce downstream NF-kB and related inflammatory signaling, shift macrophages away from a tumor-supportive state, and thereby decrease paracrine support for PAAD-cell survival, migration, invasion, and remodeling of the tumor microenvironment. The proposed cancer selectivity derives from the dependence of PAAD on a macrophage-rich, immunosuppressive stroma, not from a claim that BTK inhibition is uniformly effective across cancers.",
+        "rationale": "Pancreatic adenocarcinoma is characterized by a strongly immunosuppressive and desmoplastic microenvironment in which myeloid cells can support tumor growth, invasion, and treatment resistance. BTK is a direct signaling kinase in B cells and myeloid cells, making it a plausible pharmacologic node for disrupting tumor-associated macrophage activation rather than producing nonspecific tumor-cell cytotoxicity. The supplied PAAD literature supports the importance of microenvironment-linked and inflammatory signaling programs: the Treg-related glucose-metabolism study identifies immune and metabolic features associated with pancreatic carcinoma, while the NOP10 study shows that aberrant signaling can drive PAAD proliferation, migration, and invasion. These observations do not establish BTK dependence, so the proposed mechanism remains testable rather than proven. In patient-derived PAAD organoid–macrophage co-cultures or syngeneic models, rilzabrutinib should reduce macrophage BTK pathway activity, inflammatory tumor-supportive cytokines, cancer-cell invasion, and tumor growth preferentially in BTK-high myeloid contexts. BTK expression and pathway inhibition should provide biomarkers for response.",
+        "prediction": "Compared with vehicle-treated BTK-high PAAD organoid–macrophage co-cultures, rilzabrutinib-treated co-cultures should show reduced macrophage BTK/NF-kB activity, lower macrophage-derived tumor-supportive cytokines, diminished PAAD-cell invasion, and reduced organoid growth; BTK-low co-cultures and PAAD organoids cultured without macrophages should be less sensitive. The hypothesis would be refuted if rilzabrutinib fails to inhibit BTK signaling or macrophage-mediated invasion in BTK-high models, or if its effects are identical in macrophage-free cultures and unrelated to myeloid BTK activity.",
+        "choice": "rilzabrutinib",
+        "support": [],
+        "summary": "Rilzabrutinib may suppress pancreatic adenocarcinoma by inhibiting BTK-dependent tumor-associated macrophage signaling that sustains an immunosuppressive, invasion-permissive microenvironment.",
+        "targets": [
+          "BTK",
+          "NF-kB signaling"
+        ],
+        "primary_target": "BTK",
+        "primary_target_status": "specified",
+        "candidate_schema_version": 2,
+        "protocol_warnings": []
+      },
+      "parents": [],
+      "operator": "bioverge_revise",
+      "assessment": {
+        "candidate_id": "H0001",
+        "is_new": true,
+        "score": 56,
+        "feedback": "No supplied source makes the same rilzabrutinib-for-PAAD or BTK-dependent macrophage-reprogramming claim, so the proposal is novel relative to this frozen corpus. The hypothesis is reasonably falsifiable: it specifies BTK-high versus BTK-low myeloid contexts, macrophage-free controls, pathway and cytokine readouts, invasion, and refuting observations. However, cancer specificity and target support are weak. The supplied PAAD records support an immunosuppressive microenvironment and NF-kB-linked progression, but none implicates BTK, rilzabrutinib, or a PAAD-selective BTK dependency. A macrophage-rich stroma is not by itself evidence that PAAD is more dependent on BTK than other cancers, and the proposed NF-kB/macrophage effects could be broadly applicable. Strengthen the hypothesis by establishing BTK expression/activity and functional dependency specifically in PAAD tumor-associated myeloid cells, ideally using PAAD single-cell or spatial data and perturbation controls (BTK knockdown or a second BTK inhibitor, plus rescue with inhibitor-resistant BTK). Demonstrate that rilzabrutinib effects are on-target and myeloid-mediated rather than direct PAAD-cell toxicity, and predefine a BTK-high biomarker threshold and a PAAD model subset in which selective sensitivity is expected."
+      }
+    }
+  },
+  "selected": "H0001",
+  "selection_rule": "latest evaluated BioVerge proposal",
+  "valid_candidates": 1,
+  "distinct_choices": 1,
+  "submission": {
+    "task_id": "C020",
+    "candidate_id": "H0001",
+    "tcga": "PAAD",
+    "drug_id": "DC5797",
+    "candidate_schema_version": 2,
+    "primary_target": "BTK",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "BTK",
+      "NF-kB signaling"
+    ],
+    "mechanism": "Rilzabrutinib directly inhibits Bruton's tyrosine kinase (BTK) in tumor-associated macrophages and other myeloid cells. BTK blockade is expected to reduce downstream NF-kB and related inflammatory signaling, shift macrophages away from a tumor-supportive state, and thereby decrease paracrine support for PAAD-cell survival, migration, invasion, and remodeling of the tumor microenvironment. The proposed cancer selectivity derives from the dependence of PAAD on a macrophage-rich, immunosuppressive stroma, not from a claim that BTK inhibition is uniformly effective across cancers.",
+    "prediction": "Compared with vehicle-treated BTK-high PAAD organoid–macrophage co-cultures, rilzabrutinib-treated co-cultures should show reduced macrophage BTK/NF-kB activity, lower macrophage-derived tumor-supportive cytokines, diminished PAAD-cell invasion, and reduced organoid growth; BTK-low co-cultures and PAAD organoids cultured without macrophages should be less sensitive. The hypothesis would be refuted if rilzabrutinib fails to inhibit BTK signaling or macrophage-mediated invasion in BTK-high models, or if its effects are identical in macrophage-free cultures and unrelated to myeloid BTK activity.",
+    "rationale": "Pancreatic adenocarcinoma is characterized by a strongly immunosuppressive and desmoplastic microenvironment in which myeloid cells can support tumor growth, invasion, and treatment resistance. BTK is a direct signaling kinase in B cells and myeloid cells, making it a plausible pharmacologic node for disrupting tumor-associated macrophage activation rather than producing nonspecific tumor-cell cytotoxicity. The supplied PAAD literature supports the importance of microenvironment-linked and inflammatory signaling programs: the Treg-related glucose-metabolism study identifies immune and metabolic features associated with pancreatic carcinoma, while the NOP10 study shows that aberrant signaling can drive PAAD proliferation, migration, and invasion. These observations do not establish BTK dependence, so the proposed mechanism remains testable rather than proven. In patient-derived PAAD organoid–macrophage co-cultures or syngeneic models, rilzabrutinib should reduce macrophage BTK pathway activity, inflammatory tumor-supportive cytokines, cancer-cell invasion, and tumor growth preferentially in BTK-high myeloid contexts. BTK expression and pathway inhibition should provide biomarkers for response.",
+    "parents": [],
+    "operator": "bioverge_revise",
+    "lineage": {},
+    "claimed_targets": [
+      "BTK",
+      "NF-kB signaling"
+    ],
+    "support": [],
+    "evidence_status": "uncited",
+    "submission": {
+      "TITLE": "Rilzabrutinib targets BTK-dependent myeloid support in pancreatic adenocarcinoma",
+      "SUMMARY": "Rilzabrutinib may suppress pancreatic adenocarcinoma by inhibiting BTK-dependent tumor-associated macrophage signaling that sustains an immunosuppressive, invasion-permissive microenvironment.",
+      "HYPOTHESIS": "A BTK-dependent myeloid program is selectively required in a subset of pancreatic adenocarcinomas to maintain tumor-supportive macrophage states, inflammatory signaling, and invasive growth. Pharmacologic BTK inhibition with rilzabrutinib will reduce macrophage-mediated support of pancreatic cancer cells, with the greatest effect in tumors containing BTK-high myeloid cells.",
+      "RATIONALE": "Pancreatic adenocarcinoma is characterized by a strongly immunosuppressive and desmoplastic microenvironment in which myeloid cells can support tumor growth, invasion, and treatment resistance. BTK is a direct signaling kinase in B cells and myeloid cells, making it a plausible pharmacologic node for disrupting tumor-associated macrophage activation rather than producing nonspecific tumor-cell cytotoxicity. The supplied PAAD literature supports the importance of microenvironment-linked and inflammatory signaling programs: the Treg-related glucose-metabolism study identifies immune and metabolic features associated with pancreatic carcinoma, while the NOP10 study shows that aberrant signaling can drive PAAD proliferation, migration, and invasion. These observations do not establish BTK dependence, so the proposed mechanism remains testable rather than proven. In patient-derived PAAD organoid–macrophage co-cultures or syngeneic models, rilzabrutinib should reduce macrophage BTK pathway activity, inflammatory tumor-supportive cytokines, cancer-cell invasion, and tumor growth preferentially in BTK-high myeloid contexts. BTK expression and pathway inhibition should provide biomarkers for response.",
+      "FINAL DRUG": "rilzabrutinib",
+      "CANCER TYPE": "PAAD"
+    }
+  },
+  "calls": [
+    {
+      "call_id": 1,
+      "role": "bioverge:generator",
+      "usage": {
+        "input_tokens": 9008,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 1262,
+        "output_tokens_details": {
+          "reasoning_tokens": 516
+        },
+        "total_tokens": 10270,
+        "attribution": {
+          "items": {
+            "msg_061bdf66358c2bf6016b34be05640c87d095c8bd1d06b18d43": {
+              "input_tokens": 7461,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 7461,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_061bdf66358c2bf6016b34be0f01ac87d0813dc213dcb142bb": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 746,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 746
+                }
+              ]
+            },
+            "rs_061bdf66358c2bf6016b34be0679cc87d0b944088f9d5fd4e6": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 516
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1545,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9008,
+        "completion_tokens": 1262
+      },
+      "status": "responded",
+      "prompt_hash": "7b610ca04c09d39d36015e8083a8f680af8241eec7bdf55d8486552c9ca162ea",
+      "model_role": "generation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 24.078000000008615,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    },
+    {
+      "call_id": 2,
+      "role": "bioverge:evaluator",
+      "usage": {
+        "input_tokens": 9487,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "cache_write_tokens_details": {
+            "ttl_30m_tokens": 0,
+            "ttl_12h_tokens": 0
+          }
+        },
+        "output_tokens": 454,
+        "output_tokens_details": {
+          "reasoning_tokens": 153
+        },
+        "total_tokens": 9941,
+        "attribution": {
+          "items": {
+            "msg_0e2dbc99f18296bc016b34be1d935c87d099f63167afd4b311": {
+              "input_tokens": 8292,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0,
+              "content": [
+                {
+                  "input_tokens": 8292,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 0
+                }
+              ]
+            },
+            "msg_0e2dbc99f18296bc016b34be20cdb487d08719a9efdf2e62cf": {
+              "input_tokens": 0,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 301,
+              "content": [
+                {
+                  "input_tokens": 0,
+                  "cached_tokens": 0,
+                  "cache_write_tokens": 0,
+                  "output_tokens": 301
+                }
+              ]
+            },
+            "rs_0e2dbc99f18296bc016b34be1df57887d08b822c0f2a314e72": {
+              "input_tokens": 2,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 153
+            }
+          },
+          "request_fields": {
+            "instructions": {
+              "input_tokens": 1193,
+              "cached_tokens": 0,
+              "cache_write_tokens": 0,
+              "output_tokens": 0
+            }
+          }
+        },
+        "prompt_tokens": 9487,
+        "completion_tokens": 454
+      },
+      "status": "responded",
+      "prompt_hash": "182f07733080fd3a5e7f8cd65697ade095a55a91b5d8c0b46d5716fc3361fe17",
+      "model_role": "evaluation",
+      "request_settings": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "requested_model": "gpt-5.6-luna",
+      "api": "responses",
+      "max_completion_tokens": 8192,
+      "completion_token_parameter": "max_output_tokens",
+      "input_prefix": "Return a JSON object according to the assigned response contract.\nInput data:\n",
+      "returned_model": "gpt-5.6-luna",
+      "elapsed_seconds": 9.76600000000326,
+      "response_id": "[REDACTED_AUTH_CONFIGURATION]",
+      "finish_reason": "completed",
+      "known_training_cutoff": null
+    }
+  ],
+  "tokens_reported": {
+    "prompt_tokens": 18495,
+    "completion_tokens": 1716,
+    "total_tokens": 20211
+  },
+  "budget": {
+    "max_calls": 40,
+    "max_completion_tokens": 8192
+  },
+  "calls_without_total_tokens": 0,
+  "retrieval_calls": 0,
+  "schema_version": 1,
+  "method": "bioverge",
+  "method_label": "BioVerge/frozen-evidence-adaptation-v1",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "model_routing": {
+    "comparison_mode": "shared_backbone",
+    "task": "hypoevolve",
+    "roles": {
+      "generation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      },
+      "evaluation": {
+        "api": "responses",
+        "model": "gpt-5.6-luna",
+        "known_training_cutoff": null,
+        "training_cutoff_source": null,
+        "temperature": null,
+        "max_completion_tokens": 8192,
+        "token_parameter": "max_completion_tokens",
+        "json_mode": true,
+        "timeout_seconds": 180,
+        "extra_body": {},
+        "endpoint_sha256": "7fe80f4df5c63e4ad6e9da27e1f728c2a675df3628301ad8d07f2e4008cd5275",
+        "authentication_configured": true
+      }
+    }
+  },
+  "execution_mode": "live",
+  "status": "complete",
+  "error": null,
+  "input_hash": "05156b2cb3e3e439eab755afc2f5e106e187a594ec16bddc42c7b1c5c7126104",
+  "task_id": "C020",
+  "method_details": {
+    "config": {
+      "rounds": 2,
+      "inner_steps": 3,
+      "threshold": 50,
+      "memory": "separate"
+    },
+    "assessments": [
+      {
+        "candidate_id": "H0001",
+        "is_new": true,
+        "score": 56,
+        "feedback": "No supplied source makes the same rilzabrutinib-for-PAAD or BTK-dependent macrophage-reprogramming claim, so the proposal is novel relative to this frozen corpus. The hypothesis is reasonably falsifiable: it specifies BTK-high versus BTK-low myeloid contexts, macrophage-free controls, pathway and cytokine readouts, invasion, and refuting observations. However, cancer specificity and target support are weak. The supplied PAAD records support an immunosuppressive microenvironment and NF-kB-linked progression, but none implicates BTK, rilzabrutinib, or a PAAD-selective BTK dependency. A macrophage-rich stroma is not by itself evidence that PAAD is more dependent on BTK than other cancers, and the proposed NF-kB/macrophage effects could be broadly applicable. Strengthen the hypothesis by establishing BTK expression/activity and functional dependency specifically in PAAD tumor-associated myeloid cells, ideally using PAAD single-cell or spatial data and perturbation controls (BTK knockdown or a second BTK inhibitor, plus rescue with inhibitor-resistant BTK). Demonstrate that rilzabrutinib effects are on-target and myeloid-mediated rather than direct PAAD-cell toxicity, and predefine a BTK-high biomarker threshold and a PAAD model subset in which selective sensitivity is expected."
+      }
+    ],
+    "stop_reason": "threshold"
+  },
+  "elapsed_seconds": 33.844000000011874,
+  "usage_summary": {
+    "prompt_tokens": 18495,
+    "completion_tokens": 1716,
+    "total_tokens": 20211,
+    "api_calls": 2,
+    "calls_without_reported_usage": 0,
+    "calls_with_incomplete_usage": 0,
+    "failed_calls": 0,
+    "by_role": {
+      "generation": {
+        "api_calls": 1,
+        "prompt_tokens": 9008,
+        "completion_tokens": 1262,
+        "total_tokens": 10270
+      },
+      "evaluation": {
+        "api_calls": 1,
+        "prompt_tokens": 9487,
+        "completion_tokens": 454,
+        "total_tokens": 9941
+      }
+    },
+    "elapsed_seconds": 33.844000000011874,
+    "successful_candidates": 1,
+    "usd": "unavailable",
+    "token_note": "Reported usage only; max_calls and per-request completion caps are not total-token budgets."
+  }
+}

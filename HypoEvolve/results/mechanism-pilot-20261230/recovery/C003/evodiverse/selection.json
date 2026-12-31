@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "method": "evodiverse",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "67bfa32413b850bcced12efeb5e58b33f70d5c76d017d810e4d27713bfb4b9c0",
+  "input_hash": "4609661994e3786acc2dd7e78c579dc2b617d8530701ba6d7c3d8ad722e30e04",
+  "selected": "H0001",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0001",
+    "tcga": "BRCA",
+    "drug_id": "DC5409",
+    "candidate_schema_version": 2,
+    "primary_target": "IL6R",
+    "primary_target_status": "specified",
+    "protocol_warnings": [],
+    "targets": [
+      "IL6R",
+      "JAK2/STAT3 pathway"
+    ],
+    "mechanism": "Satralizumab directly targets IL6R and is proposed to block IL6-dependent receptor signaling, reducing downstream JAK2 activation and STAT3 phosphorylation. Reduced STAT3 transcriptional activity should weaken anti-apoptotic and proliferative programs in IL6-high breast cancer cells and may decrease STAT3-associated immune-exclusion signals in the tumor microenvironment. The intended context is an IL6/STAT3-dependent breast cancer subset, not breast cancer cells indiscriminately.",
+    "prediction": "Compared with an isotype control, satralizumab should produce a larger reduction in phospho-STAT3, STAT3 target-gene expression, organoid growth, and clonogenic survival in IL6-high/phospho-STAT3-high BRCA or TNBC models than in IL6-low/phospho-STAT3-low models; constitutively active STAT3 should partially rescue the phenotype. The hypothesis would be refuted if satralizumab neither suppresses IL6-induced STAT3 signaling nor preferentially inhibits IL6-high models, or if its effect is unchanged by IL6R loss or STAT3 rescue.",
+    "rationale": "The supplied breast-cancer network analysis identifies IL6 and STAT3 as key nodes connecting signaling and tumor formation, and reports experimental involvement of the JAK2/STAT3 pathway in breast cancer models. This supports testing IL6R as an upstream, therapeutically addressable dependency rather than treating STAT3 expression alone as proof of drug sensitivity. The proposed mechanism is that satralizumab binds IL6R, interrupts IL6-dependent receptor signaling, decreases JAK2-mediated STAT3 phosphorylation and transcriptional output, and thereby reduces survival and proliferation while potentially relieving STAT3-associated immune suppression. The hypothesis is deliberately biomarker-defined: it predicts preferential activity in tumors with high IL6/IL6R expression, elevated phospho-STAT3, or an IL6/STAT3 transcriptional signature, and can be tested using matched IL6-high and IL6-low BRCA or TNBC organoids, isotype-treated controls, phospho-STAT3 measurements, proliferation and apoptosis assays, and rescue with constitutively active STAT3. The supplied literature supports the pathway premise but does not establish satralizumab efficacy in breast cancer.",
+    "parents": [],
+    "operator": "seed",
+    "lineage": {
+      "birth_pool": "cold",
+      "slot": 1
+    },
+    "claimed_targets": [
+      "IL6R",
+      "JAK2/STAT3 pathway"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43016947",
+        "claim": "This supplied breast-cancer analysis identifies IL6 and STAT3 as key nodes and reports experimental involvement of JAK2/STAT3 signaling in breast cancer models, supporting the pathway premise for an IL6R-directed test.",
+        "quote": "Short-chain fatty acids (SCFAs) mediated gut breast crosstalk in breast cancer: integrative network analysis of molecular signaling, immune infiltration and prognostic biomarkers."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Satralizumab blockade of IL6R–STAT3 dependence in inflammatory breast carcinoma",
+      "SUMMARY": "Satralizumab may suppress IL6R-driven JAK2/STAT3 signaling and selectively impair growth of IL6-high, STAT3-active breast cancer, particularly triple-negative tumors.",
+      "HYPOTHESIS": "IL6-high breast tumors with constitutive STAT3 activity depend on IL6R signaling to maintain proliferation, survival, and an immune-suppressive state. Satralizumab-mediated IL6R blockade will reduce JAK2/STAT3 activation and tumor-cell fitness more strongly in IL6-high, STAT3-active breast cancer models than in IL6-low models.",
+      "RATIONALE": "The supplied breast-cancer network analysis identifies IL6 and STAT3 as key nodes connecting signaling and tumor formation, and reports experimental involvement of the JAK2/STAT3 pathway in breast cancer models. This supports testing IL6R as an upstream, therapeutically addressable dependency rather than treating STAT3 expression alone as proof of drug sensitivity. The proposed mechanism is that satralizumab binds IL6R, interrupts IL6-dependent receptor signaling, decreases JAK2-mediated STAT3 phosphorylation and transcriptional output, and thereby reduces survival and proliferation while potentially relieving STAT3-associated immune suppression. The hypothesis is deliberately biomarker-defined: it predicts preferential activity in tumors with high IL6/IL6R expression, elevated phospho-STAT3, or an IL6/STAT3 transcriptional signature, and can be tested using matched IL6-high and IL6-low BRCA or TNBC organoids, isotype-treated controls, phospho-STAT3 measurements, proliferation and apoptosis assays, and rescue with constitutively active STAT3. The supplied literature supports the pathway premise but does not establish satralizumab efficacy in breast cancer.",
+      "FINAL DRUG": "satralizumab",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "b5025fd6b0ca7ce09b29f79bb2f0764b2839cbbd2f87d7d1a4457165e8b4238e",
+  "public_context_hash": "5f04b0b2074a6dabc8df2292e6061b5eb5dde81f78323cbbd95bfca99cf2802f",
+  "answer_hash": "b9d57b27b604920f0ba48b57f07df05973b28051a1493f6158b9de4bf755d387"
+}

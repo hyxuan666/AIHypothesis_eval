@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "method": "evodiverse",
+  "execution_mode": "live",
+  "status": "complete",
+  "comparison_mode": "shared_backbone",
+  "model_request_hash": "0bba5e31c591f578ec107d83b6cc87a554a3d3b749af1b134c842eb777801b3d",
+  "input_hash": "c46024bca544ca5b92326f088310b29713c7db9ffbd799589a44ce8c2931f6b5",
+  "selected": "H0003",
+  "answer": {
+    "task_id": "C003",
+    "candidate_id": "H0003",
+    "tcga": "BRCA",
+    "drug_id": "DC4493",
+    "claimed_targets": [
+      "NR3C1",
+      "ESR1"
+    ],
+    "support": [
+      {
+        "source_id": "PMID:43238859",
+        "claim": "Supports the premise that ESR1 mutations are drivers of acquired endocrine resistance in ER-positive/HER2-negative metastatic breast cancer; it does not establish the proposed alclometasone mechanism.",
+        "quote": "Personalized Therapeutic Strategies in ESR1-Mutated Breast Cancer: A Structured Narrative Review."
+      }
+    ],
+    "evidence_status": "cited",
+    "submission": {
+      "TITLE": "Testing glucocorticoid-receptor activation in ESR1-mutated breast cancer",
+      "SUMMARY": "Test whether alclometasone dipropionate suppresses growth of ESR1-mutated, ER-positive breast cancer through glucocorticoid-receptor-dependent interference with estrogen-receptor signaling.",
+      "HYPOTHESIS": "In ESR1-mutated, ER-positive breast cancer models that retain functional glucocorticoid receptor (NR3C1), alclometasone dipropionate will activate NR3C1 and reduce estrogen-receptor-driven transcription and proliferation. The response will be greater than in matched ESR1-wild-type models and will be lost after NR3C1 depletion.",
+      "RATIONALE": "ESR1 ligand-binding-domain mutations are recognized drivers of acquired aromatase-inhibitor resistance in ER-positive/HER2-negative metastatic breast cancer and can promote ligand-independent ER activation (PMID:43238859). This motivates testing a distinct nuclear-receptor perturbation in that lineage-defined setting. The proposed connection—glucocorticoid-receptor activation restraining mutant-ER output—is a hypothesis, not an established finding in the supplied records; the records also do not establish alclometasone target engagement or its activity in breast cancer. Test it first in ESR1-mutated and matched ESR1-wild-type ER-positive models, measuring NR3C1 engagement, ER-responsive transcription, and proliferation, with NR3C1 depletion as a mechanistic control. Failure of NR3C1 activation to reduce ER output or growth, or persistence of the effect after NR3C1 depletion, would refute the proposed mechanism.",
+      "FINAL DRUG": "alclometasone dipropionate",
+      "CANCER TYPE": "BRCA"
+    }
+  },
+  "pool_hash": "50b060fc31790bc352dda20ad1f6813205a6d7126b4b609f76ec770fa9b807db",
+  "answer_hash": "01f2dc2d44c43dbcb5a4d8b71d7caa269d83fd08b5a2ac87bec90ce0de835503"
+}
